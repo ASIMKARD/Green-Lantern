@@ -34,6 +34,72 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-1",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "1",
+   "title": "Green Lantern Corps (2011) #1",
+   "arc": "green-lantern-corps-fearsome",
+   "date": {
+    "cover": "2011-11",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 1\" (rev 3673328, fetched 2026-11-15): cover date 2011-11",
+    "order": {
+     "date": "2011-09-21",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #1 [Direct Sales]\" (https://www.comics.org/api/issue/878165/?format=json, fetched 2026-11-16): on sale 2011-09-21"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-1",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "1",
+   "title": "Green Lantern: New Guardians (2011) #1",
+   "arc": "green-lantern-new-guardians-new-guardians-the-ring-bearer",
+   "date": {
+    "cover": "2011-11",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 1\" (rev 3669628, fetched 2026-11-15): cover date 2011-11",
+    "order": {
+     "date": "2011-09-28",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #1 [Direct Sales]\" (https://www.comics.org/api/issue/879928/?format=json, fetched 2026-11-16): on sale 2011-09-28"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-2",
    "series": "Green Lantern",
    "vol": "2011",
@@ -60,6 +126,73 @@
    "presence": [
     {
      "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-2",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "2",
+   "title": "Green Lantern Corps (2011) #2",
+   "arc": "green-lantern-corps-fearsome",
+   "date": {
+    "cover": "2011-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 2\" (rev 3672760, fetched 2026-11-15): cover date 2011-12",
+    "order": {
+     "date": "2011-10-19",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #2 [Direct Sales]\" (https://www.comics.org/api/issue/887135/?format=json, fetched 2026-11-16): on sale 2011-10-19"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-2",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "2",
+   "title": "Green Lantern: New Guardians (2011) #2",
+   "arc": "green-lantern-new-guardians-new-guardians-the-ring-bearer",
+   "date": {
+    "cover": "2011-12",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 2\" (rev 3669644, fetched 2026-11-15): cover date 2011-12",
+    "order": {
+     "date": "2011-10-26",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #2 [Direct Sales]\" (https://www.comics.org/api/issue/888600/?format=json, fetched 2026-11-16): on sale 2011-10-26"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham",
+     "Harvey Tolibao"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
      "grade": "major"
     }
    ]
@@ -96,6 +229,73 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-3",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "3",
+   "title": "Green Lantern Corps (2011) #3",
+   "arc": "green-lantern-corps-fearsome",
+   "date": {
+    "cover": "2012-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 3\" (rev 3672766, fetched 2026-11-15): cover date 2012-01",
+    "order": {
+     "date": "2011-11-16",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #3 [Direct Sales]\" (https://www.comics.org/api/issue/894648/?format=json, fetched 2026-11-16): on sale 2011-11-16"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Geraldo Borges"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-3",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "3",
+   "title": "Green Lantern: New Guardians (2011) #3",
+   "arc": "green-lantern-new-guardians-new-guardians-the-ring-bearer",
+   "date": {
+    "cover": "2012-01",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 3\" (rev 3810752, fetched 2026-11-15): cover date 2012-01",
+    "order": {
+     "date": "2011-11-23",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #3 [Direct Sales]\" (https://www.comics.org/api/issue/898441/?format=json, fetched 2026-11-16): on sale 2011-11-23"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham",
+     "Harvey Tolibao"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-4",
    "series": "Green Lantern",
    "vol": "2011",
@@ -127,6 +327,72 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-4",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "4",
+   "title": "Green Lantern Corps (2011) #4",
+   "arc": "green-lantern-corps-fearsome",
+   "date": {
+    "cover": "2012-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 4\" (rev 3669744, fetched 2026-11-15): cover date 2012-02",
+    "order": {
+     "date": "2011-12-21",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #4 [Direct Sales]\" (https://www.comics.org/api/issue/901929/?format=json, fetched 2026-11-16): on sale 2011-12-21"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-4",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "4",
+   "title": "Green Lantern: New Guardians (2011) #4",
+   "arc": "green-lantern-new-guardians-new-guardians-the-ring-bearer",
+   "date": {
+    "cover": "2012-02",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 4\" (rev 3669745, fetched 2026-11-15): cover date 2012-02",
+    "order": {
+     "date": "2011-12-28",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #4 [Direct Sales]\" (https://www.comics.org/api/issue/902673/?format=json, fetched 2026-11-16): on sale 2011-12-28"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-5",
    "series": "Green Lantern",
    "vol": "2011",
@@ -153,6 +419,72 @@
    "presence": [
     {
      "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-5",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "5",
+   "title": "Green Lantern Corps (2011) #5",
+   "arc": "green-lantern-corps-fearsome",
+   "date": {
+    "cover": "2012-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 5\" (rev 3669794, fetched 2026-11-15): cover date 2012-03",
+    "order": {
+     "date": "2012-01-18",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #5 [Direct Sales]\" (https://www.comics.org/api/issue/905531/?format=json, fetched 2026-11-16): on sale 2012-01-18"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-5",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "5",
+   "title": "Green Lantern: New Guardians (2011) #5",
+   "arc": "green-lantern-new-guardians-new-guardians-the-ring-bearer",
+   "date": {
+    "cover": "2012-03",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 5\" (rev 3669798, fetched 2026-11-15): cover date 2012-03",
+    "order": {
+     "date": "2012-01-25",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #5 [Direct Sales]\" (https://www.comics.org/api/issue/906578/?format=json, fetched 2026-11-16): on sale 2012-01-25"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
      "grade": "major"
     }
    ]
@@ -193,6 +525,72 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-6",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "6",
+   "title": "Green Lantern Corps (2011) #6",
+   "arc": "green-lantern-corps-fearsome",
+   "date": {
+    "cover": "2012-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 6\" (rev 3669806, fetched 2026-11-15): cover date 2012-04",
+    "order": {
+     "date": "2012-02-15",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #6 [Direct Sales]\" (https://www.comics.org/api/issue/920742/?format=json, fetched 2026-11-16): on sale 2012-02-15"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-6",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "6",
+   "title": "Green Lantern: New Guardians (2011) #6",
+   "arc": "green-lantern-new-guardians-new-guardians-the-ring-bearer",
+   "date": {
+    "cover": "2012-04",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 6\" (rev 3669809, fetched 2026-11-15): cover date 2012-04",
+    "order": {
+     "date": "2012-02-22",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #6 [Direct Sales]\" (https://www.comics.org/api/issue/922450/?format=json, fetched 2026-11-16): on sale 2012-02-22"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-7",
    "series": "Green Lantern",
    "vol": "2011",
@@ -224,6 +622,72 @@
     {
      "who": "indigo-tribe",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-7",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "7",
+   "title": "Green Lantern Corps (2011) #7",
+   "arc": "green-lantern-corps-fearsome",
+   "date": {
+    "cover": "2012-05",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 7\" (rev 3669821, fetched 2026-11-15): cover date 2012-05",
+    "order": {
+     "date": "2012-03-21",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #7 [Direct Sales]\" (https://www.comics.org/api/issue/932031/?format=json, fetched 2026-11-16): on sale 2012-03-21"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Claude St. Aubin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-7",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "7",
+   "title": "Green Lantern: New Guardians (2011) #7",
+   "arc": "green-lantern-new-guardians-new-guardians-the-ring-bearer",
+   "date": {
+    "cover": "2012-05",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 7\" (rev 3669822, fetched 2026-11-15): cover date 2012-05",
+    "order": {
+     "date": "2012-03-28",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #7 [Direct Sales]\" (https://www.comics.org/api/issue/933334/?format=json, fetched 2026-11-16): on sale 2012-03-28"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
     }
    ]
   },
@@ -263,6 +727,76 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-8",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "8",
+   "title": "Green Lantern Corps (2011) #8",
+   "arc": "green-lantern-corps-alpha-war",
+   "date": {
+    "cover": "2012-06",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 8\" (rev 3669828, fetched 2026-11-15): cover date 2012-06",
+    "order": {
+     "date": "2012-04-18",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #8 [Direct Sales]\" (https://www.comics.org/api/issue/940657/?format=json, fetched 2026-11-16): on sale 2012-04-18"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-8",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "8",
+   "title": "Green Lantern: New Guardians (2011) #8",
+   "arc": "green-lantern-new-guardians-new-guardians-beyond-hope",
+   "date": {
+    "cover": "2012-06",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 8\" (rev 3669829, fetched 2026-11-15): cover date 2012-06",
+    "order": {
+     "date": "2012-04-25",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #8 [Direct Sales]\" (https://www.comics.org/api/issue/941105/?format=json, fetched 2026-11-16): on sale 2012-04-25"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-9",
    "series": "Green Lantern",
    "vol": "2011",
@@ -293,6 +827,73 @@
     },
     {
      "who": "indigo-tribe",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-9",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "9",
+   "title": "Green Lantern Corps (2011) #9",
+   "arc": "green-lantern-corps-alpha-war",
+   "date": {
+    "cover": "2012-07",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 9\" (rev 3669840, fetched 2026-11-15): cover date 2012-07",
+    "order": {
+     "date": "2012-05-16",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #9 [Direct Sales]\" (https://www.comics.org/api/issue/944768/?format=json, fetched 2026-11-16): on sale 2012-05-16"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-9",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "9",
+   "title": "Green Lantern: New Guardians (2011) #9",
+   "arc": "green-lantern-new-guardians-new-guardians-beyond-hope",
+   "date": {
+    "cover": "2012-07",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 9\" (rev 3669844, fetched 2026-11-15): cover date 2012-07",
+    "order": {
+     "date": "2012-05-23",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #9 [Direct Sales]\" (https://www.comics.org/api/issue/946679/?format=json, fetched 2026-11-16): on sale 2012-05-23"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham",
+     "Tomás Giorello"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
      "grade": "minor"
     }
    ]
@@ -329,6 +930,107 @@
     {
      "who": "indigo-tribe",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-10",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "10",
+   "title": "Green Lantern Corps (2011) #10",
+   "arc": "green-lantern-corps-alpha-war",
+   "date": {
+    "cover": "2012-08",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 10\" (rev 3669851, fetched 2026-11-15): cover date 2012-08",
+    "order": {
+     "date": "2012-06-20",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #10 [Direct Sales]\" (https://www.comics.org/api/issue/953423/?format=json, fetched 2026-11-16): on sale 2012-06-20"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-10",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "10",
+   "title": "Green Lantern: New Guardians (2011) #10",
+   "arc": "green-lantern-new-guardians-new-guardians-beyond-hope",
+   "date": {
+    "cover": "2012-08",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 10\" (rev 3669852, fetched 2026-11-15): cover date 2012-08",
+    "order": {
+     "date": "2012-06-27",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #10 [Direct Sales]\" (https://www.comics.org/api/issue/954232/?format=json, fetched 2026-11-16): on sale 2012-06-27"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tomás Giorello"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-11",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "11",
+   "title": "Green Lantern Corps (2011) #11",
+   "arc": "green-lantern-corps-alpha-war",
+   "date": {
+    "cover": "2012-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 11\" (rev 3703379, fetched 2026-11-15): cover date 2012-09",
+    "order": {
+     "date": "2012-07-18",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #11 [Direct Sales]\" (https://www.comics.org/api/issue/968090/?format=json, fetched 2026-11-16): on sale 2012-07-18"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
     }
    ]
   },
@@ -384,6 +1086,37 @@
    ]
   },
   {
+   "issueId": "green-lantern-new-guardians-2011-11",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "11",
+   "title": "Green Lantern: New Guardians (2011) #11",
+   "arc": "green-lantern-new-guardians-new-guardians-beyond-hope",
+   "date": {
+    "cover": "2012-09",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 11\" (rev 3669633, fetched 2026-11-15): cover date 2012-09",
+    "order": {
+     "date": "2012-07-25",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #11 [Direct Sales]\" (https://www.comics.org/api/issue/974074/?format=json, fetched 2026-11-16): on sale 2012-07-25"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-12",
    "series": "Green Lantern",
    "vol": "2011",
@@ -428,6 +1161,72 @@
     {
      "who": "star-sapphires",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-12",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "12",
+   "title": "Green Lantern Corps (2011) #12",
+   "arc": "green-lantern-corps-alpha-war",
+   "date": {
+    "cover": "2012-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 12\" (rev 3436392, fetched 2026-11-15): cover date 2012-10",
+    "order": {
+     "date": "2012-08-15",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #12 [Direct Sales]\" (https://www.comics.org/api/issue/990943/?format=json, fetched 2026-11-16): on sale 2012-08-15"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-12",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "12",
+   "title": "Green Lantern: New Guardians (2011) #12",
+   "arc": "green-lantern-new-guardians-new-guardians-beyond-hope",
+   "date": {
+    "cover": "2012-10",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 12\" (rev 3669632, fetched 2026-11-15): cover date 2012-10",
+    "order": {
+     "date": "2012-08-22",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #12 [Direct Sales]\" (https://www.comics.org/api/issue/992068/?format=json, fetched 2026-11-16): on sale 2012-08-22"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
     }
    ]
   },
@@ -510,6 +1309,87 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-0",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "0",
+   "title": "Green Lantern Corps (2011) #0",
+   "arc": "green-lantern-corps-rise-of-the-third-army",
+   "date": {
+    "cover": "2012-11",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 0\" (rev 3854749, fetched 2026-11-15): cover date 2012-11",
+    "order": {
+     "date": "2012-09-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #0 [Direct Sales]\" (https://www.comics.org/api/issue/999023/?format=json, fetched 2026-11-16): on sale 2012-09-12"
+    }
+   },
+   "seq": 2,
+   "flags": [
+    "SPECIAL_NUMBERING"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-0",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "0",
+   "title": "Green Lantern: New Guardians (2011) #0",
+   "arc": "green-lantern-new-guardians-rise-of-the-third-army",
+   "date": {
+    "cover": "2012-11",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 0\" (rev 3436532, fetched 2026-11-15): cover date 2012-11",
+    "order": {
+     "date": "2012-09-19",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #0 [Direct Sales]\" (https://www.comics.org/api/issue/1005537/?format=json, fetched 2026-11-16): on sale 2012-09-19"
+    }
+   },
+   "seq": 3,
+   "flags": [
+    "SPECIAL_NUMBERING"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Aaron Kuder",
+     "Andrei Bressan"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-13",
    "series": "Green Lantern",
    "vol": "2011",
@@ -558,6 +1438,73 @@
    "core": true,
    "coreFor": [
     "simon-baz"
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-13",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "13",
+   "title": "Green Lantern Corps (2011) #13",
+   "arc": "green-lantern-corps-rise-of-the-third-army",
+   "date": {
+    "cover": "2012-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 13\" (rev 3855182, fetched 2026-11-15): cover date 2012-12",
+    "order": {
+     "date": "2012-10-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #13 [Direct Sales]\" (https://www.comics.org/api/issue/1015161/?format=json, fetched 2026-11-16): on sale 2012-10-10"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "CAFU"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-13",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "13",
+   "title": "Green Lantern: New Guardians (2011) #13",
+   "arc": "green-lantern-new-guardians-rise-of-the-third-army",
+   "date": {
+    "cover": "2012-12",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 13\" (rev 3855322, fetched 2026-11-15): cover date 2012-12",
+    "order": {
+     "date": "2012-10-17",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #13 [Direct Sales]\" (https://www.comics.org/api/issue/1016191/?format=json, fetched 2026-11-16): on sale 2012-10-17"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Andrei Bressan",
+     "Amilcar Pinna"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
    ]
   },
   {
@@ -613,6 +1560,142 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-14",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "14",
+   "title": "Green Lantern Corps (2011) #14",
+   "arc": "green-lantern-corps-rise-of-the-third-army",
+   "date": {
+    "cover": "2013-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 14\" (rev 3688979, fetched 2026-11-15): cover date 2013-01",
+    "order": {
+     "date": "2012-11-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #14 [Direct Sales]\" (https://www.comics.org/api/issue/1032750/?format=json, fetched 2026-11-16): on sale 2012-11-14"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-14",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "14",
+   "title": "Green Lantern: New Guardians (2011) #14",
+   "arc": "green-lantern-new-guardians-rise-of-the-third-army",
+   "date": {
+    "cover": "2013-01",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 14\" (rev 3669646, fetched 2026-11-15): cover date 2013-01",
+    "order": {
+     "date": "2012-11-21",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #14 [Direct Sales]\" (https://www.comics.org/api/issue/1034731/?format=json, fetched 2026-11-16): on sale 2012-11-21"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Andrei Bressan"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-15",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "15",
+   "title": "Green Lantern Corps (2011) #15",
+   "arc": "green-lantern-corps-rise-of-the-third-army",
+   "date": {
+    "cover": "2013-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 15\" (rev 3688978, fetched 2026-11-15): cover date 2013-02",
+    "order": {
+     "date": "2012-12-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #15 [Direct Sales]\" (https://www.comics.org/api/issue/1037976/?format=json, fetched 2026-11-16): on sale 2012-12-12"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-15",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "15",
+   "title": "Green Lantern: New Guardians (2011) #15",
+   "arc": "green-lantern-new-guardians-rise-of-the-third-army",
+   "date": {
+    "cover": "2013-02",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 15\" (rev 3669648, fetched 2026-11-15): cover date 2013-02",
+    "order": {
+     "date": "2012-12-19",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #15 [Direct Sales]\" (https://www.comics.org/api/issue/1039367/?format=json, fetched 2026-11-16): on sale 2012-12-19"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Aaron Kuder"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-15",
    "series": "Green Lantern",
    "vol": "2011",
@@ -650,6 +1733,80 @@
    "coreFor": [
     "hal-jordan",
     "simon-baz"
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-annual-1",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "Annual 1",
+   "title": "Green Lantern: New Guardians (2011) Annual #1",
+   "arc": "green-lantern-new-guardians-annual-rise-of-the-third-army",
+   "date": {
+    "cover": "2013-03",
+    "source": "DC Database, \"Green Lantern: New Guardians Annual Vol 1 1\" (rev 3669657, fetched 2026-11-15): cover date 2013-03",
+    "order": {
+     "date": "2013-01-09",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians Annual (2013 series) #1\" (https://www.comics.org/api/issue/1049424/?format=json, fetched 2026-11-16): on sale 2013-01-09"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-16",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "16",
+   "title": "Green Lantern: New Guardians (2011) #16",
+   "arc": "green-lantern-new-guardians-rise-of-the-third-army",
+   "date": {
+    "cover": "2013-03",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 16\" (rev 3669649, fetched 2026-11-15): cover date 2013-03",
+    "order": {
+     "date": "2013-01-23",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #16 [Direct Sales]\" (https://www.comics.org/api/issue/1052500/?format=json, fetched 2026-11-16): on sale 2013-01-23"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Aaron Kuder"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "cameo"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "cameo"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
    ]
   },
   {
@@ -694,6 +1851,96 @@
    "coreFor": [
     "hal-jordan",
     "simon-baz"
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-16",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "16",
+   "title": "Green Lantern Corps (2011) #16",
+   "arc": "green-lantern-corps-rise-of-the-third-army",
+   "date": {
+    "cover": "2013-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 16\" (rev 3874577, fetched 2026-11-15): cover date 2013-03",
+    "order": {
+     "date": "2013-01-23",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #16 [Direct Sales]\" (https://www.comics.org/api/issue/1052499/?format=json, fetched 2026-11-16): on sale 2013-01-23"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-annual-1",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "Annual 1",
+   "title": "Green Lantern Corps (2011) Annual #1",
+   "arc": "green-lantern-corps-annual-rise-of-the-third-army",
+   "date": {
+    "cover": "2013-03",
+    "source": "DC Database, \"Green Lantern Corps Annual Vol 3 1\" (rev 3436380, fetched 2026-11-15): cover date 2013-03",
+    "order": {
+     "date": "2013-01-30",
+     "source": "Grand Comics Database, \"Green Lantern Corps Annual (2013 series) #1\" (https://www.comics.org/api/issue/1060952/?format=json, fetched 2026-11-16): on sale 2013-01-30"
+    }
+   },
+   "seq": 6,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "ChrisCross"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "major"
+    }
    ]
   },
   {
@@ -747,6 +1994,96 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-17",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "17",
+   "title": "Green Lantern Corps (2011) #17",
+   "arc": "green-lantern-corps-willpower",
+   "date": {
+    "cover": "2013-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 17\" (rev 3712651, fetched 2026-11-15): cover date 2013-04",
+    "order": {
+     "date": "2013-02-20",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #17 [Direct Sales]\" (https://www.comics.org/api/issue/1079789/?format=json, fetched 2026-11-16): on sale 2013-02-20"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-17",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "17",
+   "title": "Green Lantern: New Guardians (2011) #17",
+   "arc": "green-lantern-new-guardians-new-guardians-love-and-death",
+   "date": {
+    "cover": "2013-04",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 17\" (rev 3436543, fetched 2026-11-15): cover date 2013-04",
+    "order": {
+     "date": "2013-02-20",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #17 [Direct Sales]\" (https://www.comics.org/api/issue/1079790/?format=json, fetched 2026-11-16): on sale 2013-02-20"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Aaron Kuder"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "cameo"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-18",
    "series": "Green Lantern",
    "vol": "2011",
@@ -788,6 +2125,82 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-18",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "18",
+   "title": "Green Lantern Corps (2011) #18",
+   "arc": "green-lantern-corps-willpower",
+   "date": {
+    "cover": "2013-05",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 18\" (rev 3436400, fetched 2026-11-15): cover date 2013-05",
+    "order": {
+     "date": "2013-03-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #18\" (https://www.comics.org/api/issue/1094418/?format=json, fetched 2026-11-16): on sale 2013-03-13"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "ChrisCross"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-18",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "18",
+   "title": "Green Lantern: New Guardians (2011) #18",
+   "arc": "green-lantern-new-guardians-new-guardians-love-and-death",
+   "date": {
+    "cover": "2013-05",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 18\" (rev 3669652, fetched 2026-11-15): cover date 2013-05",
+    "order": {
+     "date": "2013-03-20",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #18 [Direct Sales]\" (https://www.comics.org/api/issue/1095293/?format=json, fetched 2026-11-16): on sale 2013-03-20"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Hendry Prasetya",
+     "Jim Calafiore",
+     "Javier Pulido"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-19",
    "series": "Green Lantern",
    "vol": "2011",
@@ -826,6 +2239,76 @@
    "coreFor": [
     "hal-jordan",
     "simon-baz"
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-19",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "19",
+   "title": "Green Lantern Corps (2011) #19",
+   "arc": "green-lantern-corps-willpower",
+   "date": {
+    "cover": "2013-06",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 19\" (rev 3436401, fetched 2026-11-15): cover date 2013-06",
+    "order": {
+     "date": "2013-04-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #19 [Direct Sales]\" (https://www.comics.org/api/issue/1100084/?format=json, fetched 2026-11-16): on sale 2013-04-10"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-19",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "19",
+   "title": "Green Lantern: New Guardians (2011) #19",
+   "arc": "green-lantern-new-guardians-new-guardians-love-and-death",
+   "date": {
+    "cover": "2013-06",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 19\" (rev 3925617, fetched 2026-11-15): cover date 2013-06",
+    "order": {
+     "date": "2013-04-17",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #19 [Direct Sales]\" (https://www.comics.org/api/issue/1103237/?format=json, fetched 2026-11-16): on sale 2013-04-17"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Andres Guinaldo"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "minor"
+    }
    ]
   },
   {
@@ -900,6 +2383,80 @@
     "kyle-rayner",
     "simon-baz",
     "jessica-cruz"
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-20",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "20",
+   "title": "Green Lantern Corps (2011) #20",
+   "arc": "green-lantern-corps-willpower",
+   "date": {
+    "cover": "2013-07",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 20\" (rev 3688975, fetched 2026-11-15): cover date 2013-07",
+    "order": {
+     "date": "2013-05-08",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #20 [Direct Sales]\" (https://www.comics.org/api/issue/1110170/?format=json, fetched 2026-11-16): on sale 2013-05-08"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-20",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "20",
+   "title": "Green Lantern: New Guardians (2011) #20",
+   "arc": "green-lantern-new-guardians-new-guardians-love-and-death",
+   "date": {
+    "cover": "2013-07",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 20\" (rev 3669654, fetched 2026-11-15): cover date 2013-07",
+    "order": {
+     "date": "2013-05-22",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #20 [Direct Sales]\" (https://www.comics.org/api/issue/1115046/?format=json, fetched 2026-11-16): on sale 2013-05-22"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Andres Guinaldo"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    }
    ]
   }
  ]

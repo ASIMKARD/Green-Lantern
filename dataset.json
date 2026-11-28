@@ -3499,6 +3499,632 @@
    }
   },
   {
+   "id": "green-lantern-corps-fearsome",
+   "name": "Fearsome",
+   "era": "new-52",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2011",
+   "blurb": "Collected in Green Lantern Corps: Fearsome (2012).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Geraldo Borges",
+     "Claude St. Aubin"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-alpha-war",
+   "name": "Alpha War",
+   "era": "new-52",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2012",
+   "blurb": "Collected in Green Lantern Corps: Alpha War (2013).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-rise-of-the-third-army",
+   "name": "Rise of the Third Army",
+   "era": "new-52",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2012",
+   "blurb": "Collected in Green Lantern Corps: Alpha War (2013).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "CAFU"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-willpower",
+   "name": "Willpower",
+   "era": "new-52",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2013",
+   "blurb": "Collected in Green Lantern Corps: Willpower (2013).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "ChrisCross"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-rebuild",
+   "name": "Rebuild",
+   "era": "lights-out",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2013",
+   "blurb": "Collected in Green Lantern Corps: Rebuild (2014).",
+   "credits": {
+    "writers": [
+     "Van Jensen",
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Bernard Chang",
+     "Victor Drujiniu",
+     "Ivan Fernandez",
+     "Allan Jefferson",
+     "Sean Chen"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-uprising",
+   "name": "Uprising",
+   "era": "lights-out",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Green Lantern Corps: Uprising (2015).",
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang",
+     "Scott Kolins",
+     "Chris Batista"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-test-of-wills",
+   "name": "Test of Wills",
+   "era": "lights-out",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Green Lantern: Test of Wills (2014).",
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-reckoning",
+   "name": "Reckoning",
+   "era": "lights-out",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Green Lantern Corps: Reckoning (2015).",
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang",
+     "Mirko Colak"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-annual-rise-of-the-third-army",
+   "name": "Rise of the Third Army",
+   "era": "new-52",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2013",
+   "blurb": "Collected in Green Lantern Corps: Willpower (2013).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "ChrisCross"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-annual-uprising",
+   "name": "Uprising",
+   "era": "lights-out",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Green Lantern Corps: Uprising (2015).",
+   "credits": {
+    "writers": [
+     "Van Jensen",
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Neil Edwards",
+     "Tom Derenick"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-futures-end-the-death-dealer",
+   "name": "The Death Dealer",
+   "era": "lights-out",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "year": "2014",
+   "blurb": "Collected in Green Lantern John Stewart: A Celebration of 50 Years (2021).",
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Igor Lima"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-new-guardians-new-guardians-the-ring-bearer",
+   "name": "New Guardians: The Ring Bearer",
+   "era": "new-52",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2011",
+   "blurb": "Collected in Green Lantern: New Guardians: The Ring Bearer (2012).",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham",
+     "Harvey Tolibao"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-new-guardians-new-guardians-beyond-hope",
+   "name": "New Guardians: Beyond Hope",
+   "era": "new-52",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2012",
+   "blurb": "Collected in Green Lantern: New Guardians: Beyond Hope (2014).",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham",
+     "Tomás Giorello"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-new-guardians-rise-of-the-third-army",
+   "name": "Rise of the Third Army",
+   "era": "new-52",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2012",
+   "blurb": "Collected in Green Lantern: New Guardians: Love and Death (2014).",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Aaron Kuder",
+     "Andrei Bressan",
+     "Amilcar Pinna"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-new-guardians-new-guardians-love-and-death",
+   "name": "New Guardians: Love and Death",
+   "era": "new-52",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2013",
+   "blurb": "Collected in Green Lantern: New Guardians: Love and Death (2014).",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Andres Guinaldo",
+     "Aaron Kuder",
+     "Hendry Prasetya",
+     "Jim Calafiore",
+     "Javier Pulido"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-new-guardians-new-guardians-gods-and-monsters",
+   "name": "New Guardians: Gods and Monsters",
+   "era": "lights-out",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2013",
+   "blurb": "Collected in Green Lantern: New Guardians: Gods and Monsters (2014).",
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Geraldo Borges",
+     "Bradley Walker",
+     "Andrei Bressan"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-new-guardians-new-guardians-the-godkillers",
+   "name": "New Guardians: The Godkillers",
+   "era": "lights-out",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Green Lantern: New Guardians: The Godkillers (2015).",
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Diogenes Neves",
+     "Bradley Walker",
+     "Rodney Buchemi"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-new-guardians-new-guardians-storming-the-gates",
+   "name": "New Guardians: Storming the Gates",
+   "era": "lights-out",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Green Lantern: New Guardians: Storming the Gates (2015).",
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Diogenes Neves",
+     "Brad Walker",
+     "Rodney Buchemi",
+     "Ronan Cliquet",
+     "Roge Antonio"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-new-guardians-annual-rise-of-the-third-army",
+   "name": "Rise of the Third Army",
+   "era": "new-52",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2013",
+   "credits": {
+    "writers": [
+     "Keith Giffen"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-new-guardians-annual-new-guardians-the-godkill",
+   "name": "New Guardians: The Godkillers",
+   "era": "lights-out",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Green Lantern: New Guardians: The Godkillers (2015).",
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Stephen Segovia",
+     "Edgar Salazar",
+     "Jed Dougherty"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-new-guardians-futures-end-the-test",
+   "name": "The Test",
+   "era": "lights-out",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "year": "2014",
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-the-lost-army-lost-army",
+   "name": "Lost Army",
+   "era": "renegade",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2015",
+   "blurb": "Collected in Green Lantern Corps: Lost Army (2016).",
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Jesús Saíz",
+     "Cliff Richards",
+     "Javier Piña"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-edge-of-oblivion-edge-of-oblivion",
+   "name": "Edge of Oblivion",
+   "era": "renegade",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2016",
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-edge-of-oblivion-the-lost",
+   "name": "The Lost",
+   "era": "renegade",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2016",
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-edge-of-oblivion-lessons-learned",
+   "name": "Lessons Learned",
+   "era": "renegade",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2016",
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-edge-of-oblivion-captive",
+   "name": "Captive",
+   "era": "renegade",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2016",
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Aaron Kuder",
+     "Ardian Syaf"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-edge-of-oblivion-broken-illusions",
+   "name": "Broken Illusions",
+   "era": "renegade",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2016",
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Scott McDaniel",
+     "Ardian Syaf",
+     "Cliff Richards"
+    ]
+   }
+  },
+  {
    "id": "rage-of-the-red-lanterns",
    "name": "Rage of the Red Lanterns",
    "era": "secret-origin",

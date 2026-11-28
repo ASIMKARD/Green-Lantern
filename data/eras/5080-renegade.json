@@ -34,6 +34,41 @@
    ]
   },
   {
+   "issueId": "green-lantern-the-lost-army-2015-1",
+   "series": "Green Lantern: The Lost Army",
+   "vol": "2015",
+   "num": "1",
+   "title": "Green Lantern: The Lost Army (2015) #1",
+   "arc": "green-lantern-the-lost-army-lost-army",
+   "date": {
+    "cover": "2015-08",
+    "source": "DC Database, \"Green Lantern: The Lost Army Vol 1 1\" (rev 3849915, fetched 2026-11-15): cover date 2015-08",
+    "order": {
+     "date": "2015-06-24",
+     "source": "Grand Comics Database, \"Green Lantern: Lost Army (2015 series) #1\" (https://www.comics.org/api/issue/1430068/?format=json, fetched 2026-11-16): on sale 2015-06-24"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Jesús Saíz"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-42",
    "series": "Green Lantern",
    "vol": "2011",
@@ -61,6 +96,41 @@
     {
      "who": "hal-jordan",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-the-lost-army-2015-2",
+   "series": "Green Lantern: The Lost Army",
+   "vol": "2015",
+   "num": "2",
+   "title": "Green Lantern: The Lost Army (2015) #2",
+   "arc": "green-lantern-the-lost-army-lost-army",
+   "date": {
+    "cover": "2015-09",
+    "source": "DC Database, \"Green Lantern: The Lost Army Vol 1 2\" (rev 3436591, fetched 2026-11-15): cover date 2015-09",
+    "order": {
+     "date": "2015-07-15",
+     "source": "Grand Comics Database, \"Green Lantern: Lost Army (2015 series) #2\" (https://www.comics.org/api/issue/1435703/?format=json, fetched 2026-11-16): on sale 2015-07-15"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Jesús Saíz"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
     }
    ]
   },
@@ -96,6 +166,46 @@
    ]
   },
   {
+   "issueId": "green-lantern-the-lost-army-2015-3",
+   "series": "Green Lantern: The Lost Army",
+   "vol": "2015",
+   "num": "3",
+   "title": "Green Lantern: The Lost Army (2015) #3",
+   "arc": "green-lantern-the-lost-army-lost-army",
+   "date": {
+    "cover": "2015-10",
+    "source": "DC Database, \"Green Lantern: The Lost Army Vol 1 3\" (rev 3436592, fetched 2026-11-15): cover date 2015-10",
+    "order": {
+     "date": "2015-08-19",
+     "source": "Grand Comics Database, \"Green Lantern: Lost Army (2015 series) #3\" (https://www.comics.org/api/issue/1448796/?format=json, fetched 2026-11-16): on sale 2015-08-19"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Jesús Saíz",
+     "Cliff Richards"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-44",
    "series": "Green Lantern",
    "vol": "2011",
@@ -124,6 +234,41 @@
     {
      "who": "hal-jordan",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-the-lost-army-2015-4",
+   "series": "Green Lantern: The Lost Army",
+   "vol": "2015",
+   "num": "4",
+   "title": "Green Lantern: The Lost Army (2015) #4",
+   "arc": "green-lantern-the-lost-army-lost-army",
+   "date": {
+    "cover": "2015-11",
+    "source": "DC Database, \"Green Lantern: The Lost Army Vol 1 4\" (rev 3436593, fetched 2026-11-15): cover date 2015-11",
+    "order": {
+     "date": "2015-09-16",
+     "source": "Grand Comics Database, \"Green Lantern: Lost Army (2015 series) #4\" (https://www.comics.org/api/issue/1457929/?format=json, fetched 2026-11-16): on sale 2015-09-16"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Javier Piña"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
     }
    ]
   },
@@ -190,6 +335,41 @@
    ]
   },
   {
+   "issueId": "green-lantern-the-lost-army-2015-5",
+   "series": "Green Lantern: The Lost Army",
+   "vol": "2015",
+   "num": "5",
+   "title": "Green Lantern: The Lost Army (2015) #5",
+   "arc": "green-lantern-the-lost-army-lost-army",
+   "date": {
+    "cover": "2015-12",
+    "source": "DC Database, \"Green Lantern: The Lost Army Vol 1 5\" (rev 3436594, fetched 2026-11-15): cover date 2015-12",
+    "order": {
+     "date": "2015-10-21",
+     "source": "Grand Comics Database, \"Green Lantern: Lost Army (2015 series) #5\" (https://www.comics.org/api/issue/1478522/?format=json, fetched 2026-11-16): on sale 2015-10-21"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Jesús Saíz"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-46",
    "series": "Green Lantern",
    "vol": "2011",
@@ -217,6 +397,49 @@
     {
      "who": "hal-jordan",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-the-lost-army-2015-6",
+   "series": "Green Lantern: The Lost Army",
+   "vol": "2015",
+   "num": "6",
+   "title": "Green Lantern: The Lost Army (2015) #6",
+   "arc": "green-lantern-the-lost-army-lost-army",
+   "date": {
+    "cover": "2016-01",
+    "source": "DC Database, \"Green Lantern: The Lost Army Vol 1 6\" (rev 3635216, fetched 2026-11-15): cover date 2016-01",
+    "order": {
+     "date": "2015-11-18",
+     "source": "Grand Comics Database, \"Green Lantern: Lost Army (2015 series) #6\" (https://www.comics.org/api/issue/1499621/?format=json, fetched 2026-11-16): on sale 2015-11-18"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Jesús Saíz"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "minor"
     }
    ]
   },
@@ -285,6 +508,45 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-edge-of-oblivion-2016-1",
+   "series": "Green Lantern Corps: Edge of Oblivion",
+   "vol": "2016",
+   "num": "1",
+   "title": "Green Lantern Corps: Edge of Oblivion (2016) #1",
+   "arc": "green-lantern-corps-edge-of-oblivion-edge-of-oblivion",
+   "date": {
+    "cover": "2016-03",
+    "source": "DC Database, \"Green Lantern Corps: Edge of Oblivion Vol 1 1\" (rev 3436443, fetched 2026-11-15): cover date 2016-03",
+    "order": {
+     "date": "2016-01-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps: Edge of Oblivion (2016 series) #1\" (https://www.comics.org/api/issue/1524810/?format=json, fetched 2026-11-16): on sale 2016-01-13"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-49",
    "series": "Green Lantern",
    "vol": "2011",
@@ -312,6 +574,45 @@
    "presence": [
     {
      "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-edge-of-oblivion-2016-2",
+   "series": "Green Lantern Corps: Edge of Oblivion",
+   "vol": "2016",
+   "num": "2",
+   "title": "Green Lantern Corps: Edge of Oblivion (2016) #2",
+   "arc": "green-lantern-corps-edge-of-oblivion-the-lost",
+   "date": {
+    "cover": "2016-04",
+    "source": "DC Database, \"Green Lantern Corps: Edge of Oblivion Vol 1 2\" (rev 3642770, fetched 2026-11-15): cover date 2016-04",
+    "order": {
+     "date": "2016-02-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps: Edge of Oblivion (2016 series) #2 [Direct Sales]\" (https://www.comics.org/api/issue/1533271/?format=json, fetched 2026-11-16): on sale 2016-02-10"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
      "grade": "major"
     }
    ]
@@ -349,6 +650,45 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-edge-of-oblivion-2016-3",
+   "series": "Green Lantern Corps: Edge of Oblivion",
+   "vol": "2016",
+   "num": "3",
+   "title": "Green Lantern Corps: Edge of Oblivion (2016) #3",
+   "arc": "green-lantern-corps-edge-of-oblivion-lessons-learned",
+   "date": {
+    "cover": "2016-05",
+    "source": "DC Database, \"Green Lantern Corps: Edge of Oblivion Vol 1 3\" (rev 3436445, fetched 2026-11-15): cover date 2016-05",
+    "order": {
+     "date": "2016-03-09",
+     "source": "Grand Comics Database, \"Green Lantern Corps: Edge of Oblivion (2016 series) #3 [Direct Sales]\" (https://www.comics.org/api/issue/1544785/?format=json, fetched 2026-11-16): on sale 2016-03-09"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-51",
    "series": "Green Lantern",
    "vol": "2011",
@@ -380,6 +720,46 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-edge-of-oblivion-2016-4",
+   "series": "Green Lantern Corps: Edge of Oblivion",
+   "vol": "2016",
+   "num": "4",
+   "title": "Green Lantern Corps: Edge of Oblivion (2016) #4",
+   "arc": "green-lantern-corps-edge-of-oblivion-captive",
+   "date": {
+    "cover": "2016-06",
+    "source": "DC Database, \"Green Lantern Corps: Edge of Oblivion Vol 1 4\" (rev 3436446, fetched 2026-11-15): cover date 2016-06",
+    "order": {
+     "date": "2016-04-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps: Edge of Oblivion (2016 series) #4 [Direct Sales]\" (https://www.comics.org/api/issue/1554795/?format=json, fetched 2026-11-16): on sale 2016-04-13"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Aaron Kuder",
+     "Ardian Syaf"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-52",
    "series": "Green Lantern",
    "vol": "2011",
@@ -406,6 +786,47 @@
    "presence": [
     {
      "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-edge-of-oblivion-2016-5",
+   "series": "Green Lantern Corps: Edge of Oblivion",
+   "vol": "2016",
+   "num": "5",
+   "title": "Green Lantern Corps: Edge of Oblivion (2016) #5",
+   "arc": "green-lantern-corps-edge-of-oblivion-broken-illusions",
+   "date": {
+    "cover": "2016-07",
+    "source": "DC Database, \"Green Lantern Corps: Edge of Oblivion Vol 1 5\" (rev 3702532, fetched 2026-11-15): cover date 2016-07",
+    "order": {
+     "date": "2016-05-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps: Edge of Oblivion (2016 series) #5 [Direct Sales]\" (https://www.comics.org/api/issue/1566661/?format=json, fetched 2026-11-16): on sale 2016-05-11"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Scott McDaniel",
+     "Ardian Syaf",
+     "Cliff Richards"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
      "grade": "major"
     }
    ]
