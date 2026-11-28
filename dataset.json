@@ -4125,6 +4125,326 @@
    }
   },
   {
+   "id": "green-lantern-corps-edge-of-oblivion-last-chance",
+   "name": "Last Chance",
+   "era": "rebirth-2016",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2016",
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Scott McDaniel",
+     "Jack Herbert"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-new-world-rising",
+   "name": "New World Rising",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2025",
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-broken-wings",
+   "name": "Broken Wings",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2025",
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-ruff-ryders",
+   "name": "Ruff Ryders",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2025",
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-ride-along",
+   "name": "Ride Along",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2025",
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "V. Ken Marion",
+     "Amancay Nahuelpan"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-getaway",
+   "name": "Getaway!",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2025",
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "V. Ken Marion",
+     "Serg Acuña"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-keep-your-head-up",
+   "name": "Keep Your Head Up",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2025",
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "Amancay Nahuelpan"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-back-to-life",
+   "name": "Back to Life",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2026",
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Ig Guara",
+     "Fernando Pasarin",
+     "Will Conrad",
+     "Oclair Albert"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-fire-desire",
+   "name": "Fire Desire",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2026",
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Will Conrad",
+     "French Carlomagno",
+     "Max Dunbar"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-seek-and-destroy",
+   "name": "Seek and Destroy",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2026",
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Will Conrad",
+     "Oclair Albert",
+     "Jason Paz"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-war-for-oa",
+   "name": "War for Oa",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2026",
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Juan José Ryp"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-guy-gardner-born-again",
+   "name": "Guy Gardner - Born Again?",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2026",
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Juan José Ryp",
+     "Will Conrad",
+     "Ig Guara",
+     "Oclair Albert",
+     "Jason Paz"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-be-thankful-for-what-you-got",
+   "name": "Be Thankful for What You Got",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2026",
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Oclair Albert",
+     "Juan José Ryp"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-footsteps-in-the-dark",
+   "name": "Footsteps in the Dark",
+   "era": "dawn-of-dc",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "2026",
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Serg Acuña",
+     "Vasco Georgiev"
+    ]
+   }
+  },
+  {
    "id": "rage-of-the-red-lanterns",
    "name": "Rage of the Red Lanterns",
    "era": "secret-origin",

@@ -334,7 +334,15 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - **Lights Out to Godhead, 44 rows:** Green Lantern Corps (2011) #21–40 and Annual #2, New Guardians #21–40 and Annual #2, the two Futures End one-shots. Their Futures End tags count under the timeline rule.
        - **Renegade and the Lost Army, 11 rows:** The Lost Army #1–6, Edge of Oblivion #1–5.
        - **Each:** the order equals stage 1's; the independent pass gives 509, 553 and 564 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures; no committed row or pick changed.
-     - **Next: sub-era 10, Hal Jordan and the Corps; Green Lanterns** (1 row, Edge of Oblivion #6), then **sub-era 13, Dawn of DC to today** (22 rows, with the Tales of the GLC: Guy Gardner #1 placement). Sub-eras 11 and 12 have no stage-3 rows.
+     - **Sub-eras 10 and 13: committed together** (clean reports; one test run). Built v5 (`a28e591a1d64`); 588 rows (587 issues and the gap note); gate 0 warnings; harness 1843, layout 490, 0 failed.
+       - **Hal Jordan and the Corps; Green Lanterns, 1 row:** Edge of Oblivion #6. By on-sale date (8 Jun 2016) it reads between Green Lanterns: Rebirth #1 (1 Jun) and Green Lanterns #1 (15 Jun), as in stage 1's approved order.
+       - **Dawn of DC to today, 22 rows:** Green Lantern Corps (2025) #1–22.
+         - **Placement:** Tales of the GLC: Guy Gardner #1 now reads just before #13 (John, 28 Nov; T6).
+         - **The order fix:** Green Lantern (2023) #41's `seq` goes from 1 to 2, so First Light part 3 follows part 2 (Green Lantern Corps (2025) #22) in January 2027. The DC Database story titles and the GCD's dates (11 and 25 Nov 2026) agree, so the chapter-order rule settles it. It is the stage's only change to a committed row. With the fix taken out, the order check fails at those two rows.
+         - One cross-month note already agrees.
+       - **Each:** the order equals stage 1's, with the placements; the independent pass gives 565 and 587 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures.
+     - **Stage 3 is complete: 205 Corps rows in 11 sub-eras, no questions** (sub-eras 11 and 12 have no stage-3 rows). `change-report-stage3.md` (Research-Repo) has every sub-era in its own section, for John's one-pass check.
+     - **Next: stop before the stage's go-live PR (v2).** The branch's `data.js` is rebuilt against `main`'s (v1), so it goes live as v2.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -448,7 +456,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 0 | Setup | done and pushed (15 Nov) |
 | 1 | Arc spine | approved (20 Nov); Research-Repo#6 merged (`a43c300`, 21 Nov) |
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
-| 3 | Green Lantern Corps and New Guardians | in progress (Green Lantern #2): sub-eras 1–9 committed (28 Nov) |
+| 3 | Green Lantern Corps and New Guardians | **complete (Green Lantern #2, 28 Nov):** 205 rows in 11 sub-eras; stop before the go-live PR (v2) |
 | 4 | Spectrum spin-offs | — |
 | 5 | Canonical events, with T3 | — |
 | 6 | Pre-2004 landmarks | — |
