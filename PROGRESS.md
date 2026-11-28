@@ -342,7 +342,8 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          - One cross-month note already agrees.
        - **Each:** the order equals stage 1's, with the placements; the independent pass gives 565 and 587 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures.
      - **Stage 3 is complete: 205 Corps rows in 11 sub-eras, no questions** (sub-eras 11 and 12 have no stage-3 rows). `change-report-stage3.md` (Research-Repo) has every sub-era in its own section, for John's one-pass check.
-     - **Next: stop before the stage's go-live PR (v2).** The branch's `data.js` is rebuilt against `main`'s (v1), so it goes live as v2.
+     - **Go-live is v2:** the branch's `data.js` was rebuilt against `main`'s (v1). Only `version` changed (5 → 2); the build is `a28e591a1d64`. `--check` is fresh, the gate passes, and harness 1843 and layout 490 have 0 failed.
+     - **Next: stopped before the stage's go-live PR (v2),** for John's one-pass check of all of stage 3 (`change-report-stage3.md`). After his merge, every file is verified live by hash.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
