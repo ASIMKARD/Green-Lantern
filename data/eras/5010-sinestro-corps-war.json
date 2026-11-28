@@ -53,6 +53,33 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-14",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "14",
+   "title": "Green Lantern Corps (2006) #14",
+   "arc": "green-lantern-corps-the-sinestro-corps-war",
+   "date": {
+    "cover": "2007-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 14\" (rev 3993427, fetched 2026-11-15): cover date 2007-09",
+    "order": {
+     "date": "2007-07-25",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #14 [First Printing]\" (https://www.comics.org/api/issue/360730/?format=json, fetched 2026-11-16): on sale 2007-07-25"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Angel Unzueta"
+    ]
+   },
+   "core": true
+  },
+  {
    "issueId": "green-lantern-2005-22",
    "series": "Green Lantern",
    "vol": "2005",
@@ -101,6 +128,33 @@
     "guy-gardner",
     "kyle-rayner"
    ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-15",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "15",
+   "title": "Green Lantern Corps (2006) #15",
+   "arc": "green-lantern-corps-the-sinestro-corps-war",
+   "date": {
+    "cover": "2007-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 15\" (rev 3993429, fetched 2026-11-15): cover date 2007-10",
+    "order": {
+     "date": "2007-08-22",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #15 [First Printing]\" (https://www.comics.org/api/issue/360731/?format=json, fetched 2026-11-16): on sale 2007-08-22"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Angel Unzueta"
+    ]
+   },
+   "core": true
   },
   {
    "issueId": "green-lantern-2005-23",
@@ -153,6 +207,42 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-16",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "16",
+   "title": "Green Lantern Corps (2006) #16",
+   "arc": "green-lantern-corps-the-sinestro-corps-war",
+   "date": {
+    "cover": "2007-11",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 16\" (rev 3993430, fetched 2026-11-15): cover date 2007-11",
+    "order": {
+     "date": "2007-10-03",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #16\" (https://www.comics.org/api/issue/374992/?format=json, fetched 2026-11-16): on sale 2007-10-03"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Angel Unzueta"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "hal-jordan"
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-24",
    "series": "Green Lantern",
    "vol": "2005",
@@ -200,6 +290,85 @@
     "john-stewart",
     "guy-gardner",
     "kyle-rayner"
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-17",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "17",
+   "title": "Green Lantern Corps (2006) #17",
+   "arc": "green-lantern-corps-the-sinestro-corps-war",
+   "date": {
+    "cover": "2007-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 17\" (rev 3993431, fetched 2026-11-15): cover date 2007-12",
+    "order": {
+     "date": "2007-10-24",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #17\" (https://www.comics.org/api/issue/374993/?format=json, fetched 2026-11-16): on sale 2007-10-24"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Pascal Alixe",
+     "Angel Unzueta",
+     "Dustin Nguyen",
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "guy-gardner"
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-18",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "18",
+   "title": "Green Lantern Corps (2006) #18",
+   "arc": "green-lantern-corps-the-sinestro-corps-war",
+   "date": {
+    "cover": "2008-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 18\" (rev 3993432, fetched 2026-11-15): cover date 2008-01",
+    "order": {
+     "date": "2007-11-28",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #18\" (https://www.comics.org/api/issue/374994/?format=json, fetched 2026-11-16): on sale 2007-11-28"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Jamal Igle"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "john-stewart",
+    "guy-gardner"
    ]
   },
   {
@@ -266,6 +435,46 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-19",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "19",
+   "title": "Green Lantern Corps (2006) #19",
+   "arc": "green-lantern-corps-the-sinestro-corps-war",
+   "date": {
+    "cover": "2008-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 19\" (rev 3635008, fetched 2026-11-15): cover date 2008-02",
+    "order": {
+     "date": "2007-12-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #19\" (https://www.comics.org/api/issue/395068/?format=json, fetched 2026-11-16): on sale 2007-12-12"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "guy-gardner",
+    "kyle-rayner"
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-26",
    "series": "Green Lantern",
    "vol": "2005",
@@ -294,6 +503,50 @@
     {
      "who": "john-stewart",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-20",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "20",
+   "title": "Green Lantern Corps (2006) #20",
+   "arc": "green-lantern-corps-ring-quest",
+   "date": {
+    "cover": "2008-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 20\" (rev 3969245, fetched 2026-11-15): cover date 2008-03",
+    "order": {
+     "date": "2008-01-09",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #20\" (https://www.comics.org/api/issue/404705/?format=json, fetched 2026-11-16): on sale 2008-01-09"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Carlos Magno"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
     }
    ]
   },
@@ -333,6 +586,37 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-21",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "21",
+   "title": "Green Lantern Corps (2006) #21",
+   "arc": "green-lantern-corps-the-curse-of-the-alpha-lantern",
+   "date": {
+    "cover": "2008-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 21\" (rev 3312642, fetched 2026-11-15): cover date 2008-04",
+    "order": {
+     "date": "2008-02-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #21\" (https://www.comics.org/api/issue/404706/?format=json, fetched 2026-11-16): on sale 2008-02-13"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Sterling Gates"
+    ],
+    "artists": [
+     "Nelson DeCastro"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-28",
    "series": "Green Lantern",
    "vol": "2005",
@@ -364,6 +648,189 @@
     {
      "who": "john-stewart",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-22",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "22",
+   "title": "Green Lantern Corps (2006) #22",
+   "arc": "green-lantern-corps-the-curse-of-the-alpha-lantern",
+   "date": {
+    "cover": "2008-05",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 22\" (rev 3850978, fetched 2026-11-15): cover date 2008-05",
+    "order": {
+     "date": "2008-03-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #22\" (https://www.comics.org/api/issue/404707/?format=json, fetched 2026-11-16): on sale 2008-03-12"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Sterling Gates"
+    ],
+    "artists": [
+     "Nelson DeCastro"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-23",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "23",
+   "title": "Green Lantern Corps (2006) #23",
+   "arc": "green-lantern-corps-ring-quest",
+   "date": {
+    "cover": "2008-06",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 23\" (rev 3768480, fetched 2026-11-15): cover date 2008-06",
+    "order": {
+     "date": "2008-04-09",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #23\" (https://www.comics.org/api/issue/514625/?format=json, fetched 2026-11-16): on sale 2008-04-09"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-24",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "24",
+   "title": "Green Lantern Corps (2006) #24",
+   "arc": "green-lantern-corps-ring-quest",
+   "date": {
+    "cover": "2008-07",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 24\" (rev 3850858, fetched 2026-11-15): cover date 2008-07",
+    "order": {
+     "date": "2008-05-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #24\" (https://www.comics.org/api/issue/514626/?format=json, fetched 2026-11-16): on sale 2008-05-14"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-25",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "25",
+   "title": "Green Lantern Corps (2006) #25",
+   "arc": "green-lantern-corps-ring-quest",
+   "date": {
+    "cover": "2008-08",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 25\" (rev 3635012, fetched 2026-11-15): cover date 2008-08",
+    "order": {
+     "date": "2008-06-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #25\" (https://www.comics.org/api/issue/514627/?format=json, fetched 2026-11-16): on sale 2008-06-11"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-26",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "26",
+   "title": "Green Lantern Corps (2006) #26",
+   "arc": "green-lantern-corps-ring-quest",
+   "date": {
+    "cover": "2008-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 26\" (rev 3635013, fetched 2026-11-15): cover date 2008-09",
+    "order": {
+     "date": "2008-07-23",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #26\" (https://www.comics.org/api/issue/535400/?format=json, fetched 2026-11-16): on sale 2008-07-23"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "cameo"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
     }
    ]
   }

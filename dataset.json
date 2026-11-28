@@ -2852,6 +2852,215 @@
    }
   },
   {
+   "id": "green-lantern-corps-recharge-recharge",
+   "name": "Recharge",
+   "era": "rebirth",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2005",
+   "blurb": "Collected in Green Lantern Corps: Recharge (2006).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-to-be-a-lantern",
+   "name": "To Be a Lantern",
+   "era": "rebirth",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2006",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 1 (2023).",
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Dave Gibbons"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-the-dark-side-of-green",
+   "name": "The Dark Side of Green",
+   "era": "rebirth",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2007",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 1 (2023).",
+   "credits": {
+    "writers": [
+     "Dave Gibbons",
+     "Keith Champagne"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Dave Gibbons",
+     "Tom Nguyen"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-the-sinestro-corps-war",
+   "name": "The Sinestro Corps War",
+   "era": "sinestro-corps-war",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Barebones",
+   "importance": 5,
+   "year": "2007",
+   "blurb": "Collected in Green Lantern: The Sinestro Corps War Vol. 1 (2008).",
+   "credits": {
+    "writers": [
+     "Dave Gibbons",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Angel Unzueta",
+     "Pascal Alixe",
+     "Dustin Nguyen",
+     "Jamal Igle"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-ring-quest",
+   "name": "Ring Quest",
+   "era": "sinestro-corps-war",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2008",
+   "blurb": "Collected in Green Lantern Corps: Ring Quest (None).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Carlos Magno"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-the-curse-of-the-alpha-lantern",
+   "name": "The Curse of the Alpha-Lantern",
+   "era": "sinestro-corps-war",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2008",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 1 (2023).",
+   "credits": {
+    "writers": [
+     "Sterling Gates"
+    ],
+    "artists": [
+     "Nelson DeCastro"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-eye-of-the-beholder",
+   "name": "Eye of the Beholder",
+   "era": "secret-origin",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2008",
+   "blurb": "Collected in Green Lantern Corps: Sins of the Star Sapphire (2009).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Luke Ross"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-sins-of-the-star-sapphire",
+   "name": "Sins of the Star Sapphire",
+   "era": "secret-origin",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2008",
+   "blurb": "Collected in Green Lantern Corps: Sins of the Star Sapphire (2009).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-emerald-eclipse",
+   "name": "Emerald Eclipse",
+   "era": "secret-origin",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2009",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 1 (2023).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
    "id": "rage-of-the-red-lanterns",
    "name": "Rage of the Red Lanterns",
    "era": "secret-origin",

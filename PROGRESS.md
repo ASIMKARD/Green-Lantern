@@ -299,7 +299,29 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - They include the app shell, `data.js` (live v1, build `5dd787a012e7`, 383 rows) and `sw.js`, the 12 fonts, the 3 icons, the manifest, `qrcode.js`, the workbook and `.nojekyll`.
        - The other 2 are `.github/workflows/*.yml`, which Pages never publishes (404).
      - John merged Research-Repo #7 (stage 2) and #8 (this session's folder).
-   - **Next: stage 3,** Green Lantern Corps and New Guardians (`PLAN.md`), in a new session. It applies the T6 placements its issues hold: Tales of the GLC: Guy Gardner #1 before Green Lantern Corps (2025) #13 (`t6-placements.json`).
+   - **Stage 3, the Corps books (Green Lantern #2, from 28 Nov).** John's instructions, 28 Nov:
+     - the volumes are Green Lantern Corps (2006, 2011, 2025), Recharge, Emerald Warriors, New Guardians, Lost Army, Edge of Oblivion and War of the GLs: Aftermath;
+     - work on a branch from `main` (`7e5301e`, v1), the way stage 2 did;
+     - apply Tales of the GLC: Guy Gardner #1, just before Green Lantern Corps (2025) #13;
+     - stop before the stage's go-live PR (v2).
+     - **The research:** Research-Repo `sessions/2026-11-26-green-lantern-2/`. The scripts are ports of stage 2's, reading Green Lantern #1's folder and writing nothing there:
+       - `stage3.py` adds the stage-3 rows of a sub-era to the rows as committed, by stage 2's rules, plus T6's cited ordering dates, and builds with this repo's `tools/build.py`;
+       - `verify_order3.py` is the independent pass, with John's decisions since stage 1 as inputs;
+       - `stage3_checks.py` and `report_stage3.py` give the three checks and the reports; the collections check counts both stages' rows;
+       - `stage3-decisions.json` holds each sub-era's status and the placement.
+     - **Sub-eras 1–3: committed together** (clean reports; one test run). Built v2 (`1b4c15179c53`); 426 rows; gate 0 warnings; harness 1843, layout 490, 0 failed.
+       - **Rebirth, 18 rows:** Green Lantern Corps: Recharge #1–5, Green Lantern Corps (2006) #1–13.
+       - **The Sinestro Corps War, 13 rows:** Green Lantern Corps (2006) #14–26.
+         - ★ the six SCW chapters, #14–19, with their per-Lantern picks.
+         - Two cross-month notes already agree, so nothing moves.
+         - #14 and #15 have none of the ten characters in their Appearances; they're named only in the synopsis.
+       - **Secret Origin to Agent Orange, 12 rows:** Green Lantern Corps (2006) #27–38.
+       - **Each:** the order equals stage 1's, with the placements; the independent pass gives 400, 413 and 425 checked, 0 mismatches.
+         - Rows match their pages (18/18, 13/13, 12/12).
+         - Every collection difference has its reason.
+         - The presence check passes with 0 failures.
+         - No committed row and no committed pick changed.
+     - **Next: sub-era 4, Blackest Night** (8 rows): `GL_REPO=<clean clone> python3 -I stage3.py blackest-night BUILD_DIR`, then `verify_order3.py BUILD_DIR --subset=stage3-blackest-night` and `report_stage3.py blackest-night`.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -413,7 +435,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 0 | Setup | done and pushed (15 Nov) |
 | 1 | Arc spine | approved (20 Nov); Research-Repo#6 merged (`a43c300`, 21 Nov) |
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
-| 3 | Green Lantern Corps and New Guardians | — |
+| 3 | Green Lantern Corps and New Guardians | in progress (Green Lantern #2): sub-eras 1–3 committed (28 Nov) |
 | 4 | Spectrum spin-offs | — |
 | 5 | Canonical events, with T3 | — |
 | 6 | Pre-2004 landmarks | — |
