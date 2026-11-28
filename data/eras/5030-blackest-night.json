@@ -95,6 +95,41 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-39",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "39",
+   "title": "Green Lantern Corps (2006) #39",
+   "arc": "green-lantern-corps-fade-to-black",
+   "date": {
+    "cover": "2009-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 39\" (rev 3855075, fetched 2026-11-15): cover date 2009-10",
+    "order": {
+     "date": "2009-08-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #39\" (https://www.comics.org/api/issue/670007/?format=json, fetched 2026-11-16): on sale 2009-08-12"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-45",
    "series": "Green Lantern",
    "vol": "2005",
@@ -135,6 +170,45 @@
    "core": true,
    "coreFor": [
     "john-stewart"
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-40",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "40",
+   "title": "Green Lantern Corps (2006) #40",
+   "arc": "green-lantern-corps-heart-of-darkness",
+   "date": {
+    "cover": "2009-11",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 40\" (rev 3980132, fetched 2026-11-15): cover date 2009-11",
+    "order": {
+     "date": "2009-09-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #40\" (https://www.comics.org/api/issue/675719/?format=json, fetched 2026-11-16): on sale 2009-09-10"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
    ]
   },
   {
@@ -186,6 +260,49 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-41",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "41",
+   "title": "Green Lantern Corps (2006) #41",
+   "arc": "green-lantern-corps-hungry-heart",
+   "date": {
+    "cover": "2009-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 41\" (rev 3635027, fetched 2026-11-15): cover date 2009-12",
+    "order": {
+     "date": "2009-10-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #41\" (https://www.comics.org/api/issue/681404/?format=json, fetched 2026-11-16): on sale 2009-10-14"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-47",
    "series": "Green Lantern",
    "vol": "2005",
@@ -234,6 +351,45 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-42",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "42",
+   "title": "Green Lantern Corps (2006) #42",
+   "arc": "green-lantern-corps-hungry-heart",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 42\" (rev 3635028, fetched 2026-11-15): cover date 2010-01",
+    "order": {
+     "date": "2009-11-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #42\" (https://www.comics.org/api/issue/681405/?format=json, fetched 2026-11-16): on sale 2009-11-11"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-48",
    "series": "Green Lantern",
    "vol": "2005",
@@ -277,6 +433,49 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-43",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "43",
+   "title": "Green Lantern Corps (2006) #43",
+   "arc": "green-lantern-corps-red-badge-of-rage",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 43\" (rev 3635029, fetched 2026-11-15): cover date 2010-02",
+    "order": {
+     "date": "2009-12-16",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #43 [Direct Sales]\" (https://www.comics.org/api/issue/690425/?format=json, fetched 2026-11-16): on sale 2009-12-16"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-49",
    "series": "Green Lantern",
    "vol": "2005",
@@ -308,6 +507,49 @@
     },
     {
      "who": "green-arrow",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-44",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "44",
+   "title": "Green Lantern Corps (2006) #44",
+   "arc": "green-lantern-corps-red-badge-of-rage",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 44\" (rev 3635030, fetched 2026-11-15): cover date 2010-03",
+    "order": {
+     "date": "2010-01-20",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #44 [Direct Sales]\" (https://www.comics.org/api/issue/703389/?format=json, fetched 2026-11-16): on sale 2010-01-20"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    },
+    {
+     "who": "star-sapphires",
      "grade": "minor"
     }
    ]
@@ -400,6 +642,104 @@
    "core": true,
    "coreFor": [
     "hal-jordan"
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-45",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "45",
+   "title": "Green Lantern Corps (2006) #45",
+   "arc": "green-lantern-corps-red-dawn",
+   "date": {
+    "cover": "2010-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 45\" (rev 3635031, fetched 2026-11-15): cover date 2010-04",
+    "order": {
+     "date": "2010-02-17",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #45\" (https://www.comics.org/api/issue/721988/?format=json, fetched 2026-11-16): on sale 2010-02-17"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "cameo"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-46",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "46",
+   "title": "Green Lantern Corps (2006) #46",
+   "arc": "green-lantern-corps-black-dawn",
+   "date": {
+    "cover": "2010-05",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 46\" (rev 3635032, fetched 2026-11-15): cover date 2010-05",
+    "order": {
+     "date": "2010-03-17",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #46\" (https://www.comics.org/api/issue/735004/?format=json, fetched 2026-11-16): on sale 2010-03-17"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
    ]
   },
   {

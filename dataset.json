@@ -3061,6 +3061,444 @@
    }
   },
   {
+   "id": "green-lantern-corps-fade-to-black",
+   "name": "Fade To Black",
+   "era": "blackest-night",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2009",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 2 (2024).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-heart-of-darkness",
+   "name": "Heart of Darkness",
+   "era": "blackest-night",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2009",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 2 (2024).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-hungry-heart",
+   "name": "Hungry Heart",
+   "era": "blackest-night",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2009",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 2 (2024).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-red-badge-of-rage",
+   "name": "Red Badge of Rage",
+   "era": "blackest-night",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 2 (2024).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-red-dawn",
+   "name": "Red Dawn",
+   "era": "blackest-night",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 2 (2024).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-black-dawn",
+   "name": "Black Dawn",
+   "era": "blackest-night",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 2 (2024).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-goodbye-darkness",
+   "name": "Goodbye Darkness",
+   "era": "brightest-day",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 2 (2024).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-revolt-of-the-alpha-lanterns",
+   "name": "Revolt of the Alpha Lanterns",
+   "era": "brightest-day",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-the-weaponer",
+   "name": "The Weaponer",
+   "era": "brightest-day",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-war-of-the-green-lanterns",
+   "name": "War of the Green Lanterns",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Green Lantern: War of the Green Lanterns (2011).",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-beware-my-power",
+   "name": "Beware My Power",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Daniel HDR"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-love-is-a-battlefield",
+   "name": "Love Is a Battlefield",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Daniel HDR"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-corps-now-and-forever",
+   "name": "Now and Forever!",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "credits": {
+    "writers": [
+     "Scott Kolins"
+    ],
+    "artists": [
+     "Joe Prado",
+     "Scott Kolins",
+     "Freddie E. Williams II",
+     "Daniel HDR"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-emerald-warriors-last-will",
+   "name": "Last Will",
+   "era": "brightest-day",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2010",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 2 (2024).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-emerald-warriors-war-of-the-green-lanterns",
+   "name": "War of the Green Lanterns",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2011",
+   "blurb": "Collected in Green Lantern: War of the Green Lanterns (2011).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-emerald-warriors-rest-and-relaxation",
+   "name": "Rest and Relaxation",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2011",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 2 (2024).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-emerald-warriors-the-beast",
+   "name": "The Beast",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2011",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 2 (2024).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Chris Batista"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-emerald-warriors-2011-a-space-oddity",
+   "name": "2011: A Space Oddity",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2011",
+   "blurb": "Collected in Green Lantern Corps by Peter J. Tomasi and Patrick Gleason Omnibus Vol. 2 (2024).",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ron Frenz"
+    ]
+   }
+  },
+  {
+   "id": "war-of-the-green-lanterns-aftermath-war-of-the-green-lantern",
+   "name": "War of the Green Lanterns: Aftermath",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2011",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Miguel Sepulveda",
+     "Tyler Kirkham"
+    ]
+   }
+  },
+  {
+   "id": "war-of-the-green-lanterns-aftermath-war-of-the-green-lantern-2",
+   "name": "War of the Green Lanterns: Aftermath",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Corps"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2011",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ransom Getty",
+     "Andy Smith"
+    ]
+   }
+  },
+  {
    "id": "rage-of-the-red-lanterns",
    "name": "Rage of the Red Lanterns",
    "era": "secret-origin",

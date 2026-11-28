@@ -51,6 +51,41 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-47",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "47",
+   "title": "Green Lantern Corps (2006) #47",
+   "arc": "green-lantern-corps-goodbye-darkness",
+   "date": {
+    "cover": "2010-06",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 47\" (rev 3358626, fetched 2026-11-15): cover date 2010-06",
+    "order": {
+     "date": "2010-04-28",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #47\" (https://www.comics.org/api/issue/750701/?format=json, fetched 2026-11-16): on sale 2010-04-28"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-54",
    "series": "Green Lantern",
    "vol": "2005",
@@ -83,6 +118,80 @@
    "core": true,
    "coreFor": [
     "hal-jordan"
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-48",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "48",
+   "title": "Green Lantern Corps (2006) #48",
+   "arc": "green-lantern-corps-revolt-of-the-alpha-lanterns",
+   "date": {
+    "cover": "2010-07",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 48\" (rev 3965210, fetched 2026-11-15): cover date 2010-07",
+    "order": {
+     "date": "2010-05-26",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #48 [Direct Sales]\" (https://www.comics.org/api/issue/758108/?format=json, fetched 2026-11-16): on sale 2010-05-26"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-49",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "49",
+   "title": "Green Lantern Corps (2006) #49",
+   "arc": "green-lantern-corps-revolt-of-the-alpha-lanterns",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 49\" (rev 3965209, fetched 2026-11-15): cover date 2010-08",
+    "order": {
+     "date": "2010-06-23",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #49\" (https://www.comics.org/api/issue/763296/?format=json, fetched 2026-11-16): on sale 2010-06-23"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
    ]
   },
   {
@@ -160,6 +269,107 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-50",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "50",
+   "title": "Green Lantern Corps (2006) #50",
+   "arc": "green-lantern-corps-revolt-of-the-alpha-lanterns",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 50\" (rev 3954470, fetched 2026-11-15): cover date 2010-09",
+    "order": {
+     "date": "2010-07-28",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #50\" (https://www.comics.org/api/issue/770915/?format=json, fetched 2026-11-16): on sale 2010-07-28"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-warriors-2010-1",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "1",
+   "title": "Green Lantern: Emerald Warriors (2010) #1",
+   "arc": "green-lantern-emerald-warriors-last-will",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 1\" (rev 3953560, fetched 2026-11-15): cover date 2010-10",
+    "order": {
+     "date": "2010-08-11",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #1 [Direct Sales]\" (https://www.comics.org/api/issue/771732/?format=json, fetched 2026-11-16): on sale 2010-08-11"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-51",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "51",
+   "title": "Green Lantern Corps (2006) #51",
+   "arc": "green-lantern-corps-revolt-of-the-alpha-lanterns",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 51\" (rev 3965204, fetched 2026-11-15): cover date 2010-10",
+    "order": {
+     "date": "2010-08-18",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #51\" (https://www.comics.org/api/issue/772022/?format=json, fetched 2026-11-16): on sale 2010-08-18"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-57",
    "series": "Green Lantern",
    "vol": "2005",
@@ -196,6 +406,84 @@
    "core": true,
    "coreFor": [
     "hal-jordan"
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-warriors-2010-2",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "2",
+   "title": "Green Lantern: Emerald Warriors (2010) #2",
+   "arc": "green-lantern-emerald-warriors-last-will",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 2\" (rev 3635150, fetched 2026-11-15): cover date 2010-11",
+    "order": {
+     "date": "2010-09-15",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #2 [Direct Sales]\" (https://www.comics.org/api/issue/778749/?format=json, fetched 2026-11-16): on sale 2010-09-15"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "cameo"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-52",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "52",
+   "title": "Green Lantern Corps (2006) #52",
+   "arc": "green-lantern-corps-revolt-of-the-alpha-lanterns",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 52\" (rev 3976489, fetched 2026-11-15): cover date 2010-11",
+    "order": {
+     "date": "2010-09-22",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #52\" (https://www.comics.org/api/issue/780317/?format=json, fetched 2026-11-16): on sale 2010-09-22"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
    ]
   },
   {
@@ -238,6 +526,68 @@
    ]
   },
   {
+   "issueId": "green-lantern-emerald-warriors-2010-3",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "3",
+   "title": "Green Lantern: Emerald Warriors (2010) #3",
+   "arc": "green-lantern-emerald-warriors-last-will",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 3\" (rev 3635151, fetched 2026-11-15): cover date 2010-12",
+    "order": {
+     "date": "2010-10-13",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #3 [Direct Sales]\" (https://www.comics.org/api/issue/781993/?format=json, fetched 2026-11-16): on sale 2010-10-13"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-53",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "53",
+   "title": "Green Lantern Corps (2006) #53",
+   "arc": "green-lantern-corps-the-weaponer",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 53\" (rev 3912114, fetched 2026-11-15): cover date 2010-12",
+    "order": {
+     "date": "2010-10-20",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #53\" (https://www.comics.org/api/issue/782687/?format=json, fetched 2026-11-16): on sale 2010-10-20"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-59",
    "series": "Green Lantern",
    "vol": "2005",
@@ -274,6 +624,72 @@
    "core": true,
    "coreFor": [
     "hal-jordan"
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-warriors-2010-4",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "4",
+   "title": "Green Lantern: Emerald Warriors (2010) #4",
+   "arc": "green-lantern-emerald-warriors-last-will",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 4\" (rev 3635152, fetched 2026-11-15): cover date 2011-01",
+    "order": {
+     "date": "2010-11-10",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #4 [Direct Sales]\" (https://www.comics.org/api/issue/785634/?format=json, fetched 2026-11-16): on sale 2010-11-10"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-54",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "54",
+   "title": "Green Lantern Corps (2006) #54",
+   "arc": "green-lantern-corps-the-weaponer",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 54\" (rev 3912119, fetched 2026-11-15): cover date 2011-01",
+    "order": {
+     "date": "2010-11-17",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #54\" (https://www.comics.org/api/issue/787900/?format=json, fetched 2026-11-16): on sale 2010-11-17"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
    ]
   },
   {
@@ -316,6 +732,76 @@
    ]
   },
   {
+   "issueId": "green-lantern-emerald-warriors-2010-5",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "5",
+   "title": "Green Lantern: Emerald Warriors (2010) #5",
+   "arc": "green-lantern-emerald-warriors-last-will",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 5\" (rev 3635153, fetched 2026-11-15): cover date 2011-02",
+    "order": {
+     "date": "2010-12-15",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #5 [Direct Sales]\" (https://www.comics.org/api/issue/793557/?format=json, fetched 2026-11-16): on sale 2010-12-15"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-55",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "55",
+   "title": "Green Lantern Corps (2006) #55",
+   "arc": "green-lantern-corps-the-weaponer",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 55\" (rev 3912123, fetched 2026-11-15): cover date 2011-02",
+    "order": {
+     "date": "2010-12-22",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #55\" (https://www.comics.org/api/issue/794290/?format=json, fetched 2026-11-16): on sale 2010-12-22"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "cameo"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-61",
    "series": "Green Lantern",
    "vol": "2005",
@@ -340,6 +826,72 @@
     ]
    },
    "core": true
+  },
+  {
+   "issueId": "green-lantern-emerald-warriors-2010-6",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "6",
+   "title": "Green Lantern: Emerald Warriors (2010) #6",
+   "arc": "green-lantern-emerald-warriors-last-will",
+   "date": {
+    "cover": "2011-03",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 6\" (rev 3635154, fetched 2026-11-15): cover date 2011-03",
+    "order": {
+     "date": "2011-01-12",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #6 [Direct Sales]\" (https://www.comics.org/api/issue/796876/?format=json, fetched 2026-11-16): on sale 2011-01-12"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-56",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "56",
+   "title": "Green Lantern Corps (2006) #56",
+   "arc": "green-lantern-corps-the-weaponer",
+   "date": {
+    "cover": "2011-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 56\" (rev 3912128, fetched 2026-11-15): cover date 2011-03",
+    "order": {
+     "date": "2011-01-19",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #56\" (https://www.comics.org/api/issue/797772/?format=json, fetched 2026-11-16): on sale 2011-01-19"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
   },
   {
    "issueId": "green-lantern-2005-62",
@@ -378,6 +930,72 @@
    "core": true,
    "coreFor": [
     "hal-jordan"
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-warriors-2010-7",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "7",
+   "title": "Green Lantern: Emerald Warriors (2010) #7",
+   "arc": "green-lantern-emerald-warriors-last-will",
+   "date": {
+    "cover": "2011-04",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 7\" (rev 3976452, fetched 2026-11-15): cover date 2011-04",
+    "order": {
+     "date": "2011-02-09",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #7 [Direct Sales]\" (https://www.comics.org/api/issue/806079/?format=json, fetched 2026-11-16): on sale 2011-02-09"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-57",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "57",
+   "title": "Green Lantern Corps (2006) #57",
+   "arc": "green-lantern-corps-the-weaponer",
+   "date": {
+    "cover": "2011-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 57\" (rev 3912132, fetched 2026-11-15): cover date 2011-04",
+    "order": {
+     "date": "2011-02-16",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #57\" (https://www.comics.org/api/issue/807182/?format=json, fetched 2026-11-16): on sale 2011-02-16"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
    ]
   }
  ]

@@ -321,7 +321,12 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          - Every collection difference has its reason.
          - The presence check passes with 0 failures.
          - No committed row and no committed pick changed.
-     - **Next: sub-era 4, Blackest Night** (8 rows): `GL_REPO=<clean clone> python3 -I stage3.py blackest-night BUILD_DIR`, then `verify_order3.py BUILD_DIR --subset=stage3-blackest-night` and `report_stage3.py blackest-night`.
+     - **Sub-eras 4–6: committed together** (clean reports; one test run). Built v3 (`f2e972481f1d`); 466 rows; gate 0 warnings; harness 1843, layout 490, 0 failed.
+       - **Blackest Night, 8 rows:** Green Lantern Corps (2006) #39–46.
+       - **Brightest Day, 18 rows:** Green Lantern Corps (2006) #47–57, Emerald Warriors #1–7.
+       - **War of the Green Lanterns, 14 rows:** Green Lantern Corps (2006) #58–63, Emerald Warriors #8–13, War of the Green Lanterns: Aftermath #1–2.
+       - **Each:** the order equals stage 1's; the independent pass gives 433, 451 and 465 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures; no committed row or pick changed.
+     - **Next: sub-era 7, The New 52: to the First Lantern** (44 rows): `stage3.py new-52`, then `verify_order3.py --subset=stage3-new-52` and `report_stage3.py new-52`.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -435,7 +440,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 0 | Setup | done and pushed (15 Nov) |
 | 1 | Arc spine | approved (20 Nov); Research-Repo#6 merged (`a43c300`, 21 Nov) |
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
-| 3 | Green Lantern Corps and New Guardians | in progress (Green Lantern #2): sub-eras 1–3 committed (28 Nov) |
+| 3 | Green Lantern Corps and New Guardians | in progress (Green Lantern #2): sub-eras 1–6 committed (28 Nov) |
 | 4 | Spectrum spin-offs | — |
 | 5 | Canonical events, with T3 | — |
 | 6 | Pre-2004 landmarks | — |
