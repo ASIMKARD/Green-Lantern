@@ -342,8 +342,18 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          - One cross-month note already agrees.
        - **Each:** the order equals stage 1's, with the placements; the independent pass gives 565 and 587 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures.
      - **Stage 3 is complete: 205 Corps rows in 11 sub-eras, no questions** (sub-eras 11 and 12 have no stage-3 rows). `change-report-stage3.md` (Research-Repo) has every sub-era in its own section, for John's one-pass check.
-     - **Go-live is v2:** the branch's `data.js` was rebuilt against `main`'s (v1). Only `version` changed (5 → 2); the build is `a28e591a1d64`. `--check` is fresh, the gate passes, and harness 1843 and layout 490 have 0 failed.
-     - **Next: stopped before the stage's go-live PR (v2),** for John's one-pass check of all of stage 3 (`change-report-stage3.md`). After his merge, every file is verified live by hash.
+     - **Pushed (29 Nov),** after John merged Green-Lantern #2 and Research-Repo #9. The stage-3 commits were put on top of the new `main` (`07bfc3b`); the content is identical.
+       - Sub-eras 1–3: `d746194`; 4–6: `e654622`; 7–9: `b2dc712`; 10 and 13: `e99222d`; the v2 rebuild: `4d44d95`.
+     - **One more placement (John, 29 Nov): Edge of Oblivion #6 just before Hal Jordan and the GLC: Rebirth #1,** so Green Lanterns: Rebirth #1 leads straight into Green Lanterns #1 again.
+       - **John's sources, three online reading orders:**
+         - DC U Guide's page for Edge of Oblivion #6 ("next in Hal Jordan and the Green Lantern Corps: Rebirth #1");
+         - CBR's "Untangling the continuity behind Hal Jordan and the Green Lantern Corps #1";
+         - Comic Book Wire's Guy Gardner reading order.
+       - This session's network refuses those hosts (HTTP 403), so his citation stands, as for dc.com in stage 1. It is recorded in Research-Repo's `stage3-decisions.json`.
+       - **Reading order:** Edge of Oblivion #5 → #6 → Hal Jordan and the GLC: Rebirth #1 → Green Lanterns: Rebirth #1 → Green Lanterns #1. Publication order keeps #6 at its release date (8 Jun 2016).
+       - **Checks:** the independent pass gives 587 checked, 0 mismatches, and no other committed row changed.
+     - **Go-live is v2:** rebuilt against `main`'s `data.js` (v1). Build `b6c6e936c967`: 588 rows, four placements. `--check` is fresh, the gate passes, and harness 1843 and layout 490 have 0 failed.
+     - **Next: the v2 go-live summary has been sent to John.** He reviews it, then the go-live PR is opened and he merges it. After that, every file is verified live by hash.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -433,6 +443,14 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
     - open a Research-Repo PR for this session's folder;
     - open the go-live PR. After his merge he turns on Pages, and every file is verified live by hash.
   - He merged the go-live PR, ASIMKARD/Green-Lantern#1 (`7e5301e`, tagged `v1`).
+- **28 Nov:**
+  - Open the two record PRs; carry on with stage 3 the way stage 2 did.
+  - Apply Tales of the GLC: Guy Gardner #1 just before Green Lantern Corps (2025) #13.
+  - Stop before the go-live PR (v2).
+- **29 Nov:**
+  - Merged Green-Lantern #2 and Research-Repo #9: "push stage 3 on top of the new main".
+  - Placement: Edge of Oblivion #6 just before Hal Jordan and the GLC: Rebirth #1, from three online reading orders (DC U Guide, CBR, Comic Book Wire). Publication order keeps its release date.
+  - Rebuild as v2 and send the v2 go-live summary.
 
 ## Decided, not yet built
 - **T3, cross-tracker progress for shared issues** (John, 14 Nov). It is built at stage 5, in its own template PR, which John approves first, like T1.

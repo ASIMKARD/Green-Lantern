@@ -81,7 +81,11 @@
      "who": "simon-baz",
      "grade": "major"
     }
-   ]
+   ],
+   "place": {
+    "before": "hal-jordan-and-the-green-lantern-corps-rebirth-2016-1",
+    "source": "Online reading orders cited by John (29 Nov): DC U Guide, \"Green Lantern Corps: Edge of Oblivion 6\" (dcuguide.com/Green_Lantern_Corps:_Edge_of_Oblivion_6): the Corps is \"next in Hal Jordan and the Green Lantern Corps: Rebirth #1\"; CBR, \"Untangling the continuity behind Hal Jordan and the Green Lantern Corps #1\": Edge of Oblivion and Hal Jordan and the Green Lantern Corps: Rebirth #1 both take place before Green Lanterns: Rebirth #1; Comic Book Wire's Guy Gardner reading order: Edge of Oblivion #1–6, then Hal Jordan and the Green Lantern Corps. Placed so Green Lanterns: Rebirth #1 leads straight into Green Lanterns #1."
+   }
   },
   {
    "issueId": "green-lanterns-2016-1",
