@@ -391,7 +391,26 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
      - **Go-live is v3:** rebuilt against `main`'s `data.js` (v2); only the version changes. Build `c229fc05bbb9`: 679 rows, four placements (all from earlier stages).
        - `--check` is fresh, the gate passes, and harness 1843 and layout 490 have 0 failed.
        - The independent pass on Green-Lantern's own build gives 678 checked, 0 mismatches.
-     - **Next: the v3 go-live summary goes to John.** He reviews it, then the go-live PR and Research-Repo's stage-4 PR are opened, and he merges them. After that, every file is verified live by hash.
+     - **Two presence fixes in rows already live (John, 30 Nov), folded into go-live v3.** "Stage 4 is approved, but don't open the go-live PR yet."
+       - **The heading with trailing markup (a bug).** Green Lantern Corps (2006) #13's page writes its headings as `'''Featured Characters:'''<br />`, and the heading pattern required the line to end at the closing quotes, so the whole list was skipped. A trailing `<br />` is now accepted, and the row gains Guy Gardner, major.
+       - **The team line (John's decision: "Cameo, like the team").** A character listed under a team's line takes that line's cameo or no-tag markers. A character listed under another character keeps his own grade: Simon Baz under Krona's spirit stays minor. PLAN.md §1 has the sentence.
+       - **Where:** Research-Repo `appearances4.py`, stage 4's copy; stage 3's files stay as they are. A team is a DC Database page made with the Team or Organization template: the Green Lantern Corps is an "Organization". Stage 4's scripts now read `appearances4.json`.
+       - **The re-grade** (`regrade4.py`) covers all 678 rows. It changes exactly the 18 tags and the one pick John listed, and nothing else:
+         - 17 tags go from minor to cameo;
+         - Green Lantern Corps (2006) #13 gains Guy Gardner, major;
+         - John Stewart's pick at Green Lantern (2005) #43 goes, since picks need major or minor.
+       - **The bug-back proofs** (`presence4_bugback.py`). Each case fails the check:
+         - with the old heading pattern, GLC #13 is missed;
+         - without the team line, the 17 tags and the pick are missed;
+         - if a character's line passed its markers too, Simon Baz goes to cameo twice;
+         - with both bugs put back, the re-grade equals the committed rows exactly (0 changes).
+         - The fixed rule passes again.
+       - **Left as they are, and listed:** Hal Jordan in Green Lantern (2005) #43 stays minor. His "Spectre (Hal Jordan)" line sits under the text line "In Black Hand's vision {{flashback}}", which isn't a team.
+     - **Go-live v3, rebuilt with the fixes** against `main`'s v2: build `e98b6094b5ed`, 679 rows.
+       - All 678 rows' tags and picks were read back from the built `data.js`, and they equal the re-graded rows.
+       - `--check` is fresh, the gate gives 0 warnings, and harness 1843 and layout 490 have 0 failed.
+       - The independent pass gives 678 checked, 0 mismatches.
+     - **Next: John checks the changed rows,** then the go-live PR and Research-Repo's stage-4 PR are opened, and he merges them. After that, every file is verified live by hash.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -490,7 +509,13 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
   - Placement: Edge of Oblivion #6 just before Hal Jordan and the GLC: Rebirth #1, from three online reading orders (DC U Guide, CBR, Comic Book Wire). Publication order keeps its release date.
   - Rebuild as v2 and send the v2 go-live summary.
   - The summary approved: open the go-live PR and Research-Repo's stage-3 PR; after the merges, verify every live file by hash against build `b6c6e936c967`, confirm the `v2` tag, update the Master-Repo log, and send the plan for stage 4 before starting it.
-- **30 Nov:** John merged Green-Lantern #3 (`e921623`, tagged `v2`) and Research-Repo #10.
+- **30 Nov:**
+  - John merged Green-Lantern #3 (`e921623`, tagged `v2`) and Research-Repo #10.
+  - "Go: stage 4 approved as planned." The three unapplied notes are recorded in his wording. "If the strand chips don't fit at 320 px, stop and ask me."
+  - Stage 4 approved; the go-live PR waits for two presence fixes in rows already live:
+    - the heading with trailing markup (a bug);
+    - the team line: "Cameo, like the team". A character listed under a team's line takes that line's cameo or no-tag markers; a character listed under another character keeps his own grade.
+  - The fixes go in stage 4's copy of appearances.py, with every committed row re-graded and folded into go-live v3. The changed rows go to him before the PRs.
 
 ## Decided, not yet built
 - **T3, cross-tracker progress for shared issues** (John, 14 Nov). It is built at stage 5, in its own template PR, which John approves first, like T1.

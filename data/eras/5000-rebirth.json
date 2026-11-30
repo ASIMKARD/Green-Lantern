@@ -737,15 +737,15 @@
     },
     {
      "who": "john-stewart",
-     "grade": "minor"
+     "grade": "cameo"
     },
     {
      "who": "guy-gardner",
-     "grade": "minor"
+     "grade": "cameo"
     },
     {
      "who": "kyle-rayner",
-     "grade": "minor"
+     "grade": "cameo"
     },
     {
      "who": "green-arrow",
@@ -2043,7 +2043,13 @@
     "artists": [
      "Patrick Gleason"
     ]
-   }
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
   }
  ]
 }

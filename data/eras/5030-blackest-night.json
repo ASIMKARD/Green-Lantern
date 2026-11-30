@@ -33,7 +33,7 @@
     },
     {
      "who": "john-stewart",
-     "grade": "minor"
+     "grade": "cameo"
     },
     {
      "who": "guy-gardner",
@@ -46,8 +46,7 @@
    ],
    "core": true,
    "coreFor": [
-    "hal-jordan",
-    "john-stewart"
+    "hal-jordan"
    ]
   },
   {

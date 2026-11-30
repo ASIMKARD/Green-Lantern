@@ -54,6 +54,7 @@
   - **on panel elsewhere** → minor;
   - **marked cameo, or only in a flashback** → cameo;
   - **mentioned only** → no tag.
+  - **Listed under a team's line** (Green Lantern Corps, Justice League ...): the character takes that line's cameo or no-tag markers (Cameo, Flashback, Dream, Hologram ..., Mentioned, Cover, BTS). A character listed under another character keeps his own grade: Simon Baz under Krona's spirit in Green Lantern Corps (2025) #8 and Green Lantern (2023) #27 stays minor. (John, 30 Nov: "Cameo, like the team".)
 - CORE and landmark rows are checked by hand.
 
 **Template change T1 (approved route: from GL, before stage 2).**
