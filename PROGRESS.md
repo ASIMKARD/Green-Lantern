@@ -418,7 +418,14 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - All 678 rows' tags, picks and ★ were read back from the built `data.js`, and they equal the re-graded rows.
        - `--check` is fresh, the gate gives 0 warnings, and harness 1843 and layout 490 have 0 failed.
        - The independent pass gives 678 checked, 0 mismatches.
-     - **Next: the go-live PR (v3) and Research-Repo's stage-4 PR,** opened once everything passes (John, 30 Nov). After John merges them, every file is verified live by hash.
+     - **Live: v3 (30 Nov).**
+       - The PRs: ASIMKARD/Green-Lantern#4 (go-live v3) and ASIMKARD/Research-Repo#11 (stage 4's research and the presence fixes).
+       - John merged ASIMKARD/Green-Lantern#4 as `40d78ea`. Its tree is the reviewed head `1d33c93`, and the `v3` tag points at the merge commit ("Readable version v3 (build 7fc2737a8696)"). The Pages deployment succeeded.
+       - **Verified live by hash** (Research-Repo `live-verify-2026-11-30-v3.tsv`): 248 of 250 files are identical.
+         - The live `data.js` is version 3, build `7fc2737a8696`, with 679 rows (678 issues and the Absolute gap note), 4 placements and 5 strands.
+         - The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
+       - John merged ASIMKARD/Research-Repo#11.
+   - **Next: stage 5** (canonical events, with T3). Its plan goes to John before it starts, and T3's design note comes first (PLAN.md §5).
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -525,6 +532,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
     - the team line: "Cameo, like the team". A character listed under a team's line takes that line's cameo or no-tag markers; a character listed under another character keeps his own grade.
   - The fixes go in stage 4's copy of appearances.py, with every committed row re-graded and folded into go-live v3. The changed rows go to him before the PRs.
   - "Your fix checks out." The scene label: "Cameo". A plain-text line under a heading passes its cameo or no-tag markers to the lines under it, like a team line; a character's line still passes nothing. If everything passes with exactly that change, open the go-live PR and Research-Repo's stage-4 PR.
+  - Merged Green-Lantern #4 (`40d78ea`, tagged `v3`) and Research-Repo #11: "verify live by hash and confirm the v3 tag".
 
 ## Decided, not yet built
 - **T3, cross-tracker progress for shared issues** (John, 14 Nov). It is built at stage 5, in its own template PR, which John approves first, like T1.
@@ -550,7 +558,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 1 | Arc spine | approved (20 Nov); Research-Repo#6 merged (`a43c300`, 21 Nov) |
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
-| 4 | Spectrum spin-offs | **complete (Green Lantern #2, 30 Nov):** 91 rows in 8 sub-eras, no questions; stop before the go-live PR (v3) |
+| 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
 | 5 | Canonical events, with T3 | — |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
