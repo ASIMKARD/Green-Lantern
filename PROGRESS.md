@@ -368,7 +368,14 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - **Secret Origin to Agent Orange, 1 row:** Final Crisis: Rage of the Red Lanterns #1. Its arc is shared with committed rows, and no committed pick changed.
        - **Blackest Night, 3 rows:** Blackest Night: Tales of the Corps #1–3.
        - **Each:** the order equals stage 1's; the independent pass gives 592, 593 and 596 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures.
-     - **Next: Brightest Day** (1 row, the Larfleeze Christmas Special, bringing the fifth strand: measure the chips at 320 px), then the New 52 (21) and Lights Out (47).
+     - **Sub-eras 5, 7 and 8: committed together** (Brightest Day, the New 52, Lights Out to Godhead; clean reports; one test run). Built v4 (`526efacc2d44`); 666 rows; gate 0 warnings; harness 1843, layout 490, 0 failed.
+       - **Brightest Day, 1 row:** Green Lantern: Larfleeze Christmas Special #1. The "Larfleeze" strand arrives, the fifth.
+         - **The chips at 320 px (John, 30 Nov: "If the strand chips don't fit at 320 px, stop and ask me").** Measured in real Chromium through `test/layout/lib.js`, before the commit: every skin (paper, newsprint, pull, night), at 320 and 360 px, with default and with large text and buttons.
+         - All five chips fit inside every box that clips them, each is at least 24 × 24 px, and the page never gets wider. They take 3 rows at 320 px and 2 at 360 px. The layout sweep agrees.
+       - **The New 52, 21 rows:** Red Lanterns (2011) #1–20 and #0. #0 reads after #12 by its cover date (flagged, as the other September 2012 #0s). 13 rows tag none of the ten characters: it is Atrocitus's book, and the Red Lanterns strand carries them.
+       - **Lights Out to Godhead, 47 rows:** Red Lanterns #21–40, the Annual and Futures End; Larfleeze #1–12; Sinestro #1–11 and Futures End. Red Lanterns #21's "during" note is listed, not applied. Guy Gardner's Futures End line counts as that event's own timeline; three "Mentioned" lines with no reality are listed, never counted.
+       - **Each:** the order equals stage 1's; the independent pass gives 597, 618 and 665 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures; no committed row or pick changed. Every collection difference has its reason in the report.
+     - **Next: Renegade** (12 rows, Sinestro #12–23), then **The Green Lantern** (1 row, Sinestro: Year of the Villain #1), committed together on clean reports. Then recheck the current status of any Red Lanterns, Sinestro or Larfleeze volume, write `change-report-stage4.md` for the one-pass check, rebuild against `main`'s v2 as v3, and stop before the go-live PR.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -493,7 +500,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 1 | Arc spine | approved (20 Nov); Research-Repo#6 merged (`a43c300`, 21 Nov) |
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
-| 4 | Spectrum spin-offs | in progress (Green Lantern #2): 3 of 8 sub-eras committed (30 Nov) |
+| 4 | Spectrum spin-offs | in progress (Green Lantern #2): 6 of 8 sub-eras committed (30 Nov) |
 | 5 | Canonical events, with T3 | — |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
