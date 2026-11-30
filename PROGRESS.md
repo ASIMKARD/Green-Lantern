@@ -353,7 +353,11 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - **Reading order:** Edge of Oblivion #5 → #6 → Hal Jordan and the GLC: Rebirth #1 → Green Lanterns: Rebirth #1 → Green Lanterns #1. Publication order keeps #6 at its release date (8 Jun 2016).
        - **Checks:** the independent pass gives 587 checked, 0 mismatches, and no other committed row changed.
      - **Go-live is v2:** rebuilt against `main`'s `data.js` (v1). Build `b6c6e936c967`: 588 rows, four placements. `--check` is fresh, the gate passes, and harness 1843 and layout 490 have 0 failed.
-     - **Next: the v2 go-live summary has been sent to John.** He reviews it, then the go-live PR is opened and he merges it. After that, every file is verified live by hash.
+     - **Live: v2 (30 Nov).**
+       - John merged ASIMKARD/Green-Lantern#3 as `e921623`. Its tree is the reviewed head `a55f1f4`; the `v2` tag points at the merge commit; the Pages deployment and CI on `main` succeeded.
+       - **Verified live by hash** (Research-Repo `live-verify-2026-11-30.tsv`): 248 of 250 files are identical. The live `data.js` is v2, build `b6c6e936c967`, with 588 rows and 4 placements. The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
+       - John merged Research-Repo #10 (stage 3's research).
+   - **Next: stage 4** (Red Lanterns, Sinestro, Larfleeze, Tales). Its plan goes to John before it starts (John, 29 Nov).
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -451,6 +455,8 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
   - Merged Green-Lantern #2 and Research-Repo #9: "push stage 3 on top of the new main".
   - Placement: Edge of Oblivion #6 just before Hal Jordan and the GLC: Rebirth #1, from three online reading orders (DC U Guide, CBR, Comic Book Wire). Publication order keeps its release date.
   - Rebuild as v2 and send the v2 go-live summary.
+  - The summary approved: open the go-live PR and Research-Repo's stage-3 PR; after the merges, verify every live file by hash against build `b6c6e936c967`, confirm the `v2` tag, update the Master-Repo log, and send the plan for stage 4 before starting it.
+- **30 Nov:** John merged Green-Lantern #3 (`e921623`, tagged `v2`) and Research-Repo #10.
 
 ## Decided, not yet built
 - **T3, cross-tracker progress for shared issues** (John, 14 Nov). It is built at stage 5, in its own template PR, which John approves first, like T1.
@@ -475,7 +481,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 0 | Setup | done and pushed (15 Nov) |
 | 1 | Arc spine | approved (20 Nov); Research-Repo#6 merged (`a43c300`, 21 Nov) |
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
-| 3 | Green Lantern Corps and New Guardians | **complete (Green Lantern #2, 28 Nov):** 205 rows in 11 sub-eras; stop before the go-live PR (v2) |
+| 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | — |
 | 5 | Canonical events, with T3 | — |
 | 6 | Pre-2004 landmarks | — |
