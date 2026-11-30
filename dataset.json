@@ -4847,6 +4847,80 @@
    }
   },
   {
+   "id": "sinestro-rising",
+   "name": "Rising",
+   "era": "renegade",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2015",
+   "blurb": "Collected in Sinestro: Rising (2016).",
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Bradley Walker",
+     "Brad Walker",
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
+   "id": "sinestro-sinestro-rising",
+   "name": "Sinestro Rising",
+   "era": "renegade",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2015",
+   "blurb": "Collected in Sinestro: Rising (2016).",
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Robson Rocha"
+    ]
+   }
+  },
+  {
+   "id": "sinestro-the-fall-of-sinestro",
+   "name": "The Fall of Sinestro",
+   "era": "renegade",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2015",
+   "blurb": "Collected in Sinestro: The Fall of Sinestro (2016).",
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Neil Edwards",
+     "Martin Coccolo",
+     "Ethan Van Sciver",
+     "Szymon Kudranski",
+     "Janeth Bazaldua",
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
    "id": "sinestro-annual-sacrifice",
    "name": "Sacrifice",
    "era": "lights-out",
@@ -4892,6 +4966,27 @@
     ],
     "artists": [
      "Igor Lima"
+    ]
+   }
+  },
+  {
+   "id": "sinestro-year-of-the-villain-micron-management",
+   "name": "Micron Management",
+   "era": "the-green-lantern",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "year": "2019",
+   "credits": {
+    "writers": [
+     "Mark Russell"
+    ],
+    "artists": [
+     "Yildiray Cinar"
     ]
    }
   },

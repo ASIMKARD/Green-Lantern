@@ -392,6 +392,31 @@
    ]
   },
   {
+   "issueId": "sinestro-year-of-the-villain-2019-1",
+   "series": "Sinestro: Year of the Villain",
+   "vol": "2019",
+   "num": "1",
+   "title": "Sinestro: Year of the Villain (2019) #1",
+   "arc": "sinestro-year-of-the-villain-micron-management",
+   "date": {
+    "cover": "2019-10",
+    "source": "DC Database, \"Sinestro: Year of the Villain Vol 1 1\" (rev 3440574, fetched 2026-11-15): cover date 2019-10",
+    "order": {
+     "date": "2019-08-07",
+     "source": "Grand Comics Database, \"Sinestro: Year of the Villain (2019 series) #1\" (https://www.comics.org/api/issue/2005965/?format=json, fetched 2026-11-16): on sale 2019-08-07"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Mark Russell"
+    ],
+    "artists": [
+     "Yildiray Cinar"
+    ]
+   }
+  },
+  {
    "issueId": "the-green-lantern-2019-11",
    "series": "The Green Lantern",
    "vol": "2019",

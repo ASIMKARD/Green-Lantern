@@ -373,9 +373,21 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          - **The chips at 320 px (John, 30 Nov: "If the strand chips don't fit at 320 px, stop and ask me").** Measured in real Chromium through `test/layout/lib.js`, before the commit: every skin (paper, newsprint, pull, night), at 320 and 360 px, with default and with large text and buttons.
          - All five chips fit inside every box that clips them, each is at least 24 × 24 px, and the page never gets wider. They take 3 rows at 320 px and 2 at 360 px. The layout sweep agrees.
        - **The New 52, 21 rows:** Red Lanterns (2011) #1–20 and #0. #0 reads after #12 by its cover date (flagged, as the other September 2012 #0s). 13 rows tag none of the ten characters: it is Atrocitus's book, and the Red Lanterns strand carries them.
-       - **Lights Out to Godhead, 47 rows:** Red Lanterns #21–40, the Annual and Futures End; Larfleeze #1–12; Sinestro #1–11 and Futures End. Red Lanterns #21's "during" note is listed, not applied. Guy Gardner's Futures End line counts as that event's own timeline; three "Mentioned" lines with no reality are listed, never counted.
+       - **Lights Out to Godhead, 47 rows:** Red Lanterns #21–40, the Annual and Futures End; Larfleeze #1–12; Sinestro #1–11, the Annual and Futures End. (Commit `6d65d92`'s message leaves out the Sinestro Annual; the row is in it.) Red Lanterns #21's "during" note is listed, not applied. Guy Gardner's Futures End line counts as that event's own timeline; three "Mentioned" lines with no reality are listed, never counted.
        - **Each:** the order equals stage 1's; the independent pass gives 597, 618 and 665 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures; no committed row or pick changed. Every collection difference has its reason in the report.
-     - **Next: Renegade** (12 rows, Sinestro #12–23), then **The Green Lantern** (1 row, Sinestro: Year of the Villain #1), committed together on clean reports. Then recheck the current status of any Red Lanterns, Sinestro or Larfleeze volume, write `change-report-stage4.md` for the one-pass check, rebuild against `main`'s v2 as v3, and stop before the go-live PR.
+     - **Sub-eras 9 and 11: committed together** (Renegade, The Green Lantern; clean reports; one test run). Built v5 (`c229fc05bbb9`); 679 rows; gate 0 warnings; harness 1843, layout 490, 0 failed.
+       - **Renegade, 12 rows:** Sinestro (2014) #12–23.
+       - **The Green Lantern, 1 row:** Sinestro: Year of the Villain #1.
+       - **Each:** the order equals stage 1's; the independent pass gives 677 and 678 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures; no committed row or pick changed.
+     - **All 8 sub-eras are committed: 91 rows, no questions.**
+     - **The current status (30 Nov),** from the DC Database (Research-Repo `status_check4.py`, `status_check.py`):
+       - **The spectrum books:** every page under 13 prefixes (Red Lantern, Sinestro, Larfleeze, Agent Orange, Atrocitus, the Tales books, Lanterns and others): 204 pages, whose issue and volume pages make 20 volumes.
+         - For all 16 of stage 4's volumes, the issue pages that exist are exactly the issues stage 4 holds.
+         - Outside the scope: Tales of the Green Lantern Corps (1981) and its Annual (1985), both before the tracker's first era; and a Tales of the Sinestro Corps page with no issue pages.
+         - No new Red Lanterns, Sinestro or Larfleeze volume.
+       - **The GL books:** Green Lantern (2023) #42 and #43 still have no pages, and neither do Lanterns or Tales of the Green Lantern Corps: Training Day.
+         - Green Lantern (2023) #41's page has a newer revision (4005136). Of what the tracker reads, only the penciller's name changed: "Szymon Kudranski", now without the accent, which is already the tracker's canonical name. Nothing changes.
+     - **Next: the stage 4 one-pass check.** Write `change-report-stage4.md` (every sub-era in its own section), rebuild against `main`'s v2 as v3, run the checks, push, and stop before the go-live PR.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -500,7 +512,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 1 | Arc spine | approved (20 Nov); Research-Repo#6 merged (`a43c300`, 21 Nov) |
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
-| 4 | Spectrum spin-offs | in progress (Green Lantern #2): 6 of 8 sub-eras committed (30 Nov) |
+| 4 | Spectrum spin-offs | **complete (Green Lantern #2, 30 Nov):** 91 rows in 8 sub-eras, no questions; stop before the go-live PR (v3) |
 | 5 | Canonical events, with T3 | — |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
