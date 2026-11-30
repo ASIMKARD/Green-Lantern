@@ -44,6 +44,50 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-edge-of-oblivion-2016-6",
+   "series": "Green Lantern Corps: Edge of Oblivion",
+   "vol": "2016",
+   "num": "6",
+   "title": "Green Lantern Corps: Edge of Oblivion (2016) #6",
+   "arc": "green-lantern-corps-edge-of-oblivion-last-chance",
+   "date": {
+    "cover": "2016-08",
+    "source": "DC Database, \"Green Lantern Corps: Edge of Oblivion Vol 1 6\" (rev 3436448, fetched 2026-11-15): cover date 2016-08",
+    "order": {
+     "date": "2016-06-08",
+     "source": "Grand Comics Database, \"Green Lantern Corps: Edge of Oblivion (2016 series) #6 [Direct Sales]\" (https://www.comics.org/api/issue/1578231/?format=json, fetched 2026-11-16): on sale 2016-06-08"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Tom Taylor"
+    ],
+    "artists": [
+     "Scott McDaniel",
+     "Jack Herbert"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "major"
+    }
+   ],
+   "place": {
+    "before": "hal-jordan-and-the-green-lantern-corps-rebirth-2016-1",
+    "source": "Online reading orders cited by John (29 Nov): DC U Guide, \"Green Lantern Corps: Edge of Oblivion 6\" (dcuguide.com/Green_Lantern_Corps:_Edge_of_Oblivion_6): the Corps is \"next in Hal Jordan and the Green Lantern Corps: Rebirth #1\"; CBR, \"Untangling the continuity behind Hal Jordan and the Green Lantern Corps #1\": Edge of Oblivion and Hal Jordan and the Green Lantern Corps: Rebirth #1 both take place before Green Lanterns: Rebirth #1; Comic Book Wire's Guy Gardner reading order: Edge of Oblivion #1–6, then Hal Jordan and the Green Lantern Corps. Placed so Green Lanterns: Rebirth #1 leads straight into Green Lanterns #1."
+   }
+  },
+  {
    "issueId": "green-lanterns-2016-1",
    "series": "Green Lanterns",
    "vol": "2016",

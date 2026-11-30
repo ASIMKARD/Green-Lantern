@@ -461,6 +461,49 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-recharge-2005-1",
+   "series": "Green Lantern Corps: Recharge",
+   "vol": "2005",
+   "num": "1",
+   "title": "Green Lantern Corps: Recharge (2005) #1",
+   "arc": "green-lantern-corps-recharge-recharge",
+   "date": {
+    "cover": "2005-11",
+    "source": "DC Database, \"Green Lantern Corps: Recharge Vol 1 1\" (rev 3993280, fetched 2026-11-15): cover date 2005-11",
+    "order": {
+     "date": "2005-09-21",
+     "source": "Grand Comics Database, \"Green Lantern Corps: Recharge (2005 series) #1\" (https://www.comics.org/api/issue/262635/?format=json, fetched 2026-11-16): on sale 2005-09-21"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-5",
    "series": "Green Lantern",
    "vol": "2005",
@@ -492,6 +535,41 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-recharge-2005-2",
+   "series": "Green Lantern Corps: Recharge",
+   "vol": "2005",
+   "num": "2",
+   "title": "Green Lantern Corps: Recharge (2005) #2",
+   "arc": "green-lantern-corps-recharge-recharge",
+   "date": {
+    "cover": "2005-12",
+    "source": "DC Database, \"Green Lantern Corps: Recharge Vol 1 2\" (rev 3993281, fetched 2026-11-15): cover date 2005-12",
+    "order": {
+     "date": "2005-10-19",
+     "source": "Grand Comics Database, \"Green Lantern Corps: Recharge (2005 series) #2\" (https://www.comics.org/api/issue/262636/?format=json, fetched 2026-11-16): on sale 2005-10-19"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-6",
    "series": "Green Lantern",
    "vol": "2005",
@@ -516,6 +594,39 @@
    "presence": [
     {
      "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-recharge-2005-3",
+   "series": "Green Lantern Corps: Recharge",
+   "vol": "2005",
+   "num": "3",
+   "title": "Green Lantern Corps: Recharge (2005) #3",
+   "arc": "green-lantern-corps-recharge-recharge",
+   "date": {
+    "cover": "2006-01",
+    "onsale": "2005-12-21",
+    "source": "DC Database, \"Green Lantern Corps: Recharge Vol 1 3\" (rev 3993283, fetched 2026-11-15): cover date 2006-01"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
      "grade": "major"
     }
    ]
@@ -557,6 +668,41 @@
     {
      "who": "green-arrow",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-recharge-2005-4",
+   "series": "Green Lantern Corps: Recharge",
+   "vol": "2005",
+   "num": "4",
+   "title": "Green Lantern Corps: Recharge (2005) #4",
+   "arc": "green-lantern-corps-recharge-recharge",
+   "date": {
+    "cover": "2006-02",
+    "source": "DC Database, \"Green Lantern Corps: Recharge Vol 1 4\" (rev 3993284, fetched 2026-11-15): cover date 2006-02",
+    "order": {
+     "date": "2006-01-25",
+     "source": "Grand Comics Database, \"Green Lantern Corps: Recharge (2005 series) #4\" (https://www.comics.org/api/issue/262638/?format=json, fetched 2026-11-16): on sale 2006-01-25"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
     }
    ]
   },
@@ -603,6 +749,49 @@
     },
     {
      "who": "green-arrow",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-recharge-2005-5",
+   "series": "Green Lantern Corps: Recharge",
+   "vol": "2005",
+   "num": "5",
+   "title": "Green Lantern Corps: Recharge (2005) #5",
+   "arc": "green-lantern-corps-recharge-recharge",
+   "date": {
+    "cover": "2006-03",
+    "source": "DC Database, \"Green Lantern Corps: Recharge Vol 1 5\" (rev 3993286, fetched 2026-11-15): cover date 2006-03",
+    "order": {
+     "date": "2006-03-01",
+     "source": "Grand Comics Database, \"Green Lantern Corps: Recharge (2005 series) #5\" (https://www.comics.org/api/issue/262639/?format=json, fetched 2026-11-16): on sale 2006-03-01"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
      "grade": "major"
     }
    ]
@@ -804,6 +993,37 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-1",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "1",
+   "title": "Green Lantern Corps (2006) #1",
+   "arc": "green-lantern-corps-to-be-a-lantern",
+   "date": {
+    "cover": "2006-08",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 1\" (rev 3969191, fetched 2026-11-15): cover date 2006-08",
+    "order": {
+     "date": "2006-06-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #1\" (https://www.comics.org/api/issue/298433/?format=json, fetched 2026-11-16): on sale 2006-06-14"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "ion-2006-3",
    "series": "Ion",
    "vol": "2006",
@@ -870,6 +1090,37 @@
     {
      "who": "guy-gardner",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-2",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "2",
+   "title": "Green Lantern Corps (2006) #2",
+   "arc": "green-lantern-corps-to-be-a-lantern",
+   "date": {
+    "cover": "2006-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 2\" (rev 3913558, fetched 2026-11-15): cover date 2006-09",
+    "order": {
+     "date": "2006-07-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #2\" (https://www.comics.org/api/issue/303802/?format=json, fetched 2026-11-16): on sale 2006-07-12"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
     }
    ]
   },
@@ -977,6 +1228,68 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-3",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "3",
+   "title": "Green Lantern Corps (2006) #3",
+   "arc": "green-lantern-corps-to-be-a-lantern",
+   "date": {
+    "cover": "2006-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 3\" (rev 3913562, fetched 2026-11-15): cover date 2006-10",
+    "order": {
+     "date": "2006-08-16",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #3\" (https://www.comics.org/api/issue/303803/?format=json, fetched 2026-11-16): on sale 2006-08-16"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-4",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "4",
+   "title": "Green Lantern Corps (2006) #4",
+   "arc": "green-lantern-corps-to-be-a-lantern",
+   "date": {
+    "cover": "2006-11",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 4\" (rev 3913566, fetched 2026-11-15): cover date 2006-11",
+    "order": {
+     "date": "2006-09-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #4\" (https://www.comics.org/api/issue/303997/?format=json, fetched 2026-11-16): on sale 2006-09-13"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Dave Gibbons"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "ion-2006-6",
    "series": "Ion",
    "vol": "2006",
@@ -1004,6 +1317,37 @@
    "presence": [
     {
      "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-5",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "5",
+   "title": "Green Lantern Corps (2006) #5",
+   "arc": "green-lantern-corps-to-be-a-lantern",
+   "date": {
+    "cover": "2006-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 5\" (rev 3913568, fetched 2026-11-15): cover date 2006-12",
+    "order": {
+     "date": "2006-10-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #5\" (https://www.comics.org/api/issue/303998/?format=json, fetched 2026-11-16): on sale 2006-10-11"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Dave Gibbons"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
      "grade": "major"
     }
    ]
@@ -1066,6 +1410,37 @@
    "presence": [
     {
      "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-6",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "6",
+   "title": "Green Lantern Corps (2006) #6",
+   "arc": "green-lantern-corps-to-be-a-lantern",
+   "date": {
+    "cover": "2007-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 6\" (rev 3913570, fetched 2026-11-15): cover date 2007-01",
+    "order": {
+     "date": "2006-11-15",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #6\" (https://www.comics.org/api/issue/315725/?format=json, fetched 2026-11-16): on sale 2006-11-15"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Dave Gibbons"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
      "grade": "major"
     }
    ]
@@ -1134,6 +1509,37 @@
     },
     {
      "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-7",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "7",
+   "title": "Green Lantern Corps (2006) #7",
+   "arc": "green-lantern-corps-the-dark-side-of-green",
+   "date": {
+    "cover": "2007-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 7\" (rev 3307527, fetched 2026-11-15): cover date 2007-02",
+    "order": {
+     "date": "2006-12-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #7\" (https://www.comics.org/api/issue/329565/?format=json, fetched 2026-11-16): on sale 2006-12-13"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Champagne"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
      "grade": "major"
     }
    ]
@@ -1233,6 +1639,37 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-8",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "8",
+   "title": "Green Lantern Corps (2006) #8",
+   "arc": "green-lantern-corps-the-dark-side-of-green",
+   "date": {
+    "cover": "2007-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 8\" (rev 3348692, fetched 2026-11-15): cover date 2007-03",
+    "order": {
+     "date": "2007-01-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #8\" (https://www.comics.org/api/issue/329566/?format=json, fetched 2026-11-16): on sale 2007-01-10"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Champagne"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "ion-2006-10",
    "series": "Ion",
    "vol": "2006",
@@ -1260,6 +1697,37 @@
     },
     {
      "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-9",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "9",
+   "title": "Green Lantern Corps (2006) #9",
+   "arc": "green-lantern-corps-the-dark-side-of-green",
+   "date": {
+    "cover": "2007-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 9\" (rev 3348694, fetched 2026-11-15): cover date 2007-04",
+    "order": {
+     "date": "2007-02-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #9\" (https://www.comics.org/api/issue/337782/?format=json, fetched 2026-11-16): on sale 2007-02-14"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Champagne"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
      "grade": "major"
     }
    ]
@@ -1341,6 +1809,35 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-10",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "10",
+   "title": "Green Lantern Corps (2006) #10",
+   "arc": "green-lantern-corps-the-dark-side-of-green",
+   "date": {
+    "cover": "2007-05",
+    "onsale": "2007-03-14",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 10\" (rev 3969224, fetched 2026-11-15): cover date 2007-05"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Dave Gibbons",
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "ion-2006-12",
    "series": "Ion",
    "vol": "2006",
@@ -1401,6 +1898,37 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2006-11",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "11",
+   "title": "Green Lantern Corps (2006) #11",
+   "arc": "green-lantern-corps-the-dark-side-of-green",
+   "date": {
+    "cover": "2007-06",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 11\" (rev 3850161, fetched 2026-11-15): cover date 2007-06",
+    "order": {
+     "date": "2007-04-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #11\" (https://www.comics.org/api/issue/346405/?format=json, fetched 2026-11-16): on sale 2007-04-11"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-19",
    "series": "Green Lantern",
    "vol": "2005",
@@ -1427,6 +1955,35 @@
    "presence": [
     {
      "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-12",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "12",
+   "title": "Green Lantern Corps (2006) #12",
+   "arc": "green-lantern-corps-the-dark-side-of-green",
+   "date": {
+    "cover": "2007-07",
+    "onsale": "2007-05-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 12\" (rev 3918757, fetched 2026-11-15): cover date 2007-07"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Tom Nguyen"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
      "grade": "major"
     }
    ]
@@ -1462,6 +2019,31 @@
      "grade": "minor"
     }
    ]
+  },
+  {
+   "issueId": "green-lantern-corps-2006-13",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "13",
+   "title": "Green Lantern Corps (2006) #13",
+   "arc": "green-lantern-corps-the-dark-side-of-green",
+   "date": {
+    "cover": "2007-08",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 13\" (rev 3969229, fetched 2026-11-15): cover date 2007-08",
+    "order": {
+     "date": "2007-06-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #13\" (https://www.comics.org/api/issue/360729/?format=json, fetched 2026-11-16): on sale 2007-06-13"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
   }
  ]
 }

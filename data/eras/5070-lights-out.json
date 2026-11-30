@@ -42,6 +42,73 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-21",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "21",
+   "title": "Green Lantern Corps (2011) #21",
+   "arc": "green-lantern-corps-rebuild",
+   "date": {
+    "cover": "2013-08",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 21\" (rev 3436405, fetched 2026-11-15): cover date 2013-08",
+    "order": {
+     "date": "2013-06-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #21 [Direct Sales]\" (https://www.comics.org/api/issue/1120180/?format=json, fetched 2026-11-16): on sale 2013-06-12"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen",
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-21",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "21",
+   "title": "Green Lantern: New Guardians (2011) #21",
+   "arc": "green-lantern-new-guardians-new-guardians-gods-and-monsters",
+   "date": {
+    "cover": "2013-08",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 21\" (rev 3436548, fetched 2026-11-15): cover date 2013-08",
+    "order": {
+     "date": "2013-06-19",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #21 [Direct Sales]\" (https://www.comics.org/api/issue/1120904/?format=json, fetched 2026-11-16): on sale 2013-06-19"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-22",
    "series": "Green Lantern",
    "vol": "2011",
@@ -77,6 +144,69 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-22",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "22",
+   "title": "Green Lantern Corps (2011) #22",
+   "arc": "green-lantern-corps-rebuild",
+   "date": {
+    "cover": "2013-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 22\" (rev 3436406, fetched 2026-11-15): cover date 2013-09",
+    "order": {
+     "date": "2013-07-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #22 [Direct Sales]\" (https://www.comics.org/api/issue/1127367/?format=json, fetched 2026-11-16): on sale 2013-07-10"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Robert Venditti",
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-22",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "22",
+   "title": "Green Lantern: New Guardians (2011) #22",
+   "arc": "green-lantern-new-guardians-new-guardians-gods-and-monsters",
+   "date": {
+    "cover": "2013-09",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 22\" (rev 3436549, fetched 2026-11-15): cover date 2013-09",
+    "order": {
+     "date": "2013-07-17",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #22 [Direct Sales]\" (https://www.comics.org/api/issue/1129306/?format=json, fetched 2026-11-16): on sale 2013-07-17"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Bradley Walker"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-23",
    "series": "Green Lantern",
    "vol": "2011",
@@ -108,6 +238,69 @@
     {
      "who": "kyle-rayner",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-23",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "23",
+   "title": "Green Lantern Corps (2011) #23",
+   "arc": "green-lantern-corps-rebuild",
+   "date": {
+    "cover": "2013-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 23\" (rev 3436407, fetched 2026-11-15): cover date 2013-10",
+    "order": {
+     "date": "2013-08-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #23 [Direct Sales]\" (https://www.comics.org/api/issue/1136752/?format=json, fetched 2026-11-16): on sale 2013-08-14"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Robert Venditti",
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-23",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "23",
+   "title": "Green Lantern: New Guardians (2011) #23",
+   "arc": "green-lantern-new-guardians-new-guardians-gods-and-monsters",
+   "date": {
+    "cover": "2013-10",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 23\" (rev 3597921, fetched 2026-11-15): cover date 2013-10",
+    "order": {
+     "date": "2013-08-21",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #23 [Direct Sales]\" (https://www.comics.org/api/issue/1137587/?format=json, fetched 2026-11-16): on sale 2013-08-21"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
     }
    ]
   },
@@ -281,6 +474,93 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-24",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "24",
+   "title": "Green Lantern Corps (2011) #24",
+   "arc": "green-lantern-corps-rebuild",
+   "date": {
+    "cover": "2013-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 24\" (rev 3436410, fetched 2026-11-15): cover date 2013-12",
+    "order": {
+     "date": "2013-10-09",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #24 [Direct Sales]\" (https://www.comics.org/api/issue/1145512/?format=json, fetched 2026-11-16): on sale 2013-10-09"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen",
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-24",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "24",
+   "title": "Green Lantern: New Guardians (2011) #24",
+   "arc": "green-lantern-new-guardians-new-guardians-gods-and-monsters",
+   "date": {
+    "cover": "2013-12",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 24\" (rev 3436551, fetched 2026-11-15): cover date 2013-12",
+    "order": {
+     "date": "2013-10-16",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #24 [Direct Sales]\" (https://www.comics.org/api/issue/1148130/?format=json, fetched 2026-11-16): on sale 2013-10-16"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-annual-2",
    "series": "Green Lantern",
    "vol": "2011",
@@ -363,6 +643,72 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-25",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "25",
+   "title": "Green Lantern Corps (2011) #25",
+   "arc": "green-lantern-corps-rebuild",
+   "date": {
+    "cover": "2014-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 25\" (rev 3619845, fetched 2026-11-15): cover date 2014-01",
+    "order": {
+     "date": "2013-11-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #25 [Direct Sales]\" (https://www.comics.org/api/issue/1158638/?format=json, fetched 2026-11-16): on sale 2013-11-13"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen",
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Victor Drujiniu",
+     "Ivan Fernandez",
+     "Allan Jefferson"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-25",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "25",
+   "title": "Green Lantern: New Guardians (2011) #25",
+   "arc": "green-lantern-new-guardians-new-guardians-gods-and-monsters",
+   "date": {
+    "cover": "2014-01",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 25\" (rev 3436552, fetched 2026-11-15): cover date 2014-01",
+    "order": {
+     "date": "2013-11-20",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #25 [Direct Sales]\" (https://www.comics.org/api/issue/1161219/?format=json, fetched 2026-11-16): on sale 2013-11-20"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Geraldo Borges"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-26",
    "series": "Green Lantern",
    "vol": "2011",
@@ -393,6 +739,74 @@
     },
     {
      "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-26",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "26",
+   "title": "Green Lantern Corps (2011) #26",
+   "arc": "green-lantern-corps-rebuild",
+   "date": {
+    "cover": "2014-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 26\" (rev 3436414, fetched 2026-11-15): cover date 2014-02",
+    "order": {
+     "date": "2013-12-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #26 [Direct Sales]\" (https://www.comics.org/api/issue/1168266/?format=json, fetched 2026-11-16): on sale 2013-12-11"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen",
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-26",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "26",
+   "title": "Green Lantern: New Guardians (2011) #26",
+   "arc": "green-lantern-new-guardians-new-guardians-gods-and-monsters",
+   "date": {
+    "cover": "2014-02",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 26\" (rev 3436553, fetched 2026-11-15): cover date 2014-02",
+    "order": {
+     "date": "2013-12-18",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #26\" (https://www.comics.org/api/issue/1170902/?format=json, fetched 2026-11-16): on sale 2013-12-18"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Geraldo Borges"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
      "grade": "major"
     }
    ]
@@ -445,6 +859,111 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-27",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "27",
+   "title": "Green Lantern Corps (2011) #27",
+   "arc": "green-lantern-corps-rebuild",
+   "date": {
+    "cover": "2014-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 27\" (rev 3436416, fetched 2026-11-15): cover date 2014-03",
+    "order": {
+     "date": "2014-01-15",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #27 [Direct Sales]\" (https://www.comics.org/api/issue/1173534/?format=json, fetched 2026-11-16): on sale 2014-01-15"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Robert Venditti",
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang",
+     "Sean Chen"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-27",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "27",
+   "title": "Green Lantern: New Guardians (2011) #27",
+   "arc": "green-lantern-new-guardians-new-guardians-gods-and-monsters",
+   "date": {
+    "cover": "2014-03",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 27\" (rev 3436554, fetched 2026-11-15): cover date 2014-03",
+    "order": {
+     "date": "2014-01-22",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #27 [Direct Sales]\" (https://www.comics.org/api/issue/1174392/?format=json, fetched 2026-11-16): on sale 2014-01-22"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Andrei Bressan"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-annual-2",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "Annual 2",
+   "title": "Green Lantern Corps (2011) Annual #2",
+   "arc": "green-lantern-corps-annual-uprising",
+   "date": {
+    "cover": "2014-03",
+    "source": "DC Database, \"Green Lantern Corps Annual Vol 3 2\" (rev 3436381, fetched 2026-11-15): cover date 2014-03",
+    "order": {
+     "date": "2014-01-29",
+     "source": "Grand Comics Database, \"Green Lantern Corps Annual (2013 series) #2\" (https://www.comics.org/api/issue/1175508/?format=json, fetched 2026-11-16): on sale 2014-01-29"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Van Jensen",
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Neil Edwards",
+     "Tom Derenick"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-28",
    "series": "Green Lantern",
    "vol": "2011",
@@ -480,6 +999,68 @@
     {
      "who": "guy-gardner",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-28",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "28",
+   "title": "Green Lantern Corps (2011) #28",
+   "arc": "green-lantern-corps-uprising",
+   "date": {
+    "cover": "2014-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 28\" (rev 3436418, fetched 2026-11-15): cover date 2014-04",
+    "order": {
+     "date": "2014-02-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #28 [Direct Sales]\" (https://www.comics.org/api/issue/1179205/?format=json, fetched 2026-11-16): on sale 2014-02-12"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-28",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "28",
+   "title": "Green Lantern: New Guardians (2011) #28",
+   "arc": "green-lantern-new-guardians-new-guardians-the-godkillers",
+   "date": {
+    "cover": "2014-04",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 28\" (rev 3713168, fetched 2026-11-15): cover date 2014-04",
+    "order": {
+     "date": "2014-02-19",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #28\" (https://www.comics.org/api/issue/1180279/?format=json, fetched 2026-11-16): on sale 2014-02-19"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Bradley Walker"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
     }
    ]
   },
@@ -520,6 +1101,68 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-29",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "29",
+   "title": "Green Lantern Corps (2011) #29",
+   "arc": "green-lantern-corps-uprising",
+   "date": {
+    "cover": "2014-05",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 29\" (rev 3436420, fetched 2026-11-15): cover date 2014-05",
+    "order": {
+     "date": "2014-03-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #29 [Direct Sales]\" (https://www.comics.org/api/issue/1187780/?format=json, fetched 2026-11-16): on sale 2014-03-12"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-29",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "29",
+   "title": "Green Lantern: New Guardians (2011) #29",
+   "arc": "green-lantern-new-guardians-new-guardians-the-godkillers",
+   "date": {
+    "cover": "2014-05",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 29\" (rev 3713167, fetched 2026-11-15): cover date 2014-05",
+    "order": {
+     "date": "2014-03-19",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #29 [Direct Sales]\" (https://www.comics.org/api/issue/1189630/?format=json, fetched 2026-11-16): on sale 2014-03-19"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-30",
    "series": "Green Lantern",
    "vol": "2011",
@@ -546,6 +1189,115 @@
    "presence": [
     {
      "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-30",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "30",
+   "title": "Green Lantern Corps (2011) #30",
+   "arc": "green-lantern-corps-uprising",
+   "date": {
+    "cover": "2014-06",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 30\" (rev 3436423, fetched 2026-11-15): cover date 2014-06",
+    "order": {
+     "date": "2014-04-09",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #30 [Direct Sales]\" (https://www.comics.org/api/issue/1196963/?format=json, fetched 2026-11-16): on sale 2014-04-09"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Scott Kolins",
+     "Chris Batista"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-30",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "30",
+   "title": "Green Lantern: New Guardians (2011) #30",
+   "arc": "green-lantern-new-guardians-new-guardians-the-godkillers",
+   "date": {
+    "cover": "2014-06",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 30\" (rev 3436557, fetched 2026-11-15): cover date 2014-06",
+    "order": {
+     "date": "2014-04-16",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #30 [Direct Sales]\" (https://www.comics.org/api/issue/1197829/?format=json, fetched 2026-11-16): on sale 2014-04-16"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Diogenes Neves"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-annual-2",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "Annual 2",
+   "title": "Green Lantern: New Guardians (2011) Annual #2",
+   "arc": "green-lantern-new-guardians-annual-new-guardians-the-godkill",
+   "date": {
+    "cover": "2014-06",
+    "source": "DC Database, \"Green Lantern: New Guardians Annual Vol 1 2\" (rev 3880357, fetched 2026-11-15): cover date 2014-06",
+    "order": {
+     "date": "2014-04-30",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians Annual (2013 series) #2\" (https://www.comics.org/api/issue/1201141/?format=json, fetched 2026-11-16): on sale 2014-04-30"
+    }
+   },
+   "seq": 7,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Stephen Segovia",
+     "Edgar Salazar",
+     "Jed Dougherty"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "cameo"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "cameo"
+    },
+    {
+     "who": "kyle-rayner",
      "grade": "major"
     }
    ]
@@ -582,6 +1334,68 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-31",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "31",
+   "title": "Green Lantern Corps (2011) #31",
+   "arc": "green-lantern-corps-test-of-wills",
+   "date": {
+    "cover": "2014-07",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 31\" (rev 3436425, fetched 2026-11-15): cover date 2014-07",
+    "order": {
+     "date": "2014-05-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #31 [Direct Sales]\" (https://www.comics.org/api/issue/1206051/?format=json, fetched 2026-11-16): on sale 2014-05-14"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-31",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "31",
+   "title": "Green Lantern: New Guardians (2011) #31",
+   "arc": "green-lantern-new-guardians-new-guardians-the-godkillers",
+   "date": {
+    "cover": "2014-07",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 31\" (rev 3436558, fetched 2026-11-15): cover date 2014-07",
+    "order": {
+     "date": "2014-05-21",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #31 [Direct Sales]\" (https://www.comics.org/api/issue/1207264/?format=json, fetched 2026-11-16): on sale 2014-05-21"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-32",
    "series": "Green Lantern",
    "vol": "2011",
@@ -609,6 +1423,68 @@
     {
      "who": "hal-jordan",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-32",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "32",
+   "title": "Green Lantern Corps (2011) #32",
+   "arc": "green-lantern-corps-test-of-wills",
+   "date": {
+    "cover": "2014-08",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 32\" (rev 3436427, fetched 2026-11-15): cover date 2014-08",
+    "order": {
+     "date": "2014-06-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #32 [Direct Sales]\" (https://www.comics.org/api/issue/1212815/?format=json, fetched 2026-11-16): on sale 2014-06-11"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-32",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "32",
+   "title": "Green Lantern: New Guardians (2011) #32",
+   "arc": "green-lantern-new-guardians-new-guardians-the-godkillers",
+   "date": {
+    "cover": "2014-08",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 32\" (rev 3436559, fetched 2026-11-15): cover date 2014-08",
+    "order": {
+     "date": "2014-06-18",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #32 [Direct Sales]\" (https://www.comics.org/api/issue/1213411/?format=json, fetched 2026-11-16): on sale 2014-06-18"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
     }
    ]
   },
@@ -643,6 +1519,73 @@
     },
     {
      "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-33",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "33",
+   "title": "Green Lantern Corps (2011) #33",
+   "arc": "green-lantern-corps-test-of-wills",
+   "date": {
+    "cover": "2014-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 33\" (rev 3436429, fetched 2026-11-15): cover date 2014-09",
+    "order": {
+     "date": "2014-07-09",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #33 [Direct Sales]\" (https://www.comics.org/api/issue/1236818/?format=json, fetched 2026-11-16): on sale 2014-07-09"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-33",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "33",
+   "title": "Green Lantern: New Guardians (2011) #33",
+   "arc": "green-lantern-new-guardians-new-guardians-the-godkillers",
+   "date": {
+    "cover": "2014-09",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 33\" (rev 3436560, fetched 2026-11-15): cover date 2014-09",
+    "order": {
+     "date": "2014-07-16",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #33 [Direct Sales]\" (https://www.comics.org/api/issue/1240636/?format=json, fetched 2026-11-16): on sale 2014-07-16"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Diogenes Neves"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
      "grade": "major"
     }
    ]
@@ -684,6 +1627,73 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-34",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "34",
+   "title": "Green Lantern Corps (2011) #34",
+   "arc": "green-lantern-corps-uprising",
+   "date": {
+    "cover": "2014-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 34\" (rev 3436431, fetched 2026-11-15): cover date 2014-10",
+    "order": {
+     "date": "2014-08-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #34\" (https://www.comics.org/api/issue/1246760/?format=json, fetched 2026-11-16): on sale 2014-08-13"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-34",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "34",
+   "title": "Green Lantern: New Guardians (2011) #34",
+   "arc": "green-lantern-new-guardians-new-guardians-the-godkillers",
+   "date": {
+    "cover": "2014-10",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 34\" (rev 3436561, fetched 2026-11-15): cover date 2014-10",
+    "order": {
+     "date": "2014-08-20",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #34 [Direct Sales]\" (https://www.comics.org/api/issue/1247485/?format=json, fetched 2026-11-16): on sale 2014-08-20"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Rodney Buchemi"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-futures-end-2014-1",
    "series": "Green Lantern: Futures End",
    "vol": "2014",
@@ -712,6 +1722,72 @@
     {
      "who": "hal-jordan",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-futures-end-2011-1",
+   "series": "Green Lantern Corps: Futures End",
+   "vol": "2011",
+   "num": "1",
+   "title": "Green Lantern Corps: Futures End (2011) #1",
+   "arc": "green-lantern-corps-futures-end-the-death-dealer",
+   "date": {
+    "cover": "2014-11",
+    "source": "DC Database, \"Green Lantern Corps: Futures End Vol 1 1\" (rev 3525934, fetched 2026-11-15): cover date 2014-11",
+    "order": {
+     "date": "2014-09-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps: Futures End (2014 series) #1 [3-D Motion Cover]\" (https://www.comics.org/api/issue/1251421/?format=json, fetched 2026-11-16): on sale 2014-09-10"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Igor Lima"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-futures-end-2014-1",
+   "series": "Green Lantern: New Guardians: Futures End",
+   "vol": "2014",
+   "num": "1",
+   "title": "Green Lantern: New Guardians: Futures End (2014) #1",
+   "arc": "green-lantern-new-guardians-futures-end-the-test",
+   "date": {
+    "cover": "2014-11",
+    "source": "DC Database, \"Green Lantern: New Guardians: Futures End Vol 1 1\" (rev 3525936, fetched 2026-11-15): cover date 2014-11",
+    "order": {
+     "date": "2014-09-17",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians: Futures End (2014 series) #1 [3-D Motion Cover]\" (https://www.comics.org/api/issue/1253162/?format=json, fetched 2026-11-16): on sale 2014-09-17"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
     }
    ]
   },
@@ -755,6 +1831,68 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-35",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "35",
+   "title": "Green Lantern Corps (2011) #35",
+   "arc": "green-lantern-corps-reckoning",
+   "date": {
+    "cover": "2014-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 35\" (rev 3436432, fetched 2026-11-15): cover date 2014-12",
+    "order": {
+     "date": "2014-10-08",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #35 [Direct Sales]\" (https://www.comics.org/api/issue/1261767/?format=json, fetched 2026-11-16): on sale 2014-10-08"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-35",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "35",
+   "title": "Green Lantern: New Guardians (2011) #35",
+   "arc": "green-lantern-new-guardians-new-guardians-storming-the-gates",
+   "date": {
+    "cover": "2014-12",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 35\" (rev 3635167, fetched 2026-11-15): cover date 2014-12",
+    "order": {
+     "date": "2014-10-15",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #35 [Direct Sales]\" (https://www.comics.org/api/issue/1263454/?format=json, fetched 2026-11-16): on sale 2014-10-15"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-36",
    "series": "Green Lantern",
    "vol": "2011",
@@ -787,6 +1925,76 @@
     {
      "who": "john-stewart",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-36",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "36",
+   "title": "Green Lantern Corps (2011) #36",
+   "arc": "green-lantern-corps-reckoning",
+   "date": {
+    "cover": "2015-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 36\" (rev 3635041, fetched 2026-11-15): cover date 2015-01",
+    "order": {
+     "date": "2014-11-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #36\" (https://www.comics.org/api/issue/1279778/?format=json, fetched 2026-11-16): on sale 2014-11-12"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-36",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "36",
+   "title": "Green Lantern: New Guardians (2011) #36",
+   "arc": "green-lantern-new-guardians-new-guardians-storming-the-gates",
+   "date": {
+    "cover": "2015-01",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 36\" (rev 3436563, fetched 2026-11-15): cover date 2015-01",
+    "order": {
+     "date": "2014-11-19",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #36\" (https://www.comics.org/api/issue/1281081/?format=json, fetched 2026-11-16): on sale 2014-11-19"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
     }
    ]
   },
@@ -827,6 +2035,77 @@
     {
      "who": "star-sapphires",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-37",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "37",
+   "title": "Green Lantern Corps (2011) #37",
+   "arc": "green-lantern-corps-reckoning",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 37\" (rev 3635042, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #37\" (https://www.comics.org/api/issue/1288583/?format=json, fetched 2026-11-16): on sale 2014-12-10"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-37",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "37",
+   "title": "Green Lantern: New Guardians (2011) #37",
+   "arc": "green-lantern-new-guardians-new-guardians-storming-the-gates",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 37\" (rev 3436564, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-17",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #37\" (https://www.comics.org/api/issue/1294437/?format=json, fetched 2026-11-16): on sale 2014-12-17"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Diogenes Neves",
+     "Rodney Buchemi"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
     }
    ]
   },
@@ -913,6 +2192,69 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-38",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "38",
+   "title": "Green Lantern Corps (2011) #38",
+   "arc": "green-lantern-corps-reckoning",
+   "date": {
+    "cover": "2015-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 38\" (rev 3436435, fetched 2026-11-15): cover date 2015-03",
+    "order": {
+     "date": "2015-01-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #38\" (https://www.comics.org/api/issue/1304982/?format=json, fetched 2026-11-16): on sale 2015-01-14"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-38",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "38",
+   "title": "Green Lantern: New Guardians (2011) #38",
+   "arc": "green-lantern-new-guardians-new-guardians-storming-the-gates",
+   "date": {
+    "cover": "2015-03",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 38\" (rev 3436565, fetched 2026-11-15): cover date 2015-03",
+    "order": {
+     "date": "2015-01-21",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #38\" (https://www.comics.org/api/issue/1309184/?format=json, fetched 2026-11-16): on sale 2015-01-21"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Diogenes Neves",
+     "Ronan Cliquet"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-39",
    "series": "Green Lantern",
    "vol": "2011",
@@ -948,6 +2290,68 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2011-39",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "39",
+   "title": "Green Lantern Corps (2011) #39",
+   "arc": "green-lantern-corps-reckoning",
+   "date": {
+    "cover": "2015-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 39\" (rev 3436436, fetched 2026-11-15): cover date 2015-04",
+    "order": {
+     "date": "2015-02-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #39\" (https://www.comics.org/api/issue/1324413/?format=json, fetched 2026-11-16): on sale 2015-02-11"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-39",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "39",
+   "title": "Green Lantern: New Guardians (2011) #39",
+   "arc": "green-lantern-new-guardians-new-guardians-storming-the-gates",
+   "date": {
+    "cover": "2015-04",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 39\" (rev 3436566, fetched 2026-11-15): cover date 2015-04",
+    "order": {
+     "date": "2015-02-18",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #39\" (https://www.comics.org/api/issue/1319138/?format=json, fetched 2026-11-16): on sale 2015-02-18"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-40",
    "series": "Green Lantern",
    "vol": "2011",
@@ -974,6 +2378,70 @@
    "presence": [
     {
      "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2011-40",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "40",
+   "title": "Green Lantern Corps (2011) #40",
+   "arc": "green-lantern-corps-reckoning",
+   "date": {
+    "cover": "2015-05",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 40\" (rev 3436437, fetched 2026-11-15): cover date 2015-05",
+    "order": {
+     "date": "2015-03-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #40\" (https://www.comics.org/api/issue/1328046/?format=json, fetched 2026-11-16): on sale 2015-03-11"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang",
+     "Mirko Colak"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-40",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "40",
+   "title": "Green Lantern: New Guardians (2011) #40",
+   "arc": "green-lantern-new-guardians-new-guardians-storming-the-gates",
+   "date": {
+    "cover": "2015-05",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 40\" (rev 3436567, fetched 2026-11-15): cover date 2015-05",
+    "order": {
+     "date": "2015-03-18",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #40\" (https://www.comics.org/api/issue/1330498/?format=json, fetched 2026-11-16): on sale 2015-03-18"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Diogenes Neves",
+     "Roge Antonio"
+    ]
+   },
+   "presence": [
+    {
+     "who": "kyle-rayner",
      "grade": "major"
     }
    ]

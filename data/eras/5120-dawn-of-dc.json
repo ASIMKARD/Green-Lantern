@@ -1389,6 +1389,58 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2025-1",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "1",
+   "title": "Green Lantern Corps (2025) #1",
+   "arc": "green-lantern-corps-new-world-rising",
+   "date": {
+    "cover": "2025-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 1\" (rev 3933567, fetched 2026-11-15): cover date 2025-04",
+    "order": {
+     "date": "2025-02-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #1 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2710024/?format=json, fetched 2026-11-16): on sale 2025-02-12"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "minor"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2023-20",
    "series": "Green Lantern",
    "vol": "2023",
@@ -1419,6 +1471,38 @@
     },
     {
      "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2025-2",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "2",
+   "title": "Green Lantern Corps (2025) #2",
+   "arc": "green-lantern-corps-broken-wings",
+   "date": {
+    "cover": "2025-05",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 2\" (rev 3719789, fetched 2026-11-15): cover date 2025-05",
+    "order": {
+     "date": "2025-03-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #2 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2717297/?format=json, fetched 2026-11-16): on sale 2025-03-12"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
      "grade": "major"
     }
    ]
@@ -1467,6 +1551,38 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2025-3",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "3",
+   "title": "Green Lantern Corps (2025) #3",
+   "arc": "green-lantern-corps-ruff-ryders",
+   "date": {
+    "cover": "2025-06",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 3\" (rev 3934751, fetched 2026-11-15): cover date 2025-06",
+    "order": {
+     "date": "2025-04-09",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #3 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2722785/?format=json, fetched 2026-11-16): on sale 2025-04-09"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2023-22",
    "series": "Green Lantern",
    "vol": "2023",
@@ -1498,6 +1614,47 @@
     {
      "who": "kyle-rayner",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2025-4",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "4",
+   "title": "Green Lantern Corps (2025) #4",
+   "arc": "green-lantern-corps-ride-along",
+   "date": {
+    "cover": "2025-07",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 4\" (rev 3934761, fetched 2026-11-15): cover date 2025-07",
+    "order": {
+     "date": "2025-05-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #4 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2733664/?format=json, fetched 2026-11-16): on sale 2025-05-14"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "V. Ken Marion",
+     "Amancay Nahuelpan"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "major"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "minor"
     }
    ]
   },
@@ -1537,6 +1694,43 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2025-5",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "5",
+   "title": "Green Lantern Corps (2025) #5",
+   "arc": "green-lantern-corps-getaway",
+   "date": {
+    "cover": "2025-08",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 5\" (rev 3934764, fetched 2026-11-15): cover date 2025-08",
+    "order": {
+     "date": "2025-06-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #5 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2745433/?format=json, fetched 2026-11-16): on sale 2025-06-11"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "V. Ken Marion",
+     "Serg Acuña"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2023-24",
    "series": "Green Lantern",
    "vol": "2023",
@@ -1567,6 +1761,42 @@
     },
     {
      "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2025-6",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "6",
+   "title": "Green Lantern Corps (2025) #6",
+   "arc": "green-lantern-corps-keep-your-head-up",
+   "date": {
+    "cover": "2025-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 6\" (rev 3847115, fetched 2026-11-15): cover date 2025-09",
+    "order": {
+     "date": "2025-07-09",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #6 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2754824/?format=json, fetched 2026-11-16): on sale 2025-07-09"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "Amancay Nahuelpan"
+    ]
+   },
+   "presence": [
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "jo-mullein",
      "grade": "major"
     }
    ]
@@ -1615,6 +1845,58 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2025-7",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "7",
+   "title": "Green Lantern Corps (2025) #7",
+   "arc": "starbreaker-supremacy",
+   "date": {
+    "cover": "2025-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 7\" (rev 3934768, fetched 2026-11-15): cover date 2025-10",
+    "order": {
+     "date": "2025-08-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #7 [V Ken Marion Cover]\" (https://www.comics.org/api/issue/2763142/?format=json, fetched 2026-11-16): on sale 2025-08-13"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "minor"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2023-26",
    "series": "Green Lantern",
    "vol": "2023",
@@ -1650,6 +1932,58 @@
     {
      "who": "kyle-rayner",
      "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "minor"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "minor"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2025-8",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "8",
+   "title": "Green Lantern Corps (2025) #8",
+   "arc": "starbreaker-supremacy",
+   "date": {
+    "cover": "2025-11",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 8\" (rev 3819427, fetched 2026-11-15): cover date 2025-11",
+    "order": {
+     "date": "2025-09-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #8 [V Ken Marion Cover]\" (https://www.comics.org/api/issue/2768897/?format=json, fetched 2026-11-16): on sale 2025-09-10"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
     },
     {
      "who": "simon-baz",
@@ -1725,6 +2059,66 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2025-9",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "9",
+   "title": "Green Lantern Corps (2025) #9",
+   "arc": "starbreaker-supremacy",
+   "date": {
+    "cover": "2025-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 9\" (rev 3934770, fetched 2026-11-15): cover date 2025-12",
+    "order": {
+     "date": "2025-10-08",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #9 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2774301/?format=json, fetched 2026-11-16): on sale 2025-10-08"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton",
+     "Jeremy Adams"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "cameo"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "minor"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "minor"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "minor"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2023-28",
    "series": "Green Lantern",
    "vol": "2023",
@@ -1772,6 +2166,52 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2025-10",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "10",
+   "title": "Green Lantern Corps (2025) #10",
+   "arc": "green-lantern-corps-back-to-life",
+   "date": {
+    "cover": "2026-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 10\" (rev 3934772, fetched 2026-11-15): cover date 2026-01",
+    "order": {
+     "date": "2025-11-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #10 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2783670/?format=json, fetched 2026-11-16): on sale 2025-11-12"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Ig Guara",
+     "Fernando Pasarin",
+     "Will Conrad",
+     "Oclair Albert"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2023-29",
    "series": "Green Lantern",
    "vol": "2023",
@@ -1807,6 +2247,47 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2025-11",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "11",
+   "title": "Green Lantern Corps (2025) #11",
+   "arc": "green-lantern-corps-fire-desire",
+   "date": {
+    "cover": "2026-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 11\" (rev 3932322, fetched 2026-11-15): cover date 2026-02",
+    "order": {
+     "date": "2025-12-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #11 [Stephen Segovia Cover]\" (https://www.comics.org/api/issue/2793805/?format=json, fetched 2026-11-16): on sale 2025-12-10"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Will Conrad",
+     "French Carlomagno",
+     "Max Dunbar"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2023-30",
    "series": "Green Lantern",
    "vol": "2023",
@@ -1834,6 +2315,52 @@
     {
      "who": "hal-jordan",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2025-12",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "12",
+   "title": "Green Lantern Corps (2025) #12",
+   "arc": "green-lantern-corps-seek-and-destroy",
+   "date": {
+    "cover": "2026-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 12\" (rev 3934775, fetched 2026-11-15): cover date 2026-03",
+    "order": {
+     "date": "2026-01-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #12 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2804819/?format=json, fetched 2026-11-16): on sale 2026-01-14"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Will Conrad",
+     "Oclair Albert",
+     "Jason Paz"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
     }
    ]
   },
@@ -1905,6 +2432,49 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2025-13",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "13",
+   "title": "Green Lantern Corps (2025) #13",
+   "arc": "green-lantern-corps-war-for-oa",
+   "date": {
+    "cover": "2026-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 13\" (rev 3934777, fetched 2026-11-15): cover date 2026-04",
+    "order": {
+     "date": "2026-02-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #13 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2813410/?format=json, fetched 2026-11-16): on sale 2026-02-11"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Juan José Ryp"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "cameo"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2023-32",
    "series": "Green Lantern",
    "vol": "2023",
@@ -1935,6 +2505,57 @@
     },
     {
      "who": "kyle-rayner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2025-14",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "14",
+   "title": "Green Lantern Corps (2025) #14",
+   "arc": "green-lantern-corps-guy-gardner-born-again",
+   "date": {
+    "cover": "2026-05",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 14\" (rev 3993535, fetched 2026-11-15): cover date 2026-05",
+    "order": {
+     "date": "2026-03-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #14 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2821067/?format=json, fetched 2026-11-16): on sale 2026-03-11"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "minor"
+    },
+    {
+     "who": "indigo-tribe",
      "grade": "minor"
     }
    ]
@@ -1995,6 +2616,45 @@
     {
      "who": "green-arrow",
      "grade": "cameo"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2025-15",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "15",
+   "title": "Green Lantern Corps (2025) #15",
+   "arc": "green-lantern-corps-guy-gardner-born-again",
+   "date": {
+    "cover": "2026-06",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 15\" (rev 3898941, fetched 2026-11-15): cover date 2026-06",
+    "order": {
+     "date": "2026-04-08",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #15 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2826016/?format=json, fetched 2026-11-16): on sale 2026-04-08"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
     }
    ]
   },
@@ -2077,6 +2737,61 @@
      "who": "jessica-cruz",
      "grade": "cameo"
     }
+   ],
+   "place": {
+    "before": "green-lantern-corps-2025-13",
+    "source": "DC Database, \"Tales of the Green Lantern Corps: Guy Gardner Vol 1 1\" (rev 3897486, fetched 2026-11-15): \"This story takes place between the events of Justice League Unlimited Vol 2 18 and the epilogue of Green Lantern Corps Vol 4 13.\" Placed just before Green Lantern Corps (2025) #13: \"before the epilogue of\" an issue places a row before the whole issue (John, 20 Nov)."
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2025-16",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "16",
+   "title": "Green Lantern Corps (2025) #16",
+   "arc": "green-lantern-corps-guy-gardner-born-again",
+   "date": {
+    "cover": "2026-07",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 16\" (rev 3898945, fetched 2026-11-15): cover date 2026-07",
+    "order": {
+     "date": "2026-05-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #16 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2833380/?format=json, fetched 2026-11-16): on sale 2026-05-13"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "minor"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    }
    ]
   },
   {
@@ -2112,6 +2827,61 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2025-17",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "17",
+   "title": "Green Lantern Corps (2025) #17",
+   "arc": "green-lantern-corps-guy-gardner-born-again",
+   "date": {
+    "cover": "2026-08",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 17\" (rev 3919348, fetched 2026-11-15): cover date 2026-08",
+    "order": {
+     "date": "2026-06-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #17 [Fernando Pasarin & Oclair Albert Cover]\" (https://www.comics.org/api/issue/2839636/?format=json, fetched 2026-11-16): on sale 2026-06-10"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "cameo"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "minor"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "minor"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2023-36",
    "series": "Green Lantern",
    "vol": "2023",
@@ -2140,6 +2910,58 @@
     {
      "who": "kyle-rayner",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2025-18",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "18",
+   "title": "Green Lantern Corps (2025) #18",
+   "arc": "green-lantern-corps-guy-gardner-born-again",
+   "date": {
+    "cover": "2026-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 18\" (rev 3970176, fetched 2026-11-15): cover date 2026-09",
+    "order": {
+     "date": "2026-07-08",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #18\" (https://www.comics.org/api/issue/2848897/?format=json, fetched 2026-11-16): on sale 2026-07-08"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Juan José Ryp",
+     "Will Conrad",
+     "Ig Guara",
+     "Oclair Albert",
+     "Jason Paz"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "minor"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
     }
    ]
   },
@@ -2180,6 +3002,58 @@
    ]
   },
   {
+   "issueId": "green-lantern-corps-2025-19",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "19",
+   "title": "Green Lantern Corps (2025) #19",
+   "arc": "green-lantern-corps-guy-gardner-born-again",
+   "date": {
+    "cover": "2026-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 19\" (rev 3930846, fetched 2026-11-15): cover date 2026-10",
+    "order": {
+     "date": "2026-08-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #19\" (https://www.comics.org/api/issue/2858925/?format=json, fetched 2026-11-16): on sale 2026-08-12"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Juan José Ryp",
+     "Will Conrad",
+     "Ig Guara",
+     "Oclair Albert",
+     "Jason Paz"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "cameo"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2023-38",
    "series": "Green Lantern",
    "vol": "2023",
@@ -2211,6 +3085,55 @@
     },
     {
      "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2025-20",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "20",
+   "title": "Green Lantern Corps (2025) #20",
+   "arc": "green-lantern-corps-be-thankful-for-what-you-got",
+   "date": {
+    "cover": "2026-11",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 20\" (rev 3948250, fetched 2026-11-15): cover date 2026-11",
+    "order": {
+     "date": "2026-09-09",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #20\" (https://www.comics.org/api/issue/2865950/?format=json, fetched 2026-11-16): on sale 2026-09-09"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Oclair Albert",
+     "Juan José Ryp"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "minor"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "jo-mullein",
      "grade": "major"
     }
    ]
@@ -2251,6 +3174,63 @@
     {
      "who": "kyle-rayner",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-corps-2025-21",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "21",
+   "title": "Green Lantern Corps (2025) #21",
+   "arc": "green-lantern-corps-footsteps-in-the-dark",
+   "date": {
+    "cover": "2026-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 21\" (rev 3973413, fetched 2026-11-15): cover date 2026-12",
+    "order": {
+     "date": "2026-10-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #21\" (https://www.comics.org/api/issue/2872324/?format=json, fetched 2026-11-16): on sale 2026-10-14"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Serg Acuña",
+     "Vasco Georgiev"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "major"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "cameo"
     }
    ]
   },
@@ -2317,7 +3297,7 @@
      "source": "Grand Comics Database, \"Green Lantern (2023 series) #41 (608) [Fernando Pasarín Cover]\" (https://www.comics.org/api/issue/2886977/?format=json, fetched 2026-11-27): on sale 2026-11-25"
     }
    },
-   "seq": 1,
+   "seq": 2,
    "credits": {
     "writers": [
      "Jeremy Adams"
@@ -2368,6 +3348,63 @@
     "source": "DC Database, \"Absolute Green Lantern Vol 1 1\" (rev 3845762, fetched 2026-11-26): cover date 2025-06"
    },
    "seq": 9
+  },
+  {
+   "issueId": "green-lantern-corps-2025-22",
+   "series": "Green Lantern Corps",
+   "vol": "2025",
+   "num": "22",
+   "title": "Green Lantern Corps (2025) #22",
+   "arc": "first-light",
+   "date": {
+    "cover": "2027-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 4 22\" (rev 3994358, fetched 2026-11-15): cover date 2027-01",
+    "order": {
+     "date": "2026-11-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2025 series) #22\" (https://www.comics.org/api/issue/2882033/?format=json, fetched 2026-11-16): on sale 2026-11-11"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Morgan Hampton"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Serg Acuña",
+     "Vasco Georgiev"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "minor"
+    },
+    {
+     "who": "jessica-cruz",
+     "grade": "major"
+    },
+    {
+     "who": "jo-mullein",
+     "grade": "minor"
+    }
+   ]
   }
  ]
 }
