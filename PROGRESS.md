@@ -387,7 +387,11 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          - No new Red Lanterns, Sinestro or Larfleeze volume.
        - **The GL books:** Green Lantern (2023) #42 and #43 still have no pages, and neither do Lanterns or Tales of the Green Lantern Corps: Training Day.
          - Green Lantern (2023) #41's page has a newer revision (4005136). Of what the tracker reads, only the penciller's name changed: "Szymon Kudranski", now without the accent, which is already the tracker's canonical name. Nothing changes.
-     - **Next: the stage 4 one-pass check.** Write `change-report-stage4.md` (every sub-era in its own section), rebuild against `main`'s v2 as v3, run the checks, push, and stop before the go-live PR.
+     - **For John's one-pass check:** `change-report-stage4.md` (Research-Repo). It opens with the stage as a whole: 91 rows, no questions, the three unapplied notes, the chip measurements and the current status. Then each sub-era has its own section, with the three checks and the presence check.
+     - **Go-live is v3:** rebuilt against `main`'s `data.js` (v2); only the version changes. Build `c229fc05bbb9`: 679 rows, four placements (all from earlier stages).
+       - `--check` is fresh, the gate passes, and harness 1843 and layout 490 have 0 failed.
+       - The independent pass on Green-Lantern's own build gives 678 checked, 0 mismatches.
+     - **Next: the v3 go-live summary goes to John.** He reviews it, then the go-live PR and Research-Repo's stage-4 PR are opened, and he merges them. After that, every file is verified live by hash.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
