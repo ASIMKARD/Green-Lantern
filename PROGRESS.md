@@ -425,7 +425,24 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          - The live `data.js` is version 3, build `7fc2737a8696`, with 679 rows (678 issues and the Absolute gap note), 4 placements and 5 strands.
          - The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
        - John merged ASIMKARD/Research-Repo#11.
-   - **Next: stage 5** (canonical events, with T3). Its plan goes to John before it starts, and T3's design note comes first (PLAN.md §5).
+   - **Stage 5, the canonical events (Green Lantern #2, from 30 Nov).**
+     - **The plan and T3's design note** went to John first: Research-Repo `stage5-plan.md` and `t3-design.md`.
+       - A finding while planning: the template read an event-only chapter first in its cover month, whatever the event's order. A scratch build with a test event showed it.
+     - **John's decisions (30 Nov),** recorded in Research-Repo `stage5-decisions.json`:
+       - Q1, "T8 template fix": each tie-in reads right after the event chapter before it. Its own template PR, with tests and each new check proved by putting the bug back.
+       - Q2, "All 66": every Brightest Day banner-title issue goes in the Complete view.
+       - Q3: tag only `green-lantern` for now.
+       - Q4, "Latest change wins": unmarking included.
+       - **T3 timing, "iPhone test first":** don't build T3 yet. A tiny test first: two pages on one site, each with its own manifest, each writing a timestamped value and showing the other's.
+         - It must tell John three things: Safari tab to Safari tab, Safari to a Home Screen app, and Home Screen app to Home Screen app.
+         - T3 is built as designed if sharing works; if not, John gets options.
+       - **The order of work:** the iPhone test kit; T8 (John merges it, then Green Lantern copies it); the 34 rows sub-era by sub-era on clean reports; the event report; the status check; the v4 rebuild against `main`'s v3. Stop before the go-live PR.
+     - **The iPhone test kit:** ready in Research-Repo `iphone-storage-test/` and tested in Chromium.
+       - Two pages, `a/` and `b/`, each with its own manifest and icons.
+       - Each shows a storage ID made once per storage, its own last value, and the other page's (when and where it was written).
+       - It waits for the throwaway repo John creates.
+     - **T8:** ASIMKARD/Pull-List-template#16, template `5210f5f`; harness 1863 (+19), layout 490; 10 bugs put back, each caught.
+     - **Next:** John names the test repo, and I deploy the kit and send him the steps. After John merges T8, Green Lantern copies it and records "T8 at `<commit>`". Then the 34 rows begin with Blackest Night: `stage5.py`, a stage-5 copy of `stage4.py` that reads `appearances4.json` and `stage5-decisions.json`.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -559,7 +576,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
-| 5 | Canonical events, with T3 | — |
+| 5 | Canonical events, with T3 | in progress (Green Lantern #2, 30 Nov): plan approved; T8 PR open; the iPhone test before T3 |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
 | 8 | The look, then the signature skin's deploy | — |
