@@ -3,6 +3,53 @@
  "era": "sinestro-corps-war",
  "rows": [
   {
+   "issueId": "green-lantern-sinestro-corps-special-2007-1",
+   "series": "Green Lantern: Sinestro Corps Special",
+   "vol": "2007",
+   "num": "1",
+   "title": "Green Lantern: Sinestro Corps Special (2007) #1",
+   "arc": "green-lantern-sinestro-corps-special-the-sinestro-corps-war",
+   "date": {
+    "cover": "2007-08",
+    "onsale": "2007-06-27",
+    "source": "DC Database, \"Green Lantern: Sinestro Corps Special Vol 1 1\" (rev 3993413, fetched 2026-11-15): cover date 2007-08"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "hal-jordan",
+    "john-stewart",
+    "guy-gardner",
+    "kyle-rayner"
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-21",
    "series": "Green Lantern",
    "vol": "2005",
@@ -207,6 +254,41 @@
    ]
   },
   {
+   "issueId": "tales-of-the-sinestro-corps-parallax-2007-1",
+   "series": "Tales of the Sinestro Corps: Parallax",
+   "vol": "2007",
+   "num": "1",
+   "title": "Tales of the Sinestro Corps: Parallax (2007) #1",
+   "arc": "tales-of-the-sinestro-corps-parallax-tales-of-the-sinestro-c",
+   "date": {
+    "cover": "2007-11",
+    "source": "DC Database, \"Tales of the Sinestro Corps: Parallax Vol 1 1\" (rev 3635715, fetched 2026-11-15): cover date 2007-11",
+    "order": {
+     "date": "2007-09-19",
+     "source": "Grand Comics Database, \"Tales of the Sinestro Corps: Parallax (2007 series) #1\" (https://www.comics.org/api/issue/374766/?format=json, fetched 2026-11-16): on sale 2007-09-19"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Ron Marz"
+    ],
+    "artists": [
+     "Adriana Melo"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-corps-2006-16",
    "series": "Green Lantern Corps",
    "vol": "2006",
@@ -240,6 +322,37 @@
    "core": true,
    "coreFor": [
     "hal-jordan"
+   ]
+  },
+  {
+   "issueId": "tales-of-the-sinestro-corps-cyborg-superman-2007-1",
+   "series": "Tales of the Sinestro Corps: Cyborg Superman",
+   "vol": "2007",
+   "num": "1",
+   "title": "Tales of the Sinestro Corps: Cyborg Superman (2007) #1",
+   "arc": "tales-of-the-sinestro-corps-parallax-tales-of-the-sinestro-c",
+   "date": {
+    "cover": "2007-12",
+    "source": "DC Database, \"Tales of the Sinestro Corps: Cyborg Superman Vol 1 1\" (rev 3897495, fetched 2026-11-15): cover date 2007-12",
+    "order": {
+     "date": "2007-10-03",
+     "source": "Grand Comics Database, \"Tales of the Sinestro Corps: Cyborg-Superman (2007 series) #1\" (https://www.comics.org/api/issue/375111/?format=json, fetched 2026-11-16): on sale 2007-10-03"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Alan Burnett"
+    ],
+    "artists": [
+     "Patrick Blaine"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    }
    ]
   },
   {
@@ -328,6 +441,49 @@
    "core": true,
    "coreFor": [
     "guy-gardner"
+   ]
+  },
+  {
+   "issueId": "tales-of-the-sinestro-corps-superman-prime-2007-1",
+   "series": "Tales of the Sinestro Corps: Superman-Prime",
+   "vol": "2007",
+   "num": "1",
+   "title": "Tales of the Sinestro Corps: Superman-Prime (2007) #1",
+   "arc": "tales-of-the-sinestro-corps-parallax-tales-of-the-sinestro-c",
+   "date": {
+    "cover": "2007-12",
+    "source": "DC Database, \"Tales of the Sinestro Corps: Superman-Prime Vol 1 1\" (rev 3993437, fetched 2026-11-15): cover date 2007-12",
+    "order": {
+     "date": "2007-10-24",
+     "source": "Grand Comics Database, \"Tales of the Sinestro Corps: Superman Prime (2007 series) #1\" (https://www.comics.org/api/issue/383155/?format=json, fetched 2026-11-16): on sale 2007-10-24"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Pete Woods"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "cameo"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "cameo"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "cameo"
+    }
    ]
   },
   {
@@ -432,6 +588,49 @@
     "john-stewart",
     "guy-gardner",
     "kyle-rayner"
+   ]
+  },
+  {
+   "issueId": "tales-of-the-sinestro-corps-ion-2008-1",
+   "series": "Tales of the Sinestro Corps: Ion",
+   "vol": "2008",
+   "num": "1",
+   "title": "Tales of the Sinestro Corps: Ion (2008) #1",
+   "arc": "tales-of-the-sinestro-corps-parallax-tales-of-the-sinestro-c",
+   "date": {
+    "cover": "2008-01",
+    "source": "DC Database, \"Tales of the Sinestro Corps: Ion Vol 1 1\" (rev 3311583, fetched 2026-11-15): cover date 2008-01",
+    "order": {
+     "date": "2007-12-12",
+     "source": "Grand Comics Database, \"Tales of the Sinestro Corps: Ion (2008 series) #1\" (https://www.comics.org/api/issue/394854/?format=json, fetched 2026-11-16): on sale 2007-12-12"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Ron Marz"
+    ],
+    "artists": [
+     "Michel Lacombe"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
    ]
   },
   {

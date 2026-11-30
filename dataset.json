@@ -137,7 +137,8 @@
  "strands": [
   "Green Lantern",
   "Corps",
-  "Red Lanterns"
+  "Red Lanterns",
+  "Sinestro"
  ],
  "types": [
   "MAIN",
@@ -4441,6 +4442,80 @@
      "Fernando Pasarin",
      "Serg Acuña",
      "Vasco Georgiev"
+    ]
+   }
+  },
+  {
+   "id": "tales-of-the-sinestro-corps-parallax-tales-of-the-sinestro-c",
+   "name": "Tales of the Sinestro Corps",
+   "era": "sinestro-corps-war",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2007",
+   "blurb": "Collected in Green Lantern: Tales of the Sinestro Corps (2008).",
+   "credits": {
+    "writers": [
+     "Ron Marz",
+     "Alan Burnett",
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Adriana Melo",
+     "Patrick Blaine",
+     "Pete Woods",
+     "Michel Lacombe"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-sinestro-corps-special-the-sinestro-corps-war",
+   "name": "The Sinestro Corps War (prologue)",
+   "era": "sinestro-corps-war",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "M",
+   "tier": "Barebones",
+   "importance": 5,
+   "year": "2007",
+   "blurb": "Collected in Green Lantern: The Sinestro Corps War Vol. 1 (2008).",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
+   "id": "blackest-night-tales-of-the-corps-tales-of-the-corps",
+   "name": "Tales of the Corps",
+   "era": "blackest-night",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2009",
+   "blurb": "Collected in Blackest Night: Tales of the Corps (2010).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Jerry Ordway",
+     "Eddy Barrows",
+     "Chris Samnee"
     ]
    }
   },

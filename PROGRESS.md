@@ -357,7 +357,18 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - John merged ASIMKARD/Green-Lantern#3 as `e921623`. Its tree is the reviewed head `a55f1f4`; the `v2` tag points at the merge commit; the Pages deployment and CI on `main` succeeded.
        - **Verified live by hash** (Research-Repo `live-verify-2026-11-30.tsv`): 248 of 250 files are identical. The live `data.js` is v2, build `b6c6e936c967`, with 588 rows and 4 placements. The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
        - John merged Research-Repo #10 (stage 3's research).
-   - **Next: stage 4** (Red Lanterns, Sinestro, Larfleeze, Tales). Its plan goes to John before it starts (John, 29 Nov).
+   - **Stage 4, the spectrum books (Green Lantern #2, from 30 Nov).** The plan was sent and approved: "Go: stage 4 approved as planned". John checked all 91 issues and the 8 sub-era counts against stage 1.
+     - **The research:** Research-Repo `sessions/2026-11-26-green-lantern-2/`. The scripts are stage 3's, as stage-4 copies: `stage4.py`, `verify_order4.py`, `stage4_checks.py`, `report_stage4.py`, `stage4-decisions.json`.
+     - **The three notes left unapplied,** recorded in John's wording (30 Nov), each quoted from its page:
+       - Red Lanterns #21: "during" Green Lantern (2011) #21;
+       - Final Crisis: Rage of the Red Lanterns #1: "in between Final Crisis #1 and #2", and Final Crisis isn't in the tracker;
+       - Blackest Night: Tales of the Corps #2: the hedged note about Bleez's origin.
+     - **Sub-eras 2–4: committed together** (the Sinestro Corps War, Secret Origin, Blackest Night; clean reports; one test run). Built v3 (`99e1b71c8b94`); 597 rows; gate 0 warnings; harness 1843, layout 490, 0 failed.
+       - **The Sinestro Corps War, 5 rows:** the Sinestro Corps Special (★, opens the sub-era, with picks for Hal, John, Guy and Kyle), and Tales of the Sinestro Corps: Parallax, Cyborg Superman, Superman-Prime and Ion. Ion's note already agrees. The "Sinestro" strand arrives; with four strands, the sweep finds every control fitting at 320 px.
+       - **Secret Origin to Agent Orange, 1 row:** Final Crisis: Rage of the Red Lanterns #1. Its arc is shared with committed rows, and no committed pick changed.
+       - **Blackest Night, 3 rows:** Blackest Night: Tales of the Corps #1–3.
+       - **Each:** the order equals stage 1's; the independent pass gives 592, 593 and 596 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures.
+     - **Next: Brightest Day** (1 row, the Larfleeze Christmas Special, bringing the fifth strand: measure the chips at 320 px), then the New 52 (21) and Lights Out (47).
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -482,7 +493,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 1 | Arc spine | approved (20 Nov); Research-Repo#6 merged (`a43c300`, 21 Nov) |
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
-| 4 | Spectrum spin-offs | — |
+| 4 | Spectrum spin-offs | in progress (Green Lantern #2): 3 of 8 sub-eras committed (30 Nov) |
 | 5 | Canonical events, with T3 | — |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
