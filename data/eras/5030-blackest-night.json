@@ -29,7 +29,7 @@
    "presence": [
     {
      "who": "hal-jordan",
-     "grade": "minor"
+     "grade": "cameo"
     },
     {
      "who": "john-stewart",
@@ -44,10 +44,7 @@
      "grade": "cameo"
     }
    ],
-   "core": true,
-   "coreFor": [
-    "hal-jordan"
-   ]
+   "core": true
   },
   {
    "issueId": "blackest-night-tales-of-the-corps-2009-1",

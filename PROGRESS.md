@@ -405,12 +405,20 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          - if a character's line passed its markers too, Simon Baz goes to cameo twice;
          - with both bugs put back, the re-grade equals the committed rows exactly (0 changes).
          - The fixed rule passes again.
-       - **Left as they are, and listed:** Hal Jordan in Green Lantern (2005) #43 stays minor. His "Spectre (Hal Jordan)" line sits under the text line "In Black Hand's vision {{flashback}}", which isn't a team.
-     - **Go-live v3, rebuilt with the fixes** against `main`'s v2: build `e98b6094b5ed`, 679 rows.
-       - All 678 rows' tags and picks were read back from the built `data.js`, and they equal the re-graded rows.
+       - **Left as it was in that round, and listed:** Hal Jordan in Green Lantern (2005) #43 stayed minor. His "Spectre (Hal Jordan)" line sits under the text line "In Black Hand's vision {{flashback}}", which isn't a team. Go-live v3 was rebuilt with the fixes as `99868a9` (build `e98b6094b5ed`).
+     - **The scene label (John's decision, 30 Nov: "Cameo").** John checked the first round against `cb1546e`: exactly the 18 tags and the one pick.
+       - **The rule:** a plain-text line under a heading (a scene label with no character link, such as "In Black Hand's vision {{flashback}}") passes its cameo or no-tag markers to the lines under it, like a team line. A character's line still passes nothing. PLAN.md §1 has the sentence.
+       - **The re-grade on top of `99868a9`:** all 678 rows, with exactly the expected change and nothing else. Green Lantern (2005) #43's Hal Jordan goes from minor to cameo, and his pick there goes. GL #43 then has no per-Lantern picks and keeps its overall ★.
+       - **Both rounds together, against `cb1546e`:** 19 tags and 2 picks, exactly the two lists combined.
+       - **The bug-back proof** (`presence4_scene_bugback.py`). Both cases fail the check:
+         - with a scene label passing nothing again, GL #43 is missed;
+         - if a character's line passes its markers too, Simon Baz goes to cameo twice.
+         - The fixed rule passes again.
+     - **Go-live v3, rebuilt with every fix** against `main`'s v2: build `7fc2737a8696`, 679 rows.
+       - All 678 rows' tags, picks and ★ were read back from the built `data.js`, and they equal the re-graded rows.
        - `--check` is fresh, the gate gives 0 warnings, and harness 1843 and layout 490 have 0 failed.
        - The independent pass gives 678 checked, 0 mismatches.
-     - **Next: John checks the changed rows,** then the go-live PR and Research-Repo's stage-4 PR are opened, and he merges them. After that, every file is verified live by hash.
+     - **Next: the go-live PR (v3) and Research-Repo's stage-4 PR,** opened once everything passes (John, 30 Nov). After John merges them, every file is verified live by hash.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -516,6 +524,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
     - the heading with trailing markup (a bug);
     - the team line: "Cameo, like the team". A character listed under a team's line takes that line's cameo or no-tag markers; a character listed under another character keeps his own grade.
   - The fixes go in stage 4's copy of appearances.py, with every committed row re-graded and folded into go-live v3. The changed rows go to him before the PRs.
+  - "Your fix checks out." The scene label: "Cameo". A plain-text line under a heading passes its cameo or no-tag markers to the lines under it, like a team line; a character's line still passes nothing. If everything passes with exactly that change, open the go-live PR and Research-Repo's stage-4 PR.
 
 ## Decided, not yet built
 - **T3, cross-tracker progress for shared issues** (John, 14 Nov). It is built at stage 5, in its own template PR, which John approves first, like T1.
