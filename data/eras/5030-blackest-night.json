@@ -29,11 +29,11 @@
    "presence": [
     {
      "who": "hal-jordan",
-     "grade": "minor"
+     "grade": "cameo"
     },
     {
      "who": "john-stewart",
-     "grade": "minor"
+     "grade": "cameo"
     },
     {
      "who": "guy-gardner",
@@ -44,10 +44,76 @@
      "grade": "cameo"
     }
    ],
-   "core": true,
-   "coreFor": [
-    "hal-jordan",
-    "john-stewart"
+   "core": true
+  },
+  {
+   "issueId": "blackest-night-tales-of-the-corps-2009-1",
+   "series": "Blackest Night: Tales of the Corps",
+   "vol": "2009",
+   "num": "1",
+   "title": "Blackest Night: Tales of the Corps (2009) #1",
+   "arc": "blackest-night-tales-of-the-corps-tales-of-the-corps",
+   "date": {
+    "cover": "2009-09",
+    "source": "DC Database, \"Blackest Night: Tales of the Corps Vol 1 1\" (rev 3348539, fetched 2026-11-15): cover date 2009-09",
+    "order": {
+     "date": "2009-07-15",
+     "source": "Grand Comics Database, \"Blackest Night: Tales of the Corps (2009 series) #1 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/654783/?format=json, fetched 2026-11-16): on sale 2009-07-15"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Jerry Ordway"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "blackest-night-tales-of-the-corps-2009-2",
+   "series": "Blackest Night: Tales of the Corps",
+   "vol": "2009",
+   "num": "2",
+   "title": "Blackest Night: Tales of the Corps (2009) #2",
+   "arc": "blackest-night-tales-of-the-corps-tales-of-the-corps",
+   "date": {
+    "cover": "2009-09",
+    "source": "DC Database, \"Blackest Night: Tales of the Corps Vol 1 2\" (rev 3892739, fetched 2026-11-15): cover date 2009-09",
+    "order": {
+     "date": "2009-07-22",
+     "source": "Grand Comics Database, \"Blackest Night: Tales of the Corps (2009 series) #2 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/654784/?format=json, fetched 2026-11-16): on sale 2009-07-22"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Eddy Barrows"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
    ]
   },
   {
@@ -92,6 +158,37 @@
    "coreFor": [
     "hal-jordan",
     "john-stewart"
+   ]
+  },
+  {
+   "issueId": "blackest-night-tales-of-the-corps-2009-3",
+   "series": "Blackest Night: Tales of the Corps",
+   "vol": "2009",
+   "num": "3",
+   "title": "Blackest Night: Tales of the Corps (2009) #3",
+   "arc": "blackest-night-tales-of-the-corps-tales-of-the-corps",
+   "date": {
+    "cover": "2009-09",
+    "source": "DC Database, \"Blackest Night: Tales of the Corps Vol 1 3\" (rev 3924013, fetched 2026-11-15): cover date 2009-09",
+    "order": {
+     "date": "2009-07-29",
+     "source": "Grand Comics Database, \"Blackest Night: Tales of the Corps (2009 series) #3 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/654785/?format=json, fetched 2026-11-16): on sale 2009-07-29"
+    }
+   },
+   "seq": 7,
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Chris Samnee"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
    ]
   },
   {

@@ -353,7 +353,72 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - **Reading order:** Edge of Oblivion #5 → #6 → Hal Jordan and the GLC: Rebirth #1 → Green Lanterns: Rebirth #1 → Green Lanterns #1. Publication order keeps #6 at its release date (8 Jun 2016).
        - **Checks:** the independent pass gives 587 checked, 0 mismatches, and no other committed row changed.
      - **Go-live is v2:** rebuilt against `main`'s `data.js` (v1). Build `b6c6e936c967`: 588 rows, four placements. `--check` is fresh, the gate passes, and harness 1843 and layout 490 have 0 failed.
-     - **Next: the v2 go-live summary has been sent to John.** He reviews it, then the go-live PR is opened and he merges it. After that, every file is verified live by hash.
+     - **Live: v2 (30 Nov).**
+       - John merged ASIMKARD/Green-Lantern#3 as `e921623`. Its tree is the reviewed head `a55f1f4`; the `v2` tag points at the merge commit; the Pages deployment and CI on `main` succeeded.
+       - **Verified live by hash** (Research-Repo `live-verify-2026-11-30.tsv`): 248 of 250 files are identical. The live `data.js` is v2, build `b6c6e936c967`, with 588 rows and 4 placements. The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
+       - John merged Research-Repo #10 (stage 3's research).
+   - **Stage 4, the spectrum books (Green Lantern #2, from 30 Nov).** The plan was sent and approved: "Go: stage 4 approved as planned". John checked all 91 issues and the 8 sub-era counts against stage 1.
+     - **The research:** Research-Repo `sessions/2026-11-26-green-lantern-2/`. The scripts are stage 3's, as stage-4 copies: `stage4.py`, `verify_order4.py`, `stage4_checks.py`, `report_stage4.py`, `stage4-decisions.json`.
+     - **The three notes left unapplied,** recorded in John's wording (30 Nov), each quoted from its page:
+       - Red Lanterns #21: "during" Green Lantern (2011) #21;
+       - Final Crisis: Rage of the Red Lanterns #1: "in between Final Crisis #1 and #2", and Final Crisis isn't in the tracker;
+       - Blackest Night: Tales of the Corps #2: the hedged note about Bleez's origin.
+     - **Sub-eras 2–4: committed together** (the Sinestro Corps War, Secret Origin, Blackest Night; clean reports; one test run). Built v3 (`99e1b71c8b94`); 597 rows; gate 0 warnings; harness 1843, layout 490, 0 failed.
+       - **The Sinestro Corps War, 5 rows:** the Sinestro Corps Special (★, opens the sub-era, with picks for Hal, John, Guy and Kyle), and Tales of the Sinestro Corps: Parallax, Cyborg Superman, Superman-Prime and Ion. Ion's note already agrees. The "Sinestro" strand arrives; with four strands, the sweep finds every control fitting at 320 px.
+       - **Secret Origin to Agent Orange, 1 row:** Final Crisis: Rage of the Red Lanterns #1. Its arc is shared with committed rows, and no committed pick changed.
+       - **Blackest Night, 3 rows:** Blackest Night: Tales of the Corps #1–3.
+       - **Each:** the order equals stage 1's; the independent pass gives 592, 593 and 596 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures.
+     - **Sub-eras 5, 7 and 8: committed together** (Brightest Day, the New 52, Lights Out to Godhead; clean reports; one test run). Built v4 (`526efacc2d44`); 666 rows; gate 0 warnings; harness 1843, layout 490, 0 failed.
+       - **Brightest Day, 1 row:** Green Lantern: Larfleeze Christmas Special #1. The "Larfleeze" strand arrives, the fifth.
+         - **The chips at 320 px (John, 30 Nov: "If the strand chips don't fit at 320 px, stop and ask me").** Measured in real Chromium through `test/layout/lib.js`, before the commit: every skin (paper, newsprint, pull, night), at 320 and 360 px, with default and with large text and buttons.
+         - All five chips fit inside every box that clips them, each is at least 24 × 24 px, and the page never gets wider. They take 3 rows at 320 px and 2 at 360 px. The layout sweep agrees.
+       - **The New 52, 21 rows:** Red Lanterns (2011) #1–20 and #0. #0 reads after #12 by its cover date (flagged, as the other September 2012 #0s). 13 rows tag none of the ten characters: it is Atrocitus's book, and the Red Lanterns strand carries them.
+       - **Lights Out to Godhead, 47 rows:** Red Lanterns #21–40, the Annual and Futures End; Larfleeze #1–12; Sinestro #1–11, the Annual and Futures End. (Commit `6d65d92`'s message leaves out the Sinestro Annual; the row is in it.) Red Lanterns #21's "during" note is listed, not applied. Guy Gardner's Futures End line counts as that event's own timeline; three "Mentioned" lines with no reality are listed, never counted.
+       - **Each:** the order equals stage 1's; the independent pass gives 597, 618 and 665 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures; no committed row or pick changed. Every collection difference has its reason in the report.
+     - **Sub-eras 9 and 11: committed together** (Renegade, The Green Lantern; clean reports; one test run). Built v5 (`c229fc05bbb9`); 679 rows; gate 0 warnings; harness 1843, layout 490, 0 failed.
+       - **Renegade, 12 rows:** Sinestro (2014) #12–23.
+       - **The Green Lantern, 1 row:** Sinestro: Year of the Villain #1.
+       - **Each:** the order equals stage 1's; the independent pass gives 677 and 678 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures; no committed row or pick changed.
+     - **All 8 sub-eras are committed: 91 rows, no questions.**
+     - **The current status (30 Nov),** from the DC Database (Research-Repo `status_check4.py`, `status_check.py`):
+       - **The spectrum books:** every page under 13 prefixes (Red Lantern, Sinestro, Larfleeze, Agent Orange, Atrocitus, the Tales books, Lanterns and others): 204 pages, whose issue and volume pages make 20 volumes.
+         - For all 16 of stage 4's volumes, the issue pages that exist are exactly the issues stage 4 holds.
+         - Outside the scope: Tales of the Green Lantern Corps (1981) and its Annual (1985), both before the tracker's first era; and a Tales of the Sinestro Corps page with no issue pages.
+         - No new Red Lanterns, Sinestro or Larfleeze volume.
+       - **The GL books:** Green Lantern (2023) #42 and #43 still have no pages, and neither do Lanterns or Tales of the Green Lantern Corps: Training Day.
+         - Green Lantern (2023) #41's page has a newer revision (4005136). Of what the tracker reads, only the penciller's name changed: "Szymon Kudranski", now without the accent, which is already the tracker's canonical name. Nothing changes.
+     - **For John's one-pass check:** `change-report-stage4.md` (Research-Repo). It opens with the stage as a whole: 91 rows, no questions, the three unapplied notes, the chip measurements and the current status. Then each sub-era has its own section, with the three checks and the presence check.
+     - **Go-live is v3:** rebuilt against `main`'s `data.js` (v2); only the version changes. Build `c229fc05bbb9`: 679 rows, four placements (all from earlier stages).
+       - `--check` is fresh, the gate passes, and harness 1843 and layout 490 have 0 failed.
+       - The independent pass on Green-Lantern's own build gives 678 checked, 0 mismatches.
+     - **Two presence fixes in rows already live (John, 30 Nov), folded into go-live v3.** "Stage 4 is approved, but don't open the go-live PR yet."
+       - **The heading with trailing markup (a bug).** Green Lantern Corps (2006) #13's page writes its headings as `'''Featured Characters:'''<br />`, and the heading pattern required the line to end at the closing quotes, so the whole list was skipped. A trailing `<br />` is now accepted, and the row gains Guy Gardner, major.
+       - **The team line (John's decision: "Cameo, like the team").** A character listed under a team's line takes that line's cameo or no-tag markers. A character listed under another character keeps his own grade: Simon Baz under Krona's spirit stays minor. PLAN.md §1 has the sentence.
+       - **Where:** Research-Repo `appearances4.py`, stage 4's copy; stage 3's files stay as they are. A team is a DC Database page made with the Team or Organization template: the Green Lantern Corps is an "Organization". Stage 4's scripts now read `appearances4.json`.
+       - **The re-grade** (`regrade4.py`) covers all 678 rows. It changes exactly the 18 tags and the one pick John listed, and nothing else:
+         - 17 tags go from minor to cameo;
+         - Green Lantern Corps (2006) #13 gains Guy Gardner, major;
+         - John Stewart's pick at Green Lantern (2005) #43 goes, since picks need major or minor.
+       - **The bug-back proofs** (`presence4_bugback.py`). Each case fails the check:
+         - with the old heading pattern, GLC #13 is missed;
+         - without the team line, the 17 tags and the pick are missed;
+         - if a character's line passed its markers too, Simon Baz goes to cameo twice;
+         - with both bugs put back, the re-grade equals the committed rows exactly (0 changes).
+         - The fixed rule passes again.
+       - **Left as it was in that round, and listed:** Hal Jordan in Green Lantern (2005) #43 stayed minor. His "Spectre (Hal Jordan)" line sits under the text line "In Black Hand's vision {{flashback}}", which isn't a team. Go-live v3 was rebuilt with the fixes as `99868a9` (build `e98b6094b5ed`).
+     - **The scene label (John's decision, 30 Nov: "Cameo").** John checked the first round against `cb1546e`: exactly the 18 tags and the one pick.
+       - **The rule:** a plain-text line under a heading (a scene label with no character link, such as "In Black Hand's vision {{flashback}}") passes its cameo or no-tag markers to the lines under it, like a team line. A character's line still passes nothing. PLAN.md §1 has the sentence.
+       - **The re-grade on top of `99868a9`:** all 678 rows, with exactly the expected change and nothing else. Green Lantern (2005) #43's Hal Jordan goes from minor to cameo, and his pick there goes. GL #43 then has no per-Lantern picks and keeps its overall ★.
+       - **Both rounds together, against `cb1546e`:** 19 tags and 2 picks, exactly the two lists combined.
+       - **The bug-back proof** (`presence4_scene_bugback.py`). Both cases fail the check:
+         - with a scene label passing nothing again, GL #43 is missed;
+         - if a character's line passes its markers too, Simon Baz goes to cameo twice.
+         - The fixed rule passes again.
+     - **Go-live v3, rebuilt with every fix** against `main`'s v2: build `7fc2737a8696`, 679 rows.
+       - All 678 rows' tags, picks and ★ were read back from the built `data.js`, and they equal the re-graded rows.
+       - `--check` is fresh, the gate gives 0 warnings, and harness 1843 and layout 490 have 0 failed.
+       - The independent pass gives 678 checked, 0 mismatches.
+     - **Next: the go-live PR (v3) and Research-Repo's stage-4 PR,** opened once everything passes (John, 30 Nov). After John merges them, every file is verified live by hash.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -451,6 +516,15 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
   - Merged Green-Lantern #2 and Research-Repo #9: "push stage 3 on top of the new main".
   - Placement: Edge of Oblivion #6 just before Hal Jordan and the GLC: Rebirth #1, from three online reading orders (DC U Guide, CBR, Comic Book Wire). Publication order keeps its release date.
   - Rebuild as v2 and send the v2 go-live summary.
+  - The summary approved: open the go-live PR and Research-Repo's stage-3 PR; after the merges, verify every live file by hash against build `b6c6e936c967`, confirm the `v2` tag, update the Master-Repo log, and send the plan for stage 4 before starting it.
+- **30 Nov:**
+  - John merged Green-Lantern #3 (`e921623`, tagged `v2`) and Research-Repo #10.
+  - "Go: stage 4 approved as planned." The three unapplied notes are recorded in his wording. "If the strand chips don't fit at 320 px, stop and ask me."
+  - Stage 4 approved; the go-live PR waits for two presence fixes in rows already live:
+    - the heading with trailing markup (a bug);
+    - the team line: "Cameo, like the team". A character listed under a team's line takes that line's cameo or no-tag markers; a character listed under another character keeps his own grade.
+  - The fixes go in stage 4's copy of appearances.py, with every committed row re-graded and folded into go-live v3. The changed rows go to him before the PRs.
+  - "Your fix checks out." The scene label: "Cameo". A plain-text line under a heading passes its cameo or no-tag markers to the lines under it, like a team line; a character's line still passes nothing. If everything passes with exactly that change, open the go-live PR and Research-Repo's stage-4 PR.
 
 ## Decided, not yet built
 - **T3, cross-tracker progress for shared issues** (John, 14 Nov). It is built at stage 5, in its own template PR, which John approves first, like T1.
@@ -475,8 +549,8 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 0 | Setup | done and pushed (15 Nov) |
 | 1 | Arc spine | approved (20 Nov); Research-Repo#6 merged (`a43c300`, 21 Nov) |
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
-| 3 | Green Lantern Corps and New Guardians | **complete (Green Lantern #2, 28 Nov):** 205 rows in 11 sub-eras; stop before the go-live PR (v2) |
-| 4 | Spectrum spin-offs | — |
+| 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
+| 4 | Spectrum spin-offs | **complete (Green Lantern #2, 30 Nov):** 91 rows in 8 sub-eras, no questions; stop before the go-live PR (v3) |
 | 5 | Canonical events, with T3 | — |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |

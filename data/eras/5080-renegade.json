@@ -34,6 +34,31 @@
    ]
   },
   {
+   "issueId": "sinestro-2014-12",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "12",
+   "title": "Sinestro (2014) #12",
+   "arc": "sinestro-rising",
+   "date": {
+    "cover": "2015-08",
+    "source": "DC Database, \"Sinestro Vol 1 12\" (rev 3635633, fetched 2026-11-15): cover date 2015-08",
+    "order": {
+     "date": "2015-06-17",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #12\" (https://www.comics.org/api/issue/1420655/?format=json, fetched 2026-11-16): on sale 2015-06-17"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Bradley Walker"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-the-lost-army-2015-1",
    "series": "Green Lantern: The Lost Army",
    "vol": "2015",
@@ -135,6 +160,37 @@
    ]
   },
   {
+   "issueId": "sinestro-2014-13",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "13",
+   "title": "Sinestro (2014) #13",
+   "arc": "sinestro-rising",
+   "date": {
+    "cover": "2015-09",
+    "source": "DC Database, \"Sinestro Vol 1 13\" (rev 3440548, fetched 2026-11-15): cover date 2015-09",
+    "order": {
+     "date": "2015-07-22",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #13\" (https://www.comics.org/api/issue/1438482/?format=json, fetched 2026-11-16): on sale 2015-07-22"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-43",
    "series": "Green Lantern",
    "vol": "2011",
@@ -206,6 +262,31 @@
    ]
   },
   {
+   "issueId": "sinestro-2014-14",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "14",
+   "title": "Sinestro (2014) #14",
+   "arc": "sinestro-sinestro-rising",
+   "date": {
+    "cover": "2015-10",
+    "source": "DC Database, \"Sinestro Vol 1 14\" (rev 3635634, fetched 2026-11-15): cover date 2015-10",
+    "order": {
+     "date": "2015-08-26",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #14 [Direct Sales]\" (https://www.comics.org/api/issue/1450264/?format=json, fetched 2026-11-16): on sale 2015-08-26"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Robson Rocha"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-44",
    "series": "Green Lantern",
    "vol": "2011",
@@ -269,6 +350,37 @@
     {
      "who": "guy-gardner",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "sinestro-2014-15",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "15",
+   "title": "Sinestro (2014) #15",
+   "arc": "sinestro-rising",
+   "date": {
+    "cover": "2015-11",
+    "source": "DC Database, \"Sinestro Vol 1 15\" (rev 3539400, fetched 2026-11-15): cover date 2015-11",
+    "order": {
+     "date": "2015-09-23",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #15\" (https://www.comics.org/api/issue/1460501/?format=json, fetched 2026-11-16): on sale 2015-09-23"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
     }
    ]
   },
@@ -370,6 +482,32 @@
    ]
   },
   {
+   "issueId": "sinestro-2014-16",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "16",
+   "title": "Sinestro (2014) #16",
+   "arc": "sinestro-the-fall-of-sinestro",
+   "date": {
+    "cover": "2015-12",
+    "source": "DC Database, \"Sinestro Vol 1 16\" (rev 3440551, fetched 2026-11-15): cover date 2015-12",
+    "order": {
+     "date": "2015-10-28",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #16\" (https://www.comics.org/api/issue/1484978/?format=json, fetched 2026-11-16): on sale 2015-10-28"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-46",
    "series": "Green Lantern",
    "vol": "2011",
@@ -444,6 +582,33 @@
    ]
   },
   {
+   "issueId": "sinestro-2014-17",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "17",
+   "title": "Sinestro (2014) #17",
+   "arc": "sinestro-the-fall-of-sinestro",
+   "date": {
+    "cover": "2016-01",
+    "source": "DC Database, \"Sinestro Vol 1 17\" (rev 3635635, fetched 2026-11-15): cover date 2016-01",
+    "order": {
+     "date": "2015-11-25",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #17\" (https://www.comics.org/api/issue/1503725/?format=json, fetched 2026-11-16): on sale 2015-11-25"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Neil Edwards",
+     "Szymon Kudranski"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-47",
    "series": "Green Lantern",
    "vol": "2011",
@@ -474,6 +639,32 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "sinestro-2014-18",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "18",
+   "title": "Sinestro (2014) #18",
+   "arc": "sinestro-the-fall-of-sinestro",
+   "date": {
+    "cover": "2016-02",
+    "source": "DC Database, \"Sinestro Vol 1 18\" (rev 3440554, fetched 2026-11-15): cover date 2016-02",
+    "order": {
+     "date": "2015-12-23",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #18 [Direct Sales]\" (https://www.comics.org/api/issue/1514283/?format=json, fetched 2026-11-16): on sale 2015-12-23"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Neil Edwards"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-48",
@@ -547,6 +738,32 @@
    ]
   },
   {
+   "issueId": "sinestro-2014-19",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "19",
+   "title": "Sinestro (2014) #19",
+   "arc": "sinestro-the-fall-of-sinestro",
+   "date": {
+    "cover": "2016-03",
+    "source": "DC Database, \"Sinestro Vol 1 19\" (rev 3896324, fetched 2026-11-15): cover date 2016-03",
+    "order": {
+     "date": "2016-01-20",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #19\" (https://www.comics.org/api/issue/1526385/?format=json, fetched 2026-11-16): on sale 2016-01-20"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Neil Edwards"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-49",
    "series": "Green Lantern",
    "vol": "2011",
@@ -614,6 +831,37 @@
     {
      "who": "simon-baz",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "sinestro-2014-20",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "20",
+   "title": "Sinestro (2014) #20",
+   "arc": "sinestro-the-fall-of-sinestro",
+   "date": {
+    "cover": "2016-04",
+    "source": "DC Database, \"Sinestro Vol 1 20\" (rev 3440560, fetched 2026-11-15): cover date 2016-04",
+    "order": {
+     "date": "2016-02-17",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #20 [Direct Sales]\" (https://www.comics.org/api/issue/1537670/?format=json, fetched 2026-11-16): on sale 2016-02-17"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
     }
    ]
   },
@@ -689,6 +937,31 @@
    ]
   },
   {
+   "issueId": "sinestro-2014-21",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "21",
+   "title": "Sinestro (2014) #21",
+   "arc": "sinestro-the-fall-of-sinestro",
+   "date": {
+    "cover": "2016-05",
+    "source": "DC Database, \"Sinestro Vol 1 21\" (rev 3440562, fetched 2026-11-15): cover date 2016-05",
+    "order": {
+     "date": "2016-03-16",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #21 [Direct Sales]\" (https://www.comics.org/api/issue/1546565/?format=json, fetched 2026-11-16): on sale 2016-03-16"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Martin Coccolo"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-51",
    "series": "Green Lantern",
    "vol": "2011",
@@ -758,6 +1031,31 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "sinestro-2014-22",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "22",
+   "title": "Sinestro (2014) #22",
+   "arc": "sinestro-the-fall-of-sinestro",
+   "date": {
+    "cover": "2016-06",
+    "source": "DC Database, \"Sinestro Vol 1 22\" (rev 3539401, fetched 2026-11-15): cover date 2016-06",
+    "order": {
+     "date": "2016-04-27",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #22 [Direct Sales]\" (https://www.comics.org/api/issue/1562465/?format=json, fetched 2026-11-16): on sale 2016-04-27"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Martin Coccolo"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-52",
@@ -830,6 +1128,33 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "sinestro-2014-23",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "23",
+   "title": "Sinestro (2014) #23",
+   "arc": "sinestro-the-fall-of-sinestro",
+   "date": {
+    "cover": "2016-07",
+    "source": "DC Database, \"Sinestro Vol 1 23\" (rev 3440564, fetched 2026-11-15): cover date 2016-07",
+    "order": {
+     "date": "2016-05-18",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #23 [Direct Sales]\" (https://www.comics.org/api/issue/1571434/?format=json, fetched 2026-11-16): on sale 2016-05-18"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Martin Coccolo",
+     "Janeth Bazaldua",
+     "Scot Eaton"
+    ]
+   }
   }
  ]
 }

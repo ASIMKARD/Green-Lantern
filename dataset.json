@@ -137,7 +137,9 @@
  "strands": [
   "Green Lantern",
   "Corps",
-  "Red Lanterns"
+  "Red Lanterns",
+  "Larfleeze",
+  "Sinestro"
  ],
  "types": [
   "MAIN",
@@ -4441,6 +4443,574 @@
      "Fernando Pasarin",
      "Serg Acuña",
      "Vasco Georgiev"
+    ]
+   }
+  },
+  {
+   "id": "tales-of-the-sinestro-corps-parallax-tales-of-the-sinestro-c",
+   "name": "Tales of the Sinestro Corps",
+   "era": "sinestro-corps-war",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2007",
+   "blurb": "Collected in Green Lantern: Tales of the Sinestro Corps (2008).",
+   "credits": {
+    "writers": [
+     "Ron Marz",
+     "Alan Burnett",
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Adriana Melo",
+     "Patrick Blaine",
+     "Pete Woods",
+     "Michel Lacombe"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-sinestro-corps-special-the-sinestro-corps-war",
+   "name": "The Sinestro Corps War (prologue)",
+   "era": "sinestro-corps-war",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "M",
+   "tier": "Barebones",
+   "importance": 5,
+   "year": "2007",
+   "blurb": "Collected in Green Lantern: The Sinestro Corps War Vol. 1 (2008).",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
+   "id": "blackest-night-tales-of-the-corps-tales-of-the-corps",
+   "name": "Tales of the Corps",
+   "era": "blackest-night",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2009",
+   "blurb": "Collected in Blackest Night: Tales of the Corps (2010).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Jerry Ordway",
+     "Eddy Barrows",
+     "Chris Samnee"
+    ]
+   }
+  },
+  {
+   "id": "red-lanterns-blood-and-rage",
+   "name": "Blood and Rage",
+   "era": "new-52",
+   "strands": [
+    "Red Lanterns"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2011",
+   "blurb": "Collected in Red Lanterns: Blood and Rage (2012).",
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Ed Benes",
+     "Diego Bernard"
+    ]
+   }
+  },
+  {
+   "id": "red-lanterns-death-of-the-red-lanterns",
+   "name": "Death of the Red Lanterns",
+   "era": "new-52",
+   "strands": [
+    "Red Lanterns"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2012",
+   "blurb": "Collected in Red Lanterns: Death of the Red Lanterns (2013).",
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda",
+     "Andres Guinaldo",
+     "Jorge Jimenez",
+     "Tomás Giorello"
+    ]
+   }
+  },
+  {
+   "id": "red-lanterns-rise-of-the-third-army",
+   "name": "Rise of the Third Army",
+   "era": "new-52",
+   "strands": [
+    "Red Lanterns"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2012",
+   "blurb": "Collected in Red Lanterns: The Second Prophecy (2013).",
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda",
+     "Ardian Syaf",
+     "Andres Guinaldo"
+    ]
+   }
+  },
+  {
+   "id": "red-lanterns-the-second-prophecy",
+   "name": "The Second Prophecy",
+   "era": "new-52",
+   "strands": [
+    "Red Lanterns"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2013",
+   "blurb": "Collected in Red Lanterns: The Second Prophecy (2013).",
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda",
+     "Will Conrad"
+    ]
+   }
+  },
+  {
+   "id": "red-lanterns-blood-brothers",
+   "name": "Blood Brothers",
+   "era": "lights-out",
+   "strands": [
+    "Red Lanterns"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2013",
+   "blurb": "Collected in Red Lanterns: Blood Brothers (2014).",
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti",
+     "Jim Calafiore"
+    ]
+   }
+  },
+  {
+   "id": "red-lanterns-hot-and-cold",
+   "name": "Hot And Cold",
+   "era": "lights-out",
+   "strands": [
+    "Red Lanterns"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Red Lanterns: Atrocities (2014).",
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti",
+     "Jim Calafiore"
+    ]
+   }
+  },
+  {
+   "id": "red-lanterns-supergirl-red-daughter-of-krypton",
+   "name": "Supergirl: Red Daughter of Krypton",
+   "era": "lights-out",
+   "strands": [
+    "Red Lanterns"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Red Lanterns: Atrocities (2014).",
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti",
+     "Jim Calafiore"
+    ]
+   }
+  },
+  {
+   "id": "red-lanterns-forged-in-blood",
+   "name": "Forged in Blood",
+   "era": "lights-out",
+   "strands": [
+    "Red Lanterns"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Red Lanterns: Forged in Blood (2015).",
+   "credits": {
+    "writers": [
+     "Charles Soule",
+     "Landry Q. Walker"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   }
+  },
+  {
+   "id": "red-lanterns-futures-end-forged-in-blood",
+   "name": "Forged in Blood",
+   "era": "lights-out",
+   "strands": [
+    "Red Lanterns"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "year": "2014",
+   "blurb": "Collected in Red Lanterns: Forged in Blood (2015).",
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   }
+  },
+  {
+   "id": "larfleeze-revolt-of-the-orange-lanterns",
+   "name": "Revolt of the Orange Lanterns",
+   "era": "lights-out",
+   "strands": [
+    "Larfleeze"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2013",
+   "blurb": "Collected in Larfleeze: Revolt of the Orange Lanterns (2014).",
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
+  },
+  {
+   "id": "larfleeze-the-face-of-greed",
+   "name": "The Face of Greed",
+   "era": "lights-out",
+   "strands": [
+    "Larfleeze"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Larfleeze: The Face of Greed (2014).",
+   "credits": {
+    "writers": [
+     "J.M. DeMatteis",
+     "Keith Giffen"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
+  },
+  {
+   "id": "green-lantern-larfleeze-christmas-special-orange-is-glad-it",
+   "name": "Orange Is Glad it's Christmas?!",
+   "era": "brightest-day",
+   "strands": [
+    "Larfleeze"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2011",
+   "blurb": "Collected in Green Lantern by Geoff Johns Omnibus Vol. 3 (2016).",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Brett Booth"
+    ]
+   }
+  },
+  {
+   "id": "sinestro-the-demon-within",
+   "name": "The Demon Within",
+   "era": "lights-out",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Sinestro: The Demon Within (2015).",
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Dale Eaglesham",
+     "Rags Morales"
+    ]
+   }
+  },
+  {
+   "id": "sinestro-sacrifice",
+   "name": "Sacrifice",
+   "era": "lights-out",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Sinestro: Sacrifice (2015).",
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Martin Coccolo",
+     "Dale Eaglesham",
+     "Ethan Van Sciver",
+     "Geraldo Borges"
+    ]
+   }
+  },
+  {
+   "id": "sinestro-rising",
+   "name": "Rising",
+   "era": "renegade",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2015",
+   "blurb": "Collected in Sinestro: Rising (2016).",
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Bradley Walker",
+     "Brad Walker",
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
+   "id": "sinestro-sinestro-rising",
+   "name": "Sinestro Rising",
+   "era": "renegade",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2015",
+   "blurb": "Collected in Sinestro: Rising (2016).",
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Robson Rocha"
+    ]
+   }
+  },
+  {
+   "id": "sinestro-the-fall-of-sinestro",
+   "name": "The Fall of Sinestro",
+   "era": "renegade",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2015",
+   "blurb": "Collected in Sinestro: The Fall of Sinestro (2016).",
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Neil Edwards",
+     "Martin Coccolo",
+     "Ethan Van Sciver",
+     "Szymon Kudranski",
+     "Janeth Bazaldua",
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "id": "sinestro-annual-sacrifice",
+   "name": "Sacrifice",
+   "era": "lights-out",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2015",
+   "blurb": "Collected in Sinestro: Sacrifice (2015).",
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Martin Coccolo",
+     "Victor Ibanez",
+     "Andy Kuhn",
+     "Daniel Warren Johnson",
+     "Mirko Colak",
+     "Ronan Cliquet"
+    ]
+   }
+  },
+  {
+   "id": "sinestro-futures-end-the-demon-within",
+   "name": "The Demon Within",
+   "era": "lights-out",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "year": "2014",
+   "blurb": "Collected in Sinestro: The Demon Within (2015).",
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Igor Lima"
+    ]
+   }
+  },
+  {
+   "id": "sinestro-year-of-the-villain-micron-management",
+   "name": "Micron Management",
+   "era": "the-green-lantern",
+   "strands": [
+    "Sinestro"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "year": "2019",
+   "credits": {
+    "writers": [
+     "Mark Russell"
+    ],
+    "artists": [
+     "Yildiray Cinar"
+    ]
+   }
+  },
+  {
+   "id": "atrocities",
+   "name": "Atrocities",
+   "era": "lights-out",
+   "strands": [
+    "Red Lanterns"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2014",
+   "blurb": "Collected in Red Lanterns: Atrocities (2014).",
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore",
+     "Alessandro Vitti",
+     "Miguel Sepulveda"
     ]
    }
   },

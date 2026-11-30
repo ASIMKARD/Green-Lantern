@@ -802,6 +802,45 @@
    ]
   },
   {
+   "issueId": "green-lantern-larfleeze-christmas-special-2011-1",
+   "series": "Green Lantern: Larfleeze Christmas Special",
+   "vol": "2011",
+   "num": "1",
+   "title": "Green Lantern: Larfleeze Christmas Special (2011) #1",
+   "arc": "green-lantern-larfleeze-christmas-special-orange-is-glad-it",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Green Lantern: Larfleeze Christmas Special Vol 1 1\" (rev 3597908, fetched 2026-11-15): cover date 2011-02",
+    "order": {
+     "date": "2010-12-22",
+     "source": "Grand Comics Database, \"Green Lantern: Larfleeze Christmas Special (2011 series) #1 [Gene Ha Cover]\" (https://www.comics.org/api/issue/794735/?format=json, fetched 2026-11-16): on sale 2010-12-22"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Brett Booth"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-61",
    "series": "Green Lantern",
    "vol": "2005",

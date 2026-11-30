@@ -34,6 +34,37 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-1",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "1",
+   "title": "Red Lanterns (2011) #1",
+   "arc": "red-lanterns-blood-and-rage",
+   "date": {
+    "cover": "2011-11",
+    "source": "DC Database, \"Red Lanterns Vol 1 1\" (rev 3669629, fetched 2026-11-15): cover date 2011-11",
+    "order": {
+     "date": "2011-09-14",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #1 [Direct Sales]\" (https://www.comics.org/api/issue/875781/?format=json, fetched 2026-11-16): on sale 2011-09-14"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Ed Benes"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-corps-2011-1",
    "series": "Green Lantern Corps",
    "vol": "2011",
@@ -98,6 +129,31 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-2011-2",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "2",
+   "title": "Red Lanterns (2011) #2",
+   "arc": "red-lanterns-blood-and-rage",
+   "date": {
+    "cover": "2011-12",
+    "source": "DC Database, \"Red Lanterns Vol 1 2\" (rev 3669647, fetched 2026-11-15): cover date 2011-12",
+    "order": {
+     "date": "2011-10-05",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #2 [Direct Sales]\" (https://www.comics.org/api/issue/883778/?format=json, fetched 2026-11-16): on sale 2011-10-05"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Ed Benes"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-2",
@@ -198,6 +254,31 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-3",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "3",
+   "title": "Red Lanterns (2011) #3",
+   "arc": "red-lanterns-blood-and-rage",
+   "date": {
+    "cover": "2012-01",
+    "source": "DC Database, \"Red Lanterns Vol 1 3\" (rev 3669724, fetched 2026-11-15): cover date 2012-01",
+    "order": {
+     "date": "2011-11-02",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #3\" (https://www.comics.org/api/issue/892347/?format=json, fetched 2026-11-16): on sale 2011-11-02"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Ed Benes"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-3",
    "series": "Green Lantern",
    "vol": "2011",
@@ -294,6 +375,32 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-2011-4",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "4",
+   "title": "Red Lanterns (2011) #4",
+   "arc": "red-lanterns-blood-and-rage",
+   "date": {
+    "cover": "2012-02",
+    "source": "DC Database, \"Red Lanterns Vol 1 4\" (rev 3669771, fetched 2026-11-15): cover date 2012-02",
+    "order": {
+     "date": "2011-12-07",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #4 [Direct Sales]\" (https://www.comics.org/api/issue/900419/?format=json, fetched 2026-11-16): on sale 2011-12-07"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Ed Benes",
+     "Diego Bernard"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-4",
@@ -393,6 +500,32 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-5",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "5",
+   "title": "Red Lanterns (2011) #5",
+   "arc": "red-lanterns-blood-and-rage",
+   "date": {
+    "cover": "2012-03",
+    "source": "DC Database, \"Red Lanterns Vol 1 5\" (rev 3669802, fetched 2026-11-15): cover date 2012-03",
+    "order": {
+     "date": "2012-01-04",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #5 [Direct Sales]\" (https://www.comics.org/api/issue/903968/?format=json, fetched 2026-11-16): on sale 2012-01-04"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Diego Bernard",
+     "Ed Benes"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-5",
    "series": "Green Lantern",
    "vol": "2011",
@@ -486,6 +619,38 @@
     {
      "who": "kyle-rayner",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "red-lanterns-2011-6",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "6",
+   "title": "Red Lanterns (2011) #6",
+   "arc": "red-lanterns-blood-and-rage",
+   "date": {
+    "cover": "2012-04",
+    "source": "DC Database, \"Red Lanterns Vol 1 6\" (rev 3669813, fetched 2026-11-15): cover date 2012-04",
+    "order": {
+     "date": "2012-02-01",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #6 [Direct Sales]\" (https://www.comics.org/api/issue/911594/?format=json, fetched 2026-11-16): on sale 2012-02-01"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Ed Benes",
+     "Diego Bernard"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
     }
    ]
   },
@@ -591,6 +756,38 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-7",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "7",
+   "title": "Red Lanterns (2011) #7",
+   "arc": "red-lanterns-blood-and-rage",
+   "date": {
+    "cover": "2012-05",
+    "source": "DC Database, \"Red Lanterns Vol 1 7\" (rev 3669823, fetched 2026-11-15): cover date 2012-05",
+    "order": {
+     "date": "2012-03-07",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #7\" (https://www.comics.org/api/issue/926790/?format=json, fetched 2026-11-16): on sale 2012-03-07"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Ed Benes",
+     "Diego Bernard"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-7",
    "series": "Green Lantern",
    "vol": "2011",
@@ -688,6 +885,38 @@
     {
      "who": "kyle-rayner",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "red-lanterns-2011-8",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "8",
+   "title": "Red Lanterns (2011) #8",
+   "arc": "red-lanterns-death-of-the-red-lanterns",
+   "date": {
+    "cover": "2012-06",
+    "source": "DC Database, \"Red Lanterns Vol 1 8\" (rev 3669830, fetched 2026-11-15): cover date 2012-06",
+    "order": {
+     "date": "2012-04-04",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #8 [Direct Sales]\" (https://www.comics.org/api/issue/934793/?format=json, fetched 2026-11-16): on sale 2012-04-04"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Andres Guinaldo",
+     "Jorge Jimenez"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
     }
    ]
   },
@@ -797,6 +1026,37 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-9",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "9",
+   "title": "Red Lanterns (2011) #9",
+   "arc": "red-lanterns-death-of-the-red-lanterns",
+   "date": {
+    "cover": "2012-07",
+    "source": "DC Database, \"Red Lanterns Vol 1 9\" (rev 3669847, fetched 2026-11-15): cover date 2012-07",
+    "order": {
+     "date": "2012-05-02",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #9\" (https://www.comics.org/api/issue/942116/?format=json, fetched 2026-11-16): on sale 2012-05-02"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Tomás Giorello"
+    ]
+   },
+   "presence": [
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-9",
    "series": "Green Lantern",
    "vol": "2011",
@@ -899,6 +1159,37 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-10",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "10",
+   "title": "Red Lanterns (2011) #10",
+   "arc": "red-lanterns-death-of-the-red-lanterns",
+   "date": {
+    "cover": "2012-08",
+    "source": "DC Database, \"Red Lanterns Vol 1 10\" (rev 3669854, fetched 2026-11-15): cover date 2012-08",
+    "order": {
+     "date": "2012-06-06",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #10\" (https://www.comics.org/api/issue/951385/?format=json, fetched 2026-11-16): on sale 2012-06-06"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-10",
    "series": "Green Lantern",
    "vol": "2011",
@@ -995,6 +1286,41 @@
    "presence": [
     {
      "who": "kyle-rayner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "red-lanterns-2011-11",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "11",
+   "title": "Red Lanterns (2011) #11",
+   "arc": "red-lanterns-death-of-the-red-lanterns",
+   "date": {
+    "cover": "2012-09",
+    "source": "DC Database, \"Red Lanterns Vol 1 11\" (rev 3635564, fetched 2026-11-15): cover date 2012-09",
+    "order": {
+     "date": "2012-07-04",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #11 [Direct Sales]\" (https://www.comics.org/api/issue/956042/?format=json, fetched 2026-11-16): on sale 2012-07-04"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "star-sapphires",
      "grade": "minor"
     }
    ]
@@ -1117,6 +1443,37 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-12",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "12",
+   "title": "Red Lanterns (2011) #12",
+   "arc": "red-lanterns-death-of-the-red-lanterns",
+   "date": {
+    "cover": "2012-10",
+    "source": "DC Database, \"Red Lanterns Vol 1 12\" (rev 3439910, fetched 2026-11-15): cover date 2012-10",
+    "order": {
+     "date": "2012-08-01",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #12 [Direct Sales]\" (https://www.comics.org/api/issue/977467/?format=json, fetched 2026-11-16): on sale 2012-08-01"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda"
+    ]
+   },
+   "presence": [
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-12",
    "series": "Green Lantern",
    "vol": "2011",
@@ -1148,11 +1505,11 @@
     },
     {
      "who": "guy-gardner",
-     "grade": "minor"
+     "grade": "cameo"
     },
     {
      "who": "kyle-rayner",
-     "grade": "minor"
+     "grade": "cameo"
     },
     {
      "who": "indigo-tribe",
@@ -1390,6 +1747,34 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-0",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "0",
+   "title": "Red Lanterns (2011) #0",
+   "arc": "red-lanterns-rise-of-the-third-army",
+   "date": {
+    "cover": "2012-11",
+    "source": "DC Database, \"Red Lanterns Vol 1 0\" (rev 3635561, fetched 2026-11-15): cover date 2012-11",
+    "order": {
+     "date": "2012-09-26",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #0\" (https://www.comics.org/api/issue/1010730/?format=json, fetched 2026-11-16): on sale 2012-09-26"
+    }
+   },
+   "seq": 4,
+   "flags": [
+    "SPECIAL_NUMBERING"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-13",
    "series": "Green Lantern",
    "vol": "2011",
@@ -1506,6 +1891,31 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-2011-13",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "13",
+   "title": "Red Lanterns (2011) #13",
+   "arc": "red-lanterns-rise-of-the-third-army",
+   "date": {
+    "cover": "2012-12",
+    "source": "DC Database, \"Red Lanterns Vol 1 13\" (rev 3855349, fetched 2026-11-15): cover date 2012-12",
+    "order": {
+     "date": "2012-10-24",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #13 [Direct Sales]\" (https://www.comics.org/api/issue/1027516/?format=json, fetched 2026-11-16): on sale 2012-10-24"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-14",
@@ -1630,6 +2040,31 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-14",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "14",
+   "title": "Red Lanterns (2011) #14",
+   "arc": "red-lanterns-rise-of-the-third-army",
+   "date": {
+    "cover": "2013-01",
+    "source": "DC Database, \"Red Lanterns Vol 1 14\" (rev 3855450, fetched 2026-11-15): cover date 2013-01",
+    "order": {
+     "date": "2012-11-28",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #14 [Direct Sales]\" (https://www.comics.org/api/issue/1036018/?format=json, fetched 2026-11-16): on sale 2012-11-28"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-corps-2011-15",
    "series": "Green Lantern Corps",
    "vol": "2011",
@@ -1694,6 +2129,28 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-2011-15",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "15",
+   "title": "Red Lanterns (2011) #15",
+   "arc": "red-lanterns-rise-of-the-third-army",
+   "date": {
+    "cover": "2013-02",
+    "onsale": "2013-01-02",
+    "source": "DC Database, \"Red Lanterns Vol 1 15\" (rev 3635566, fetched 2026-11-15): cover date 2013-02"
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-15",
@@ -1808,6 +2265,31 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-2011-16",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "16",
+   "title": "Red Lanterns (2011) #16",
+   "arc": "red-lanterns-rise-of-the-third-army",
+   "date": {
+    "cover": "2013-03",
+    "source": "DC Database, \"Red Lanterns Vol 1 16\" (rev 3635567, fetched 2026-11-15): cover date 2013-03",
+    "order": {
+     "date": "2013-01-30",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #16 [Direct Sales]\" (https://www.comics.org/api/issue/1060954/?format=json, fetched 2026-11-16): on sale 2013-01-30"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Andres Guinaldo"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-16",
@@ -2084,6 +2566,31 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-17",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "17",
+   "title": "Red Lanterns (2011) #17",
+   "arc": "red-lanterns-the-second-prophecy",
+   "date": {
+    "cover": "2013-04",
+    "source": "DC Database, \"Red Lanterns Vol 1 17\" (rev 3635568, fetched 2026-11-15): cover date 2013-04",
+    "order": {
+     "date": "2013-02-27",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #17 [Direct Sales]\" (https://www.comics.org/api/issue/1087061/?format=json, fetched 2026-11-16): on sale 2013-02-27"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-18",
    "series": "Green Lantern",
    "vol": "2011",
@@ -2201,6 +2708,31 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-18",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "18",
+   "title": "Red Lanterns (2011) #18",
+   "arc": "red-lanterns-the-second-prophecy",
+   "date": {
+    "cover": "2013-05",
+    "source": "DC Database, \"Red Lanterns Vol 1 18\" (rev 3635569, fetched 2026-11-15): cover date 2013-05",
+    "order": {
+     "date": "2013-03-27",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #18 [Direct Sales]\" (https://www.comics.org/api/issue/1096720/?format=json, fetched 2026-11-16): on sale 2013-03-27"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-19",
    "series": "Green Lantern",
    "vol": "2011",
@@ -2310,6 +2842,31 @@
      "grade": "minor"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-2011-19",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "19",
+   "title": "Red Lanterns (2011) #19",
+   "arc": "red-lanterns-the-second-prophecy",
+   "date": {
+    "cover": "2013-06",
+    "source": "DC Database, \"Red Lanterns Vol 1 19\" (rev 3635570, fetched 2026-11-15): cover date 2013-06",
+    "order": {
+     "date": "2013-04-24",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #19\" (https://www.comics.org/api/issue/1105985/?format=json, fetched 2026-11-16): on sale 2013-04-24"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Will Conrad"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-20",
@@ -2458,6 +3015,31 @@
      "grade": "minor"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-2011-20",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "20",
+   "title": "Red Lanterns (2011) #20",
+   "arc": "red-lanterns-the-second-prophecy",
+   "date": {
+    "cover": "2013-07",
+    "source": "DC Database, \"Red Lanterns Vol 1 20\" (rev 3439919, fetched 2026-11-15): cover date 2013-07",
+    "order": {
+     "date": "2013-05-22",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #20\" (https://www.comics.org/api/issue/1115043/?format=json, fetched 2026-11-16): on sale 2013-05-22"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Will Conrad"
+    ]
+   }
   }
  ]
 }

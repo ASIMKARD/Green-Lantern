@@ -109,6 +109,67 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-21",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "21",
+   "title": "Red Lanterns (2011) #21",
+   "arc": "red-lanterns-blood-brothers",
+   "date": {
+    "cover": "2013-08",
+    "source": "DC Database, \"Red Lanterns Vol 1 21\" (rev 3635572, fetched 2026-11-15): cover date 2013-08",
+    "order": {
+     "date": "2013-06-26",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #21 [Direct Sales]\" (https://www.comics.org/api/issue/1123934/?format=json, fetched 2026-11-16): on sale 2013-06-26"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "larfleeze-2013-1",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "1",
+   "title": "Larfleeze (2013) #1",
+   "arc": "larfleeze-revolt-of-the-orange-lanterns",
+   "date": {
+    "cover": "2013-08",
+    "source": "DC Database, \"Larfleeze Vol 1 1\" (rev 3810853, fetched 2026-11-15): cover date 2013-08",
+    "order": {
+     "date": "2013-06-26",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #1\" (https://www.comics.org/api/issue/1123990/?format=json, fetched 2026-11-16): on sale 2013-06-26"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-22",
    "series": "Green Lantern",
    "vol": "2011",
@@ -202,6 +263,63 @@
    "presence": [
     {
      "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "larfleeze-2013-2",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "2",
+   "title": "Larfleeze (2013) #2",
+   "arc": "larfleeze-revolt-of-the-orange-lanterns",
+   "date": {
+    "cover": "2013-09",
+    "source": "DC Database, \"Larfleeze Vol 1 2\" (rev 3438451, fetched 2026-11-15): cover date 2013-09",
+    "order": {
+     "date": "2013-07-24",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #2\" (https://www.comics.org/api/issue/1131304/?format=json, fetched 2026-11-16): on sale 2013-07-24"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
+  },
+  {
+   "issueId": "red-lanterns-2011-22",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "22",
+   "title": "Red Lanterns (2011) #22",
+   "arc": "red-lanterns-blood-brothers",
+   "date": {
+    "cover": "2013-09",
+    "source": "DC Database, \"Red Lanterns Vol 1 22\" (rev 3635573, fetched 2026-11-15): cover date 2013-09",
+    "order": {
+     "date": "2013-07-31",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #22 [Direct Sales]\" (https://www.comics.org/api/issue/1132421/?format=json, fetched 2026-11-16): on sale 2013-07-31"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
      "grade": "major"
     }
    ]
@@ -303,6 +421,68 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-2011-23",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "23",
+   "title": "Red Lanterns (2011) #23",
+   "arc": "red-lanterns-blood-brothers",
+   "date": {
+    "cover": "2013-10",
+    "source": "DC Database, \"Red Lanterns Vol 1 23\" (rev 3819422, fetched 2026-11-15): cover date 2013-10",
+    "order": {
+     "date": "2013-08-28",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #23\" (https://www.comics.org/api/issue/1139343/?format=json, fetched 2026-11-16): on sale 2013-08-28"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti",
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "larfleeze-2013-3",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "3",
+   "title": "Larfleeze (2013) #3",
+   "arc": "larfleeze-revolt-of-the-orange-lanterns",
+   "date": {
+    "cover": "2013-10",
+    "source": "DC Database, \"Larfleeze Vol 1 3\" (rev 3438452, fetched 2026-11-15): cover date 2013-10",
+    "order": {
+     "date": "2013-08-28",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #3\" (https://www.comics.org/api/issue/1139347/?format=json, fetched 2026-11-16): on sale 2013-08-28"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-23-1",
@@ -561,6 +741,71 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-24",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "24",
+   "title": "Red Lanterns (2011) #24",
+   "arc": "red-lanterns-blood-brothers",
+   "date": {
+    "cover": "2013-12",
+    "source": "DC Database, \"Red Lanterns Vol 1 24\" (rev 3819423, fetched 2026-11-15): cover date 2013-12",
+    "order": {
+     "date": "2013-10-23",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #24\" (https://www.comics.org/api/issue/1149532/?format=json, fetched 2026-11-16): on sale 2013-10-23"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "larfleeze-2013-4",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "4",
+   "title": "Larfleeze (2013) #4",
+   "arc": "larfleeze-revolt-of-the-orange-lanterns",
+   "date": {
+    "cover": "2013-12",
+    "source": "DC Database, \"Larfleeze Vol 1 4\" (rev 3438453, fetched 2026-11-15): cover date 2013-12",
+    "order": {
+     "date": "2013-10-23",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #4\" (https://www.comics.org/api/issue/1149531/?format=json, fetched 2026-11-16): on sale 2013-10-23"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-annual-2",
    "series": "Green Lantern",
    "vol": "2011",
@@ -709,6 +954,63 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-25",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "25",
+   "title": "Red Lanterns (2011) #25",
+   "arc": "red-lanterns-blood-brothers",
+   "date": {
+    "cover": "2014-01",
+    "source": "DC Database, \"Red Lanterns Vol 1 25\" (rev 3439927, fetched 2026-11-15): cover date 2014-01",
+    "order": {
+     "date": "2013-11-27",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #25\" (https://www.comics.org/api/issue/1164929/?format=json, fetched 2026-11-16): on sale 2013-11-27"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "larfleeze-2013-5",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "5",
+   "title": "Larfleeze (2013) #5",
+   "arc": "larfleeze-revolt-of-the-orange-lanterns",
+   "date": {
+    "cover": "2014-01",
+    "source": "DC Database, \"Larfleeze Vol 1 5\" (rev 3438455, fetched 2026-11-15): cover date 2014-01",
+    "order": {
+     "date": "2013-11-27",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #5\" (https://www.comics.org/api/issue/1164928/?format=json, fetched 2026-11-16): on sale 2013-11-27"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-26",
    "series": "Green Lantern",
    "vol": "2011",
@@ -810,6 +1112,63 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-2011-26",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "26",
+   "title": "Red Lanterns (2011) #26",
+   "arc": "red-lanterns-blood-brothers",
+   "date": {
+    "cover": "2014-02",
+    "source": "DC Database, \"Red Lanterns Vol 1 26\" (rev 3439928, fetched 2026-11-15): cover date 2014-02",
+    "order": {
+     "date": "2013-12-31",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #26\" (https://www.comics.org/api/issue/1171987/?format=json, fetched 2026-11-16): on sale 2013-12-31"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "larfleeze-2013-6",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "6",
+   "title": "Larfleeze (2013) #6",
+   "arc": "larfleeze-the-face-of-greed",
+   "date": {
+    "cover": "2014-02",
+    "source": "DC Database, \"Larfleeze Vol 1 6\" (rev 3438456, fetched 2026-11-15): cover date 2014-02",
+    "order": {
+     "date": "2013-12-31",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #6\" (https://www.comics.org/api/issue/1171986/?format=json, fetched 2026-11-16): on sale 2013-12-31"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "J.M. DeMatteis",
+     "Keith Giffen"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-27",
@@ -964,6 +1323,64 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-27",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "27",
+   "title": "Red Lanterns (2011) #27",
+   "arc": "red-lanterns-hot-and-cold",
+   "date": {
+    "cover": "2014-03",
+    "source": "DC Database, \"Red Lanterns Vol 1 27\" (rev 3439929, fetched 2026-11-15): cover date 2014-03",
+    "order": {
+     "date": "2014-01-29",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #27\" (https://www.comics.org/api/issue/1175514/?format=json, fetched 2026-11-16): on sale 2014-01-29"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti",
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "larfleeze-2013-7",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "7",
+   "title": "Larfleeze (2013) #7",
+   "arc": "larfleeze-the-face-of-greed",
+   "date": {
+    "cover": "2014-03",
+    "source": "DC Database, \"Larfleeze Vol 1 7\" (rev 3642157, fetched 2026-11-15): cover date 2014-03",
+    "order": {
+     "date": "2014-01-29",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #7\" (https://www.comics.org/api/issue/1175512/?format=json, fetched 2026-11-16): on sale 2014-01-29"
+    }
+   },
+   "seq": 6,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-28",
    "series": "Green Lantern",
    "vol": "2011",
@@ -999,6 +1416,41 @@
     {
      "who": "guy-gardner",
      "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "red-lanterns-2011-28",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "28",
+   "title": "Red Lanterns (2011) #28",
+   "arc": "red-lanterns-supergirl-red-daughter-of-krypton",
+   "date": {
+    "cover": "2014-04",
+    "source": "DC Database, \"Red Lanterns Vol 1 28\" (rev 3838654, fetched 2026-11-15): cover date 2014-04",
+    "order": {
+     "date": "2014-02-05",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #28\" (https://www.comics.org/api/issue/1177556/?format=json, fetched 2026-11-16): on sale 2014-02-05"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
     }
    ]
   },
@@ -1063,6 +1515,32 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "larfleeze-2013-8",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "8",
+   "title": "Larfleeze (2013) #8",
+   "arc": "larfleeze-the-face-of-greed",
+   "date": {
+    "cover": "2014-04",
+    "source": "DC Database, \"Larfleeze Vol 1 8\" (rev 3438458, fetched 2026-11-15): cover date 2014-04",
+    "order": {
+     "date": "2014-02-26",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #8\" (https://www.comics.org/api/issue/1182816/?format=json, fetched 2026-11-16): on sale 2014-02-26"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-29",
@@ -1163,6 +1641,63 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-29",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "29",
+   "title": "Red Lanterns (2011) #29",
+   "arc": "red-lanterns-supergirl-red-daughter-of-krypton",
+   "date": {
+    "cover": "2014-05",
+    "source": "DC Database, \"Red Lanterns Vol 1 29\" (rev 3439931, fetched 2026-11-15): cover date 2014-05",
+    "order": {
+     "date": "2014-03-26",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #29\" (https://www.comics.org/api/issue/1192684/?format=json, fetched 2026-11-16): on sale 2014-03-26"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "larfleeze-2013-9",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "9",
+   "title": "Larfleeze (2013) #9",
+   "arc": "larfleeze-the-face-of-greed",
+   "date": {
+    "cover": "2014-05",
+    "source": "DC Database, \"Larfleeze Vol 1 9\" (rev 3438459, fetched 2026-11-15): cover date 2014-05",
+    "order": {
+     "date": "2014-03-26",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #9\" (https://www.comics.org/api/issue/1192676/?format=json, fetched 2026-11-16): on sale 2014-03-26"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-30",
    "series": "Green Lantern",
    "vol": "2011",
@@ -1256,6 +1791,89 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "sinestro-2014-1",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "1",
+   "title": "Sinestro (2014) #1",
+   "arc": "sinestro-the-demon-within",
+   "date": {
+    "cover": "2014-06",
+    "source": "DC Database, \"Sinestro Vol 1 1\" (rev 3635632, fetched 2026-11-15): cover date 2014-06",
+    "order": {
+     "date": "2014-04-16",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #1 [Direct Sales]\" (https://www.comics.org/api/issue/1197850/?format=json, fetched 2026-11-16): on sale 2014-04-16"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Dale Eaglesham"
+    ]
+   }
+  },
+  {
+   "issueId": "red-lanterns-2011-30",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "30",
+   "title": "Red Lanterns (2011) #30",
+   "arc": "red-lanterns-supergirl-red-daughter-of-krypton",
+   "date": {
+    "cover": "2014-06",
+    "source": "DC Database, \"Red Lanterns Vol 1 30\" (rev 3635575, fetched 2026-11-15): cover date 2014-06",
+    "order": {
+     "date": "2014-04-23",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #30\" (https://www.comics.org/api/issue/1198503/?format=json, fetched 2026-11-16): on sale 2014-04-23"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore",
+     "Alessandro Vitti"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "larfleeze-2013-10",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "10",
+   "title": "Larfleeze (2013) #10",
+   "arc": "larfleeze-the-face-of-greed",
+   "date": {
+    "cover": "2014-06",
+    "source": "DC Database, \"Larfleeze Vol 1 10\" (rev 3438448, fetched 2026-11-15): cover date 2014-06",
+    "order": {
+     "date": "2014-04-23",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #10\" (https://www.comics.org/api/issue/1198502/?format=json, fetched 2026-11-16): on sale 2014-04-23"
+    }
+   },
+   "seq": 6,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-new-guardians-2011-annual-2",
@@ -1396,6 +2014,88 @@
    ]
   },
   {
+   "issueId": "sinestro-2014-2",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "2",
+   "title": "Sinestro (2014) #2",
+   "arc": "sinestro-the-demon-within",
+   "date": {
+    "cover": "2014-07",
+    "source": "DC Database, \"Sinestro Vol 1 2\" (rev 3440558, fetched 2026-11-15): cover date 2014-07",
+    "order": {
+     "date": "2014-05-21",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #2 [Direct Sales]\" (https://www.comics.org/api/issue/1207276/?format=json, fetched 2026-11-16): on sale 2014-05-21"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Dale Eaglesham"
+    ]
+   }
+  },
+  {
+   "issueId": "red-lanterns-2011-31",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "31",
+   "title": "Red Lanterns (2011) #31",
+   "arc": "red-lanterns-supergirl-red-daughter-of-krypton",
+   "date": {
+    "cover": "2014-07",
+    "source": "DC Database, \"Red Lanterns Vol 1 31\" (rev 3635576, fetched 2026-11-15): cover date 2014-07",
+    "order": {
+     "date": "2014-05-28",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #31\" (https://www.comics.org/api/issue/1208386/?format=json, fetched 2026-11-16): on sale 2014-05-28"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "larfleeze-2013-11",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "11",
+   "title": "Larfleeze (2013) #11",
+   "arc": "larfleeze-the-face-of-greed",
+   "date": {
+    "cover": "2014-07",
+    "source": "DC Database, \"Larfleeze Vol 1 11\" (rev 3438449, fetched 2026-11-15): cover date 2014-07",
+    "order": {
+     "date": "2014-05-28",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #11\" (https://www.comics.org/api/issue/1208385/?format=json, fetched 2026-11-16): on sale 2014-05-28"
+    }
+   },
+   "seq": 6,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-32",
    "series": "Green Lantern",
    "vol": "2011",
@@ -1487,6 +2187,89 @@
      "grade": "minor"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-2011-32",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "32",
+   "title": "Red Lanterns (2011) #32",
+   "arc": "atrocities",
+   "date": {
+    "cover": "2014-08",
+    "source": "DC Database, \"Red Lanterns Vol 1 32\" (rev 3635577, fetched 2026-11-15): cover date 2014-08",
+    "order": {
+     "date": "2014-06-25",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #32\" (https://www.comics.org/api/issue/1216158/?format=json, fetched 2026-11-16): on sale 2014-06-25"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "larfleeze-2013-12",
+   "series": "Larfleeze",
+   "vol": "2013",
+   "num": "12",
+   "title": "Larfleeze (2013) #12",
+   "arc": "larfleeze-the-face-of-greed",
+   "date": {
+    "cover": "2014-08",
+    "source": "DC Database, \"Larfleeze Vol 1 12\" (rev 3771893, fetched 2026-11-15): cover date 2014-08",
+    "order": {
+     "date": "2014-06-25",
+     "source": "Grand Comics Database, \"Larfleeze (2013 series) #12\" (https://www.comics.org/api/issue/1216160/?format=json, fetched 2026-11-16): on sale 2014-06-25"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   }
+  },
+  {
+   "issueId": "sinestro-2014-3",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "3",
+   "title": "Sinestro (2014) #3",
+   "arc": "sinestro-the-demon-within",
+   "date": {
+    "cover": "2014-08",
+    "source": "DC Database, \"Sinestro Vol 1 3\" (rev 3440565, fetched 2026-11-15): cover date 2014-08",
+    "order": {
+     "date": "2014-06-25",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #3 [Direct Sales]\" (https://www.comics.org/api/issue/1216163/?format=json, fetched 2026-11-16): on sale 2014-06-25"
+    }
+   },
+   "seq": 6,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Dale Eaglesham",
+     "Rags Morales"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-33",
@@ -1587,6 +2370,103 @@
     {
      "who": "kyle-rayner",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "red-lanterns-2011-33",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "33",
+   "title": "Red Lanterns (2011) #33",
+   "arc": "atrocities",
+   "date": {
+    "cover": "2014-09",
+    "source": "DC Database, \"Red Lanterns Vol 1 33\" (rev 3641068, fetched 2026-11-15): cover date 2014-09",
+    "order": {
+     "date": "2014-07-23",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #33\" (https://www.comics.org/api/issue/1244888/?format=json, fetched 2026-11-16): on sale 2014-07-23"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "red-lanterns-2011-annual-1",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "Annual 1",
+   "title": "Red Lanterns (2011) Annual #1",
+   "arc": "atrocities",
+   "date": {
+    "cover": "2014-09",
+    "source": "DC Database, \"Red Lanterns Annual Vol 1 1\" (rev 3641069, fetched 2026-11-15): cover date 2014-09",
+    "order": {
+     "date": "2014-07-30",
+     "source": "Grand Comics Database, \"Red Lanterns Annual (2014 series) #1\" (https://www.comics.org/api/issue/1245331/?format=json, fetched 2026-11-16): on sale 2014-07-30"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Miguel Sepulveda"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "sinestro-2014-4",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "4",
+   "title": "Sinestro (2014) #4",
+   "arc": "sinestro-the-demon-within",
+   "date": {
+    "cover": "2014-09",
+    "source": "DC Database, \"Sinestro Vol 1 4\" (rev 3440566, fetched 2026-11-15): cover date 2014-09",
+    "order": {
+     "date": "2014-07-30",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #4 [Direct Sales]\" (https://www.comics.org/api/issue/1245323/?format=json, fetched 2026-11-16): on sale 2014-07-30"
+    }
+   },
+   "seq": 6,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Rags Morales"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
     }
    ]
   },
@@ -1694,6 +2574,73 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-34",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "34",
+   "title": "Red Lanterns (2011) #34",
+   "arc": "atrocities",
+   "date": {
+    "cover": "2014-10",
+    "source": "DC Database, \"Red Lanterns Vol 1 34\" (rev 3635579, fetched 2026-11-15): cover date 2014-10",
+    "order": {
+     "date": "2014-08-27",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #34\" (https://www.comics.org/api/issue/1248253/?format=json, fetched 2026-11-16): on sale 2014-08-27"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti",
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "cameo"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "sinestro-2014-5",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "5",
+   "title": "Sinestro (2014) #5",
+   "arc": "sinestro-the-demon-within",
+   "date": {
+    "cover": "2014-10",
+    "source": "DC Database, \"Sinestro Vol 1 5\" (rev 3440567, fetched 2026-11-15): cover date 2014-10",
+    "order": {
+     "date": "2014-08-27",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #5 [Direct Sales]\" (https://www.comics.org/api/issue/1248257/?format=json, fetched 2026-11-16): on sale 2014-08-27"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Dale Eaglesham"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-futures-end-2014-1",
    "series": "Green Lantern: Futures End",
    "vol": "2014",
@@ -1790,6 +2737,62 @@
      "grade": "minor"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-futures-end-2014-1",
+   "series": "Red Lanterns: Futures End",
+   "vol": "2014",
+   "num": "1",
+   "title": "Red Lanterns: Futures End (2014) #1",
+   "arc": "red-lanterns-futures-end-forged-in-blood",
+   "date": {
+    "cover": "2014-11",
+    "source": "DC Database, \"Red Lanterns: Futures End Vol 1 1\" (rev 3635591, fetched 2026-11-15): cover date 2014-11",
+    "order": {
+     "date": "2014-09-24",
+     "source": "Grand Comics Database, \"Red Lanterns: Futures End (2014 series) #1 [3-D Motion Cover]\" (https://www.comics.org/api/issue/1256146/?format=json, fetched 2026-11-16): on sale 2014-09-24"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "sinestro-futures-end-2014-1",
+   "series": "Sinestro: Futures End",
+   "vol": "2014",
+   "num": "1",
+   "title": "Sinestro: Futures End (2014) #1",
+   "arc": "sinestro-futures-end-the-demon-within",
+   "date": {
+    "cover": "2014-11",
+    "source": "DC Database, \"Sinestro: Futures End Vol 1 1\" (rev 3635639, fetched 2026-11-15): cover date 2014-11",
+    "order": {
+     "date": "2014-09-24",
+     "source": "Grand Comics Database, \"Sinestro: Futures End (2014 series) #1 [3-D Motion Cover]\" (https://www.comics.org/api/issue/1256147/?format=json, fetched 2026-11-16): on sale 2014-09-24"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Igor Lima"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-2011-35",
@@ -1889,6 +2892,93 @@
     {
      "who": "kyle-rayner",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "red-lanterns-2011-35",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "35",
+   "title": "Red Lanterns (2011) #35",
+   "arc": "red-lanterns-forged-in-blood",
+   "date": {
+    "cover": "2014-12",
+    "source": "DC Database, \"Red Lanterns Vol 1 35\" (rev 3705590, fetched 2026-11-15): cover date 2014-12",
+    "order": {
+     "date": "2014-10-22",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #35\" (https://www.comics.org/api/issue/1265470/?format=json, fetched 2026-11-16): on sale 2014-10-22"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "sinestro-2014-6",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "6",
+   "title": "Sinestro (2014) #6",
+   "arc": "sinestro-sacrifice",
+   "date": {
+    "cover": "2014-12",
+    "source": "DC Database, \"Sinestro Vol 1 6\" (rev 3635636, fetched 2026-11-15): cover date 2014-12",
+    "order": {
+     "date": "2014-10-29",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #6 [Direct Sales]\" (https://www.comics.org/api/issue/1267454/?format=json, fetched 2026-11-16): on sale 2014-10-29"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Dale Eaglesham",
+     "Martin Coccolo"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "cameo"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "cameo"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "cameo"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
     }
    ]
   },
@@ -1995,6 +3085,76 @@
     {
      "who": "kyle-rayner",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "red-lanterns-2011-36",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "36",
+   "title": "Red Lanterns (2011) #36",
+   "arc": "red-lanterns-forged-in-blood",
+   "date": {
+    "cover": "2015-01",
+    "source": "DC Database, \"Red Lanterns Vol 1 36\" (rev 3635581, fetched 2026-11-15): cover date 2015-01",
+    "order": {
+     "date": "2014-11-26",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #36\" (https://www.comics.org/api/issue/1284477/?format=json, fetched 2026-11-16): on sale 2014-11-26"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "sinestro-2014-7",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "7",
+   "title": "Sinestro (2014) #7",
+   "arc": "sinestro-sacrifice",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Sinestro Vol 1 7\" (rev 3635637, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-03",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #7\" (https://www.comics.org/api/issue/1287842/?format=json, fetched 2026-11-16): on sale 2014-12-03"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
     }
    ]
   },
@@ -2106,6 +3266,84 @@
     {
      "who": "kyle-rayner",
      "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "red-lanterns-2011-37",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "37",
+   "title": "Red Lanterns (2011) #37",
+   "arc": "red-lanterns-forged-in-blood",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Red Lanterns Vol 1 37\" (rev 3635582, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-24",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #37\" (https://www.comics.org/api/issue/1297018/?format=json, fetched 2026-11-16): on sale 2014-12-24"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
+    },
+    {
+     "who": "simon-baz",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "sinestro-2014-8",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "8",
+   "title": "Sinestro (2014) #8",
+   "arc": "sinestro-sacrifice",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Sinestro Vol 1 8\" (rev 3635638, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-24",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #8 [Direct Sales]\" (https://www.comics.org/api/issue/1297020/?format=json, fetched 2026-11-16): on sale 2014-12-24"
+    }
+   },
+   "seq": 6,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Martin Coccolo"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
     }
    ]
   },
@@ -2255,6 +3493,62 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-38",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "38",
+   "title": "Red Lanterns (2011) #38",
+   "arc": "red-lanterns-forged-in-blood",
+   "date": {
+    "cover": "2015-03",
+    "source": "DC Database, \"Red Lanterns Vol 1 38\" (rev 3635583, fetched 2026-11-15): cover date 2015-03",
+    "order": {
+     "date": "2015-01-28",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #38\" (https://www.comics.org/api/issue/1310304/?format=json, fetched 2026-11-16): on sale 2015-01-28"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Landry Q. Walker"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "sinestro-2014-9",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "9",
+   "title": "Sinestro (2014) #9",
+   "arc": "sinestro-sacrifice",
+   "date": {
+    "cover": "2015-03",
+    "source": "DC Database, \"Sinestro Vol 1 9\" (rev 3440572, fetched 2026-11-15): cover date 2015-03",
+    "order": {
+     "date": "2015-01-28",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #9\" (https://www.comics.org/api/issue/1310253/?format=json, fetched 2026-11-16): on sale 2015-01-28"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2011-39",
    "series": "Green Lantern",
    "vol": "2011",
@@ -2352,6 +3646,72 @@
    ]
   },
   {
+   "issueId": "red-lanterns-2011-39",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "39",
+   "title": "Red Lanterns (2011) #39",
+   "arc": "red-lanterns-forged-in-blood",
+   "date": {
+    "cover": "2015-04",
+    "source": "DC Database, \"Red Lanterns Vol 1 39\" (rev 3635584, fetched 2026-11-15): cover date 2015-04",
+    "order": {
+     "date": "2015-02-25",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #39\" (https://www.comics.org/api/issue/1325163/?format=json, fetched 2026-11-16): on sale 2015-02-25"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Landry Q. Walker"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "sinestro-2014-10",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "10",
+   "title": "Sinestro (2014) #10",
+   "arc": "sinestro-sacrifice",
+   "date": {
+    "cover": "2015-04",
+    "source": "DC Database, \"Sinestro Vol 1 10\" (rev 3440545, fetched 2026-11-15): cover date 2015-04",
+    "order": {
+     "date": "2015-02-25",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #10\" (https://www.comics.org/api/issue/1325165/?format=json, fetched 2026-11-16): on sale 2015-02-25"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   },
+   "presence": [
+    {
+     "who": "john-stewart",
+     "grade": "cameo"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2011-40",
    "series": "Green Lantern",
    "vol": "2011",
@@ -2445,6 +3805,93 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "red-lanterns-2011-40",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "40",
+   "title": "Red Lanterns (2011) #40",
+   "arc": "red-lanterns-forged-in-blood",
+   "date": {
+    "cover": "2015-05",
+    "source": "DC Database, \"Red Lanterns Vol 1 40\" (rev 3635586, fetched 2026-11-15): cover date 2015-05",
+    "order": {
+     "date": "2015-03-25",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #40\" (https://www.comics.org/api/issue/1404232/?format=json, fetched 2026-11-16): on sale 2015-03-25"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Landry Q. Walker"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "presence": [
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "sinestro-2014-11",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "11",
+   "title": "Sinestro (2014) #11",
+   "arc": "sinestro-sacrifice",
+   "date": {
+    "cover": "2015-05",
+    "source": "DC Database, \"Sinestro Vol 1 11\" (rev 3440546, fetched 2026-11-15): cover date 2015-05",
+    "order": {
+     "date": "2015-03-25",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #11\" (https://www.comics.org/api/issue/1331974/?format=json, fetched 2026-11-16): on sale 2015-03-25"
+    }
+   },
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Brad Walker",
+     "Geraldo Borges"
+    ]
+   }
+  },
+  {
+   "issueId": "sinestro-2014-annual-1",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "Annual 1",
+   "title": "Sinestro (2014) Annual #1",
+   "arc": "sinestro-annual-sacrifice",
+   "date": {
+    "cover": "2015-06",
+    "source": "DC Database, \"Sinestro Annual Vol 1 1\" (rev 3635624, fetched 2026-11-15): cover date 2015-06",
+    "order": {
+     "date": "2015-04-01",
+     "source": "Grand Comics Database, \"Sinestro Annual (2015 series) #1\" (https://www.comics.org/api/issue/1338351/?format=json, fetched 2026-11-16): on sale 2015-04-01"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Martin Coccolo",
+     "Victor Ibanez",
+     "Andy Kuhn",
+     "Daniel Warren Johnson",
+     "Mirko Colak",
+     "Ronan Cliquet"
+    ]
+   }
   }
  ]
 }
