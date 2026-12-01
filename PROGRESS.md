@@ -442,7 +442,17 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - Each shows a storage ID made once per storage, its own last value, and the other page's (when and where it was written).
        - It waits for the throwaway repo John creates.
      - **T8:** ASIMKARD/Pull-List-template#16, template `5210f5f`; harness 1863 (+19), layout 490; 10 bugs put back, each caught.
-     - **Next:** John names the test repo, and I deploy the kit and send him the steps. After John merges T8, Green Lantern copies it and records "T8 at `<commit>`". Then the 34 rows begin with Blackest Night: `stage5.py`, a stage-5 copy of `stage4.py` that reads `appearances4.json` and `stage5-decisions.json`.
+     - **T8 copied in (1 Dec).** John merged ASIMKARD/Pull-List-template#16 as `3241eb8`.
+       - Copied unchanged: `tools/build.py`, `schema/dataset.schema.json`, `test/suites/50-events.test.js`, `BUILD-NOTES.md` and `events/README.md`. Green Lantern's copies equalled the template's before T8, byte for byte.
+       - `CLAUDE.md` takes T8's data rule and records "T8 at `3241eb8`".
+       - With no events yet, the build is still v3 `7fc2737a8696`, and no generated file changes.
+       - `--check` is fresh and the gate passes; harness 1862 (+19, `50-events`) and layout 490, 0 failed.
+     - **The storage test:** ASIMKARD/storage-test, branch `claude/serene-fermi-1io9gs` (`0f11b5c`), holds the kit. John allowed edits there for the storage test only.
+       - The session's proxy refuses GitHub's Pages API, so John turns Pages on (Settings → Pages, deploy from that branch, root).
+       - The site will be asimkard.github.io/storage-test/. T3 waits for his three answers.
+     - **Next: the 34 rows, beginning with Blackest Night.**
+       - The first file is `stage5.py` in Research-Repo, a stage-5 copy of `stage4.py`. It reads `appearances4.json` and `stage5-decisions.json`, and Blackest Night #0's `place` comes from John's 19 Nov decision.
+       - The first check is the order against stage 1's, with #0 after Green Lantern (2005) #43.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -576,7 +586,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
-| 5 | Canonical events, with T3 | in progress (Green Lantern #2, 30 Nov): plan approved; T8 PR open; the iPhone test before T3 |
+| 5 | Canonical events, with T3 | in progress (Green Lantern #2): plan approved; T8 merged and copied (1 Dec); the iPhone test before T3 |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
 | 8 | The look, then the signature skin's deploy | — |
