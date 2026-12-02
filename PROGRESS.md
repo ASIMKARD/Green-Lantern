@@ -458,9 +458,23 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - **John, "Park it":** no T3 for now. When a second tracker shares issues with Green Lantern, build an import version instead: one tracker imports another's backup or code and marks the shared issues by `issueId`. That works from the Home Screen.
        - **Records:** Research-Repo `stage5-decisions.json` (`iphone_test`, `t3`) and `t3-design.md`, marked parked with the reason. John is deleting ASIMKARD/storage-test; the kit stays in Research-Repo.
        - **Stage 5 carries on without T3:** the 34 rows, the event report, the status check, then the v4 rebuild, stopping before the go-live PR.
-     - **Next: the 34 rows, beginning with Blackest Night.**
-       - The first file is `stage5.py` in Research-Repo, a stage-5 copy of `stage4.py`. It reads `appearances4.json` and `stage5-decisions.json`, and Blackest Night #0's `place` comes from John's 19 Nov decision.
-       - The first check is the order against stage 1's, with #0 after Green Lantern (2005) #43.
+     - **The 34 rows: all three sub-eras committed together** (clean reports; one test run).
+       - **The scripts** are stage 4's, as stage-5 copies: `stage5.py`, `verify_order5.py`, `stage5_checks.py` and `report_stage5.py`. They read `appearances4.json` and `stage5-decisions.json`.
+       - Built v4 (`361e1e4b06bd`): 713 rows, five placements. The gate gives 0 warnings; harness 1862, layout 490, 0 failed.
+       - **Blackest Night, 9 rows:** Blackest Night (2009) #0–8. #1–8 are ★ (the core path), with picks for Hal, John, Guy and Kyle.
+         - **#0** reads just after Green Lantern (2005) #43, by a `place` citing John's 19 Nov decision and its evidence: GL #43 ends with Black Hand becoming the first Black Lantern, #0 ends where #1 starts, and Blackest Night Saga prints #43, #0, #1.
+         - Stage 1's `sortDate` is gone (T6 refuses both). Its release date stays 2 May 2009 (ComicList), so Publication order keeps it in its June 2009 cover month, and the reader sees "Placed after Green Lantern (2005) #43".
+         - **The check,** read back from the build: the `place` is written, the `sortDate` is gone, #0 sits right after its target, and its release is in its cover month.
+         - **Proved by putting four bugs back** (`bn0_bugback.py`): no `place`; placed by its cover month; `sortDate` kept beside the `place`; the wrong side. Each was caught.
+         - Without the `place`, the order check alone still passed, because the old `sortDate` held the position. Only the new check caught it.
+       - **Brightest Day, 21 rows:** Brightest Day (2010) #0–20. 13 of them tag none of the ten characters.
+       - **War of the Green Lanterns, 4 rows:** Brightest Day #21–24, in that sub-era by stage 1's arcs.
+       - **Each:** the order equals stage 1's with the placements; the independent pass gives 687, 708 and 712 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures; no committed row or pick changed.
+       - **No live row's tags or picks change** (`regrade4.py --expect=none`): all 712 rows re-graded by stage 4's rule give 0 tag changes and 0 pick changes.
+     - **Next: the event report.**
+       - The first file is `events/blackest-night.json` in this session's research folder.
+       - Its sources: the DC Database event page (rev 3910683), each chapter's page for dates and credits, the GCD for release dates, and the interleaving rule (`collections5.py`).
+       - Then the other events (stage5-plan.md, §1), and one report to John before anything is committed.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -600,7 +614,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
-| 5 | Canonical events (T3 parked, 3 Dec) | in progress (Green Lantern #2): plan approved; T8 merged and copied (1 Dec); next, the 34 rows |
+| 5 | Canonical events (T3 parked, 3 Dec) | in progress (Green Lantern #2): T8 copied; the 34 rows committed (3 Dec); next, the event report |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
 | 8 | The look, then the signature skin's deploy | — |
