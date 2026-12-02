@@ -471,10 +471,25 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - **War of the Green Lanterns, 4 rows:** Brightest Day #21–24, in that sub-era by stage 1's arcs.
        - **Each:** the order equals stage 1's with the placements; the independent pass gives 687, 708 and 712 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures; no committed row or pick changed.
        - **No live row's tags or picks change** (`regrade4.py --expect=none`): all 712 rows re-graded by stage 4's rule give 0 tag changes and 0 pick changes.
-     - **Next: the event report.**
-       - The first file is `events/blackest-night.json` in this session's research folder.
-       - Its sources: the DC Database event page (rev 3910683), each chapter's page for dates and credits, the GCD for release dates, and the interleaving rule (`collections5.py`).
-       - Then the other events (stage5-plan.md, §1), and one report to John before anything is committed.
+     - **The event report, steps 1 and 2 done (Research-Repo `c981cfd`, `92dac86`).**
+       - **Step 1, the chapters** (`events5.py` → `events5-chapters.json`): every event's chapters, read from its DC Database page.
+         - **The sources:** the named sections, or the page's `| Issues =` field (Sinestro Corps War, Lights Out, Godhead), or, for Uprising, whose page lists none, the issue pages' own Event field.
+         - **304 chapters, all resolved, none guessed:**
+           - Sinestro Corps War 16, Blackest Night 77, Brightest Day 127, War of the Green Lanterns 14, Wrath of the First Lantern 16, Rise of the Third Army 23, Lights Out 5, Godhead 20, Uprising 6;
+           - 126 are event-only: Blackest Night 47, Brightest Day 75, Godhead 4.
+         - **For John (saved for the report):**
+           - Brightest Day's page lists 99 crossover issues and a 3-issue Aftermath (75 event-only), not the 66 the plan estimated. The plan had missed its `{{c|Series #N}}` entries.
+           - Green Lantern (2005) #26 names the Sinestro Corps War in its Event field, and #39–42 name Blackest Night, but neither event page lists them.
+       - **Step 2, release dates** (`events5_gcd.py` → `events5-gcd.json`): 119 of the 121 event-only chapters without a DC Database on-sale date have a cited GCD date.
+         - fetch_gcd.py's rules are used, with four recorded fallbacks: a missing StartYear; the GCD's spellings ("/", "&"); one of several series holding every number; legacy numbers in a later series.
+         - Undated: Green Arrow and Black Canary #30 and New Gods: Godhead #1.
+     - **Next: step 3, the order** (`events5_order.py`, then `collections5.py`).
+       - **Within each event,** the tracker's own chapters keep the tracker's reading order (read from the build).
+       - **Each event-only chapter** goes after the last tracker chapter at or before its cover month and release date; War of the Green Lanterns is ordered by its own part numbers.
+       - **Placement notes** on the event-only pages are applied when unhedged.
+       - **Same-day pairs** go through the reading step (`readings.json`'s method).
+       - **Interleaved collections** are judged around the pair (John, 20 Nov), and whatever stays open becomes a question.
+       - Then step 4, the event files and the report to John. Nothing goes into Green-Lantern before he approves it.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -614,7 +629,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
-| 5 | Canonical events (T3 parked, 3 Dec) | in progress (Green Lantern #2): T8 copied; the 34 rows committed (3 Dec); next, the event report |
+| 5 | Canonical events (T3 parked, 3 Dec) | in progress (Green Lantern #2): T8 copied; the 34 rows committed (3 Dec); event report steps 1–2 done, next the order |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
 | 8 | The look, then the signature skin's deploy | — |
