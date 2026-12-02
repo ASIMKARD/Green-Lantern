@@ -450,6 +450,14 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
      - **The storage test:** ASIMKARD/storage-test, branch `claude/serene-fermi-1io9gs` (`0f11b5c`), holds the kit. John allowed edits there for the storage test only.
        - The session's proxy refuses GitHub's Pages API, so John turns Pages on (Settings → Pages, deploy from that branch, root).
        - The site will be asimkard.github.io/storage-test/. T3 waits for his three answers.
+     - **The iPhone test and T3 (John, 3 Dec).** From John's screenshots:
+       - **Safari tab to Safari tab:** shared; A and B show one storage ID, 1XH9.
+       - **Safari to a Home Screen app:** not shared. App A has its own ID, XI5Y, and Safari's B never shows the app's value.
+       - **Home Screen app to Home Screen app:** not shared. App A is XI5Y and app B is A0LS, and neither sees the other.
+       - So on iOS each Home Screen app keeps its own storage, and T3 as designed would work only between Safari tabs.
+       - **John, "Park it":** no T3 for now. When a second tracker shares issues with Green Lantern, build an import version instead: one tracker imports another's backup or code and marks the shared issues by `issueId`. That works from the Home Screen.
+       - **Records:** Research-Repo `stage5-decisions.json` (`iphone_test`, `t3`) and `t3-design.md`, marked parked with the reason. John is deleting ASIMKARD/storage-test; the kit stays in Research-Repo.
+       - **Stage 5 carries on without T3:** the 34 rows, the event report, the status check, then the v4 rebuild, stopping before the go-live PR.
      - **Next: the 34 rows, beginning with Blackest Night.**
        - The first file is `stage5.py` in Research-Repo, a stage-5 copy of `stage4.py`. It reads `appearances4.json` and `stage5-decisions.json`, and Blackest Night #0's `place` comes from John's 19 Nov decision.
        - The first check is the order against stage 1's, with #0 after Green Lantern (2005) #43.
@@ -560,9 +568,15 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
   - The fixes go in stage 4's copy of appearances.py, with every committed row re-graded and folded into go-live v3. The changed rows go to him before the PRs.
   - "Your fix checks out." The scene label: "Cameo". A plain-text line under a heading passes its cameo or no-tag markers to the lines under it, like a team line; a character's line still passes nothing. If everything passes with exactly that change, open the go-live PR and Research-Repo's stage-4 PR.
   - Merged Green-Lantern #4 (`40d78ea`, tagged `v3`) and Research-Repo #11: "verify live by hash and confirm the v3 tag".
+- **30 Nov – 3 Dec, stage 5:**
+  - Q1 "T8 template fix"; Q2 "All 66"; Q3 tag only `green-lantern`; Q4 "Latest change wins"; T3 timing "iPhone test first".
+  - Merged Pull-List-template#16 (T8): "Copy it into Green Lantern."
+  - 3 Dec, after the iPhone test: "Park it". No T3 for now; an import version when a second tracker shares issues.
 
 ## Decided, not yet built
-- **T3, cross-tracker progress for shared issues** (John, 14 Nov). It is built at stage 5, in its own template PR, which John approves first, like T1.
+- **T3, cross-tracker progress for shared issues: parked (John, 3 Dec, "Park it").** John's iPhone test showed each Home Screen app keeps its own storage, so the shared-storage design below works only between Safari tabs.
+  - When a second tracker shares issues with Green Lantern, an import version is built instead: one tracker imports another's backup or code and marks the shared issues by `issueId`.
+  - The original decision (John, 14 Nov): built at stage 5, in its own template PR, which John approves first, like T1.
   - "An issue marked read (or skipped) in any of my trackers counts as read in every tracker that has the same issueId."
   - Each tracker writes only its own storage. It reads the others' saved progress on asimkard.github.io and never writes to them.
   - The design is in `PLAN.md`, "T3":
@@ -586,7 +600,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
-| 5 | Canonical events, with T3 | in progress (Green Lantern #2): plan approved; T8 merged and copied (1 Dec); the iPhone test before T3 |
+| 5 | Canonical events (T3 parked, 3 Dec) | in progress (Green Lantern #2): plan approved; T8 merged and copied (1 Dec); next, the 34 rows |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
 | 8 | The look, then the signature skin's deploy | — |
