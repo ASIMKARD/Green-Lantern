@@ -483,13 +483,37 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - **Step 2, release dates** (`events5_gcd.py` → `events5-gcd.json`): 119 of the 121 event-only chapters without a DC Database on-sale date have a cited GCD date.
          - fetch_gcd.py's rules are used, with four recorded fallbacks: a missing StartYear; the GCD's spellings ("/", "&"); one of several series holding every number; legacy numbers in a later series.
          - Undated: Green Arrow and Black Canary #30 and New Gods: Godhead #1.
-     - **Next: step 3, the order** (`events5_order.py`, then `collections5.py`).
-       - **Within each event,** the tracker's own chapters keep the tracker's reading order (read from the build).
-       - **Each event-only chapter** goes after the last tracker chapter at or before its cover month and release date; War of the Green Lanterns is ordered by its own part numbers.
-       - **Placement notes** on the event-only pages are applied when unhedged.
-       - **Same-day pairs** go through the reading step (`readings.json`'s method).
-       - **Interleaved collections** are judged around the pair (John, 20 Nov), and whatever stays open becomes a question.
-       - Then step 4, the event files and the report to John. Nothing goes into Green-Lantern before he approves it.
+     - **John, 3 Dec:**
+       - he checked `4a79ef6`;
+       - Brightest Day: "include all 75" ("All 66" chose the rule, so the count follows the page);
+       - The Search for Swamp Thing, GL (2005) #26 and #39–42 go to him as questions;
+       - settle the two undated chapters from the GCD if possible.
+     - **Steps 3 and 4 done (Research-Repo `c44d071`, `8f4e853`): the event report went to John on 3 Dec** (`change-report-stage5-events.md`).
+       - **The two undated chapters:** dated from the GCD, each matching its page on cover month and story title.
+         - Green Arrow and Black Canary #30 is filed as "Green Arrow" (2010) #30, the retitled series: 24 Feb 2010.
+         - Green Lantern/New Gods: Godhead #1: 1 Oct 2014.
+       - **The order** (`events5_order.py`):
+         - the tracker's chapters keep the tracker's order, and all 24 part-numbered stories agree with it;
+         - New Gods: Godhead #1 opens Godhead by its part numbering, and Doom Patrol #4 follows Blackest Night #4 by its note;
+         - collections (`collections5.py`, judged around each pair) settled none;
+         - the reading step on 90 same-day pairs: 1 picks up (as ordered), 50 no link, 39 can't be told (a synopsis is missing).
+       - **The drafts** (`events/<id>.json`, 304 chapters), built in a scratch copy of Green-Lantern:
+         - v5, 839 rows; every event reads in its own order (T8); the tracker's 712 rows are unmoved; no chapter is in two events;
+         - Essential 713 (Godhead #1 is core), Complete 838;
+         - harness 1871, layout 490;
+         - the Essential/Complete controls fit at 320 and 360 px in every skin (`events-toggle-320.js`);
+         - one mononym to add: "Justiniano".
+       - **Questions for John:**
+         1. The Search for Swamp Thing;
+         2. GL (2005) #26 in the Sinestro Corps War;
+         3. GL #39–42 in Blackest Night;
+         4. Godhead's Red Lanterns #36 and Infinity Man and the Forever People #5, ordered by one collection;
+         5. "Complete view adds N" doesn't show in Essential view for Blackest Night or Brightest Day (A: template change T9; B: the core arc; C: leave it).
+     - **Next: John's answers.** Then:
+       - commit the events to Green-Lantern: `events/`, `dataset.json` `events` and the tie-in arcs, and the mononym;
+       - T9, if he picks it;
+       - the status check (`status_check5.py`);
+       - the v4 rebuild against `main`'s v3, and stop before the go-live PR. The template's events PR comes at the end of stage 5.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -629,7 +653,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
-| 5 | Canonical events (T3 parked, 3 Dec) | in progress (Green Lantern #2): T8 copied; the 34 rows committed (3 Dec); event report steps 1–2 done, next the order |
+| 5 | Canonical events (T3 parked, 3 Dec) | in progress (Green Lantern #2): the 34 rows committed; the event report sent (3 Dec), waiting for John's answers |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
 | 8 | The look, then the signature skin's deploy | — |
