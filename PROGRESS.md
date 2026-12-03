@@ -1,6 +1,6 @@
 # Green Lantern — progress
 
-Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 at `9aac63d` (15 Nov 2026), then T1 + T2 at `b9a0128` (21 Nov), then T7 at `d5c1585` (22 Nov), then T6 at `e21c338` (27 Nov). The approved plan is
+Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 at `9aac63d` (15 Nov 2026), then T1 + T2 at `b9a0128` (21 Nov), then T7 at `d5c1585` (22 Nov), then T6 at `e21c338` (27 Nov), then T8 at `3241eb8` (1 Dec), then T9 at `9a33acb` (3 Dec). The approved plan is
 `PLAN.md`; the rules are `CLAUDE.md`. Sessions: Green Lantern #1 (14–26 Nov) and Green Lantern #2 (26 Nov on), their logs in Master-Repo
 `log/green-lantern-1.md` and `log/green-lantern-2.md`.
 
@@ -547,9 +547,20 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          - each now reads next to the issue John named; the tracker's 712 rows keep their order; every event reads in its own order;
          - built v6 (`4a4016c190fa`), equal to the scratch build;
          - two new same-day neighbours (Secret Six #17 → The Power of Shazam! #48; Green Lantern Corps (2006) #44 → The Phantom Stranger #42): no collection holds either pair, and the reading step can't tell either one (no synopsis), so the release-date order stands (Group A). 0 questions.
-     - **Next:**
-       1. John merges ASIMKARD/Pull-List-template#17. Then Green Lantern copies T9: `tools/build.py`, `app.js`, `test/suites/50-events.test.js`, `test/suites/9d-story-filters.test.js`, `test/layout/10-sweep.test.js`, `BUILD-NOTES.md`, `events/README.md` and CLAUDE.md's data rule. Record "T9 at `<commit>`" here and in `CLAUDE.md`.
-       2. The v4 rebuild against `main`'s v3 (go-live): `--check`, the gate, the harness, the layout suite, the independent pass with the event-only chapters, CI, and the tag dry run saying v4. Then stop before the go-live PR and send John the summary.
+     - **T9 copied in (3 Dec).** John merged ASIMKARD/Pull-List-template#17 as `9a33acb`.
+       - **The files:** `tools/build.py`, `app.js`, `test/suites/50-events.test.js`, `test/suites/9d-story-filters.test.js`, `test/layout/10-sweep.test.js`, `BUILD-NOTES.md` and `events/README.md`. Before the copy, each was byte for byte the template's before T9 (`3241eb8`); after it, each is the template's `9a33acb`.
+       - `CLAUDE.md` takes T9's data rule, so its data rules equal the template's, and records "T9 at `9a33acb`".
+       - **Built v7** (`142522a2cb6d`); the gate gives 0 warnings.
+       - **In Essential view** (the real page in jsdom, both frames, every card open):
+         - "Blackest Night: Complete view adds 47 issues" heads Green Lantern (2005) #43's arc;
+         - "Brightest Day: Complete view adds 75 issues" heads Brightest Day (2010) #0's arc;
+         - Godhead's note is on its own arc (New Gods: Godhead #1) and on The Life Equation, "Godhead: Complete view adds 3 issues";
+         - no runtime errors.
+       - **Tests:** harness 1893 (+22, T9's own), layout 508 (+18, T9's own), 0 failed.
+     - **Next: the v4 rebuild against `main`'s v3 (go-live).**
+       - **The checks:** `--check`, the gate, the harness and the layout suite.
+       - **The independent pass:** `verify_order5.py --tracker-only` for the tracker's own rows, and `verify_events5.py` for the event files' chapters. The new check was proved by putting 8 bugs back (`verify_events5_bugback.py`).
+       - **Then:** CI and the tag dry run saying v4. Stop before the go-live PR and send John the summary.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
