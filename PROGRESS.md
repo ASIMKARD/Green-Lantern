@@ -509,11 +509,22 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          3. GL #39–42 in Blackest Night;
          4. Godhead's Red Lanterns #36 and Infinity Man and the Forever People #5, ordered by one collection;
          5. "Complete view adds N" doesn't show in Essential view for Blackest Night or Brightest Day (A: template change T9; B: the core arc; C: leave it).
-     - **Next: John's answers.** Then:
-       - commit the events to Green-Lantern: `events/`, `dataset.json` `events` and the tie-in arcs, and the mononym;
-       - T9, if he picks it;
-       - the status check (`status_check5.py`);
-       - the v4 rebuild against `main`'s v3, and stop before the go-live PR. The template's events PR comes at the end of stage 5.
+     - **John's answers (3 Dec):**
+       - Q1, "Include it": The Search for Swamp Thing, Complete view only;
+       - Q2–3, "Follow the event pages": GL (2005) #26 and #39–42 stay out;
+       - Q4, "Follow the reading orders": Godhead's three Infinity Man and the Forever People tie-ins go in DC's scheduled slots (#4 after New Guardians #35, #5 after GLC #36, #6 after GLC #37);
+       - Q5, "Fix it, T9".
+       - **The sources** he cited (DCU Guide, Comic Book Reading Orders, Comic Book Herald) are unfetched here: the agent proxy refuses them, and the web-fetch tool was refused by the session's permission check. His citations stand.
+       - **The DCU Guide comparison** of Blackest Night and Brightest Day: dcuguide.com is refused here, so John runs it from Research-Repo `events5-for-comparison.md`. Every difference goes to John as a question; nothing moves meanwhile.
+     - **The events committed (Research-Repo `d2df548`):**
+       - `events/<id>.json`, nine files with 304 chapters;
+       - `dataset.json`: `events` (each with its era and an arc for its tie-ins), the nine tie-in arcs (EVENT, Everything, Optional, importance 1), and "Justiniano" in `creatorMononyms`.
+       - **Built v5** (`53e61475ab52`): 839 rows, 9 events; Essential 713, Complete 838.
+       - **The checks:** every event reads in its own order (T8); the tracker's 712 rows keep their order. The gate gives 0 warnings; harness 1871, layout 490, 0 failed.
+     - **Next:**
+       1. T9 in the template (Pull-List-template branch `claude/serene-fermi-1io9gs` from `main` `3241eb8`), and its PR. John merges it, then Green Lantern copies it.
+       2. The status check (`status_check5.py`).
+       3. The v4 rebuild against `main`'s v3, and stop before the go-live PR.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -653,7 +664,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
-| 5 | Canonical events (T3 parked, 3 Dec) | in progress (Green Lantern #2): the 34 rows committed; the event report sent (3 Dec), waiting for John's answers |
+| 5 | Canonical events (T3 parked, 3 Dec) | in progress (Green Lantern #2): the 34 rows and the nine events committed (3 Dec); next T9, the status check, v4 |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
 | 8 | The look, then the signature skin's deploy | — |

@@ -204,7 +204,8 @@
   "ChrisCross",
   "Montos",
   "Moritat",
-  "Xermanico"
+  "Xermanico",
+  "Justiniano"
  ],
  "arcs": [
   {
@@ -5721,6 +5722,114 @@
      "Szymon Kudranski"
     ]
    }
+  },
+  {
+   "id": "sinestro-corps-war-tie-ins",
+   "name": "Sinestro Corps War: the tie-ins",
+   "era": "sinestro-corps-war",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "blackest-night-tie-ins",
+   "name": "Blackest Night: the tie-ins",
+   "era": "blackest-night",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "brightest-day-tie-ins",
+   "name": "Brightest Day: the tie-ins",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "war-of-the-green-lanterns-tie-ins",
+   "name": "War of the Green Lanterns: the tie-ins",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "wrath-of-the-first-lantern-tie-ins",
+   "name": "Wrath of the First Lantern: the tie-ins",
+   "era": "new-52",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "rise-of-the-third-army-tie-ins",
+   "name": "Rise of the Third Army: the tie-ins",
+   "era": "new-52",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "lights-out-tie-ins",
+   "name": "Lights Out: the tie-ins",
+   "era": "lights-out",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "godhead-tie-ins",
+   "name": "Godhead: the tie-ins",
+   "era": "lights-out",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "uprising-tie-ins",
+   "name": "Uprising: the tie-ins",
+   "era": "lights-out",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
   }
  ],
  "sources": [
@@ -5746,5 +5855,52 @@
  ],
  "maintenance": [
   "Stage 2 (Green Lantern #1): the core spine, sub-era by sub-era. Each sub-era's rows are committed after John approves its report. Rows come from Research-Repo sessions/2026-11-14-green-lantern/ (stage2.py)."
+ ],
+ "events": [
+  {
+   "id": "sinestro-corps-war",
+   "era": "sinestro-corps-war",
+   "arc": "sinestro-corps-war-tie-ins"
+  },
+  {
+   "id": "blackest-night",
+   "era": "blackest-night",
+   "arc": "blackest-night-tie-ins"
+  },
+  {
+   "id": "brightest-day",
+   "era": "brightest-day",
+   "arc": "brightest-day-tie-ins"
+  },
+  {
+   "id": "war-of-the-green-lanterns",
+   "era": "war-of-the-green-lanterns",
+   "arc": "war-of-the-green-lanterns-tie-ins"
+  },
+  {
+   "id": "wrath-of-the-first-lantern",
+   "era": "new-52",
+   "arc": "wrath-of-the-first-lantern-tie-ins"
+  },
+  {
+   "id": "rise-of-the-third-army",
+   "era": "new-52",
+   "arc": "rise-of-the-third-army-tie-ins"
+  },
+  {
+   "id": "lights-out",
+   "era": "lights-out",
+   "arc": "lights-out-tie-ins"
+  },
+  {
+   "id": "godhead",
+   "era": "lights-out",
+   "arc": "godhead-tie-ins"
+  },
+  {
+   "id": "uprising",
+   "era": "lights-out",
+   "arc": "uprising-tie-ins"
+  }
  ]
 }
