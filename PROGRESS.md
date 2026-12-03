@@ -557,10 +557,26 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          - Godhead's note is on its own arc (New Gods: Godhead #1) and on The Life Equation, "Godhead: Complete view adds 3 issues";
          - no runtime errors.
        - **Tests:** harness 1893 (+22, T9's own), layout 508 (+18, T9's own), 0 failed.
-     - **Next: the v4 rebuild against `main`'s v3 (go-live).**
-       - **The checks:** `--check`, the gate, the harness and the layout suite.
-       - **The independent pass:** `verify_order5.py --tracker-only` for the tracker's own rows, and `verify_events5.py` for the event files' chapters. The new check was proved by putting 8 bugs back (`verify_events5_bugback.py`).
-       - **Then:** CI and the tag dry run saying v4. Stop before the go-live PR and send John the summary.
+     - **Go-live is v4:** rebuilt against `main`'s `data.js` (v3). Only the version changes from v7: build `142522a2cb6d`, 839 rows (838 issues and the Absolute gap note), 9 events.
+       - `--check` is fresh, the gate gives 0 warnings, and harness 1893 and layout 508 have 0 failed.
+       - **The independent pass** (Research-Repo `398efd9`):
+         - `verify_order5.py --tracker-only`: the tracker's 712 rows, rebuilt from the pages, 0 mismatches. The other 126 issues are the event files' chapters.
+         - `verify_events5.py`, new, from the event files and the written rules alone, 0 problems:
+           - all 304 chapters are in the build once, and each event reads in its own order;
+           - the 125 chapters the tracker lacks that don't open their event read right after their chapter, in its era; Godhead #1 opens Godhead in the stated era, in its cover month;
+           - each lacked chapter keeps its cover month in Publication order;
+           - the live v3 rows (678) keep their order;
+           - each event's `first` (T9) is right.
+         - **Proved by putting 8 bugs back** (`verify_events5_bugback.py`), each caught:
+           - a tie-in one place late;
+           - a tie-in away from its chapter;
+           - a tie-in in another era;
+           - the first chapter outside its cover month;
+           - a tie-in moved in Publication order;
+           - a chapter missing;
+           - `first` on the wrong row;
+           - a live row moved.
+       - **Next:** CI and the tag dry run saying v4. Then stop before the go-live PR, and send John the summary for his one-pass check. On his word, the PRs: Green-Lantern's go-live, Research-Repo's stage 5, and the template's events.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
