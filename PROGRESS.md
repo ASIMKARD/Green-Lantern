@@ -521,10 +521,22 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - `dataset.json`: `events` (each with its era and an arc for its tie-ins), the nine tie-in arcs (EVENT, Everything, Optional, importance 1), and "Justiniano" in `creatorMononyms`.
        - **Built v5** (`53e61475ab52`): 839 rows, 9 events; Essential 713, Complete 838.
        - **The checks:** every event reads in its own order (T8); the tracker's 712 rows keep their order. The gate gives 0 warnings; harness 1871, layout 490, 0 failed.
+     - **T9 in the template (3 Dec): Pull-List-template `7c442ab`, open as ASIMKARD/Pull-List-template#17, CI green.**
+       - **What it does:** the "Complete view adds N" note also heads the arc of the event's first chapter the tracker has, naming the event (`data.js` `events[].first`).
+       - **What it changes here:** Blackest Night's and Brightest Day's own arcs have 0 Essential rows (47 and 75 Complete-only), so their notes go on:
+         - Green Lantern (2005) #43's arc: "Blackest Night: Complete view adds 47 issues";
+         - Brightest Day (2010) #0's arc: "Brightest Day: Complete view adds 75 issues".
+         Godhead's goes on Green Lantern (2011) #35's arc. The other six events add 0, so they show no note.
+       - **Its checks:** harness 1885 (+22), layout 508 (+18), 0 failed; 10 bugs put back, each caught (Research-Repo `t9-bugback.py`, `5e68c53`).
+     - **The status check (3 Dec), nothing new** (Research-Repo `status_check5.py` → `status-stage5-2026-12-03.json`, `4bc91d9`; in `change-report-stage5.md`):
+       - the nine event pages are at the revisions the drafts read, listing the same chapters;
+       - all 304 chapter pages are at the revisions their dates cite, with the same dates;
+       - the 58 volumes: 9 are one-shots with an issue page only. Of 313 nearby issue pages, the only ones naming an event but not listed are the four John settled on 3 Dec (GL (2005) #26, #40–42);
+       - no Starbreaker Supremacy or First Light event page;
+       - no Green Lantern (2023) #42, Green Lantern Corps (2025) #23, Lanterns or Training Day.
      - **Next:**
-       1. T9 in the template (Pull-List-template branch `claude/serene-fermi-1io9gs` from `main` `3241eb8`), and its PR. John merges it, then Green Lantern copies it.
-       2. The status check (`status_check5.py`).
-       3. The v4 rebuild against `main`'s v3, and stop before the go-live PR.
+       1. John merges ASIMKARD/Pull-List-template#17. Then Green Lantern copies T9: `tools/build.py`, `app.js`, `test/suites/50-events.test.js`, `test/suites/9d-story-filters.test.js`, `test/layout/10-sweep.test.js`, `BUILD-NOTES.md`, `events/README.md` and CLAUDE.md's data rule. Record "T9 at `<commit>`" here and in `CLAUDE.md`.
+       2. The v4 rebuild against `main`'s v3 (go-live): `--check`, the gate, the harness, the layout suite, the independent pass with the event-only chapters, CI, and the tag dry run saying v4. Then stop before the go-live PR and send John the summary.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
