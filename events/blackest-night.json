@@ -308,34 +308,6 @@
    "relevant": []
   },
   {
-   "issueId": "green-lantern-2005-45",
-   "series": "Green Lantern",
-   "vol": "2005",
-   "num": "45",
-   "title": "Green Lantern (2005) #45",
-   "date": {
-    "cover": "2009-10",
-    "source": "DC Database, \"Green Lantern Vol 4 45\" (rev 3635093, fetched 2026-11-15): cover date 2009-10",
-    "order": {
-     "date": "2009-08-26",
-     "source": "Grand Comics Database, \"Green Lantern (2005 series) #45 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/649239/?format=json, fetched 2026-11-15): on sale 2009-08-26"
-    }
-   },
-   "order": 12,
-   "role": "tie-in",
-   "relevant": [
-    "green-lantern"
-   ],
-   "credits": {
-    "writers": [
-     "Geoff Johns"
-    ],
-    "artists": [
-     "Doug Mahnke"
-    ]
-   }
-  },
-  {
    "issueId": "blackest-night-titans-2009-1",
    "series": "Blackest Night: Titans",
    "vol": "2009",
@@ -349,7 +321,7 @@
      "source": "Grand Comics Database, \"Blackest Night: Titans #1 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/671626/?format=json, fetched 2026-12-02): on sale 2009-08-26"
     }
    },
-   "order": 13,
+   "order": 12,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -360,6 +332,34 @@
     ]
    },
    "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-45",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "45",
+   "title": "Green Lantern (2005) #45",
+   "date": {
+    "cover": "2009-10",
+    "source": "DC Database, \"Green Lantern Vol 4 45\" (rev 3635093, fetched 2026-11-15): cover date 2009-10",
+    "order": {
+     "date": "2009-08-26",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #45 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/649239/?format=json, fetched 2026-11-15): on sale 2009-08-26"
+    }
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-corps-2006-40",
@@ -470,6 +470,32 @@
    "relevant": []
   },
   {
+   "issueId": "blackest-night-titans-2009-2",
+   "series": "Blackest Night: Titans",
+   "vol": "2009",
+   "num": "2",
+   "title": "Blackest Night: Titans (2009) #2",
+   "date": {
+    "cover": "2009-11",
+    "source": "DC Database, \"Blackest Night: Titans Vol 1 2\" (rev 3964529, fetched 2026-12-02): cover date 2009-11",
+    "order": {
+     "date": "2009-09-30",
+     "source": "Grand Comics Database, \"Blackest Night: Titans #2 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/671627/?format=json, fetched 2026-12-02): on sale 2009-09-30"
+    }
+   },
+   "order": 18,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Ed Benes"
+    ]
+   },
+   "relevant": []
+  },
+  {
    "issueId": "green-lantern-2005-46",
    "series": "Green Lantern",
    "vol": "2005",
@@ -483,7 +509,7 @@
      "source": "Grand Comics Database, \"Green Lantern (2005 series) #46 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/681206/?format=json, fetched 2026-11-15): on sale 2009-09-30"
     }
    },
-   "order": 18,
+   "order": 19,
    "role": "tie-in",
    "relevant": [
     "green-lantern"
@@ -498,27 +524,29 @@
    }
   },
   {
-   "issueId": "blackest-night-titans-2009-2",
-   "series": "Blackest Night: Titans",
-   "vol": "2009",
-   "num": "2",
-   "title": "Blackest Night: Titans (2009) #2",
+   "issueId": "catwoman-2002-83",
+   "series": "Catwoman",
+   "vol": "2002",
+   "num": "83",
+   "title": "Catwoman (2002) #83",
    "date": {
-    "cover": "2009-11",
-    "source": "DC Database, \"Blackest Night: Titans Vol 1 2\" (rev 3964529, fetched 2026-12-02): cover date 2009-11",
+    "cover": "2010-03",
+    "source": "DC Database, \"Catwoman Vol 3 83\" (rev 3908078, fetched 2026-12-02): cover date 2010-03",
     "order": {
-     "date": "2009-09-30",
-     "source": "Grand Comics Database, \"Blackest Night: Titans #2 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/671627/?format=json, fetched 2026-12-02): on sale 2009-09-30"
+     "date": "2010-01-13",
+     "source": "Grand Comics Database, \"Catwoman #83\" (https://www.comics.org/api/issue/702825/?format=json, fetched 2026-12-02): on sale 2010-01-13"
     }
    },
-   "order": 19,
+   "order": 20,
    "role": "tie-in",
    "credits": {
     "writers": [
-     "J.T. Krul"
+     "Tony Bedard"
     ],
     "artists": [
-     "Ed Benes"
+     "Fabrizio Fiorentino",
+     "Ibraim Roberson",
+     "Marcos Marz"
     ]
    },
    "relevant": []
@@ -537,7 +565,7 @@
      "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #41\" (https://www.comics.org/api/issue/681404/?format=json, fetched 2026-11-16): on sale 2009-10-14"
     }
    },
-   "order": 20,
+   "order": 21,
    "role": "tie-in",
    "relevant": [
     "green-lantern"
@@ -565,7 +593,7 @@
      "source": "Grand Comics Database, \"Blackest Night: Batman #3 [Andy Kubert Cover]\" (https://www.comics.org/api/issue/670006/?format=json, fetched 2026-12-02): on sale 2009-10-14"
     }
    },
-   "order": 21,
+   "order": 22,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -591,7 +619,7 @@
      "source": "Grand Comics Database, \"Blackest Night: Superman #3 [Eddy Barrows Cover]\" (https://www.comics.org/api/issue/671534/?format=json, fetched 2026-12-02): on sale 2009-10-21"
     }
    },
-   "order": 22,
+   "order": 23,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -617,7 +645,7 @@
      "source": "Grand Comics Database, \"Blackest Night (2009 series) #4 [Ivan Reis Cover]\" (https://www.comics.org/api/issue/645095/?format=json, fetched 2026-11-16): on sale 2009-10-28"
     }
    },
-   "order": 23,
+   "order": 24,
    "role": "core",
    "relevant": [
     "green-lantern"
@@ -645,7 +673,7 @@
      "source": "Grand Comics Database, \"Doom Patrol #4 [First Printing]\" (https://www.comics.org/api/issue/681391/?format=json, fetched 2026-12-02): on sale 2009-11-04"
     }
    },
-   "order": 24,
+   "order": 25,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -671,7 +699,7 @@
      "source": "Grand Comics Database, \"Green Lantern (2005 series) #47 [Direct Sales]\" (https://www.comics.org/api/issue/681207/?format=json, fetched 2026-11-15): on sale 2009-10-28"
     }
    },
-   "order": 25,
+   "order": 26,
    "role": "tie-in",
    "relevant": [
     "green-lantern"
@@ -699,7 +727,7 @@
      "source": "Grand Comics Database, \"Blackest Night: Titans #3 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/671628/?format=json, fetched 2026-12-02): on sale 2009-10-28"
     }
    },
-   "order": 26,
+   "order": 27,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -725,7 +753,7 @@
      "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #42\" (https://www.comics.org/api/issue/681405/?format=json, fetched 2026-11-16): on sale 2009-11-11"
     }
    },
-   "order": 27,
+   "order": 28,
    "role": "tie-in",
    "relevant": [
     "green-lantern"
@@ -753,7 +781,7 @@
      "source": "Grand Comics Database, \"Booster Gold #26\" (https://www.comics.org/api/issue/671555/?format=json, fetched 2026-12-02): on sale 2009-11-11"
     }
    },
-   "order": 28,
+   "order": 29,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -780,7 +808,7 @@
      "source": "Grand Comics Database, \"R.E.B.E.L.S. #10\" (https://www.comics.org/api/issue/671556/?format=json, fetched 2026-12-02): on sale 2009-11-11"
     }
    },
-   "order": 29,
+   "order": 30,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -806,7 +834,7 @@
      "source": "Grand Comics Database, \"Adventure Comics #4 / 507 [4 Cover]\" (https://www.comics.org/api/issue/671557/?format=json, fetched 2026-12-02): on sale 2009-11-18"
     }
    },
-   "order": 30,
+   "order": 31,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -833,7 +861,7 @@
      "source": "Grand Comics Database, \"The Outsiders #24\" (https://www.comics.org/api/issue/681413/?format=json, fetched 2026-12-02): on sale 2009-11-18"
     }
    },
-   "order": 31,
+   "order": 32,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -859,7 +887,7 @@
      "source": "Grand Comics Database, \"Superman / Batman #66 [Direct Sales]\" (https://www.comics.org/api/issue/680735/?format=json, fetched 2026-12-02): on sale 2009-11-18"
     }
    },
-   "order": 32,
+   "order": 33,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -885,7 +913,7 @@
      "source": "Grand Comics Database, \"Green Lantern (2005 series) #48 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/681208/?format=json, fetched 2026-11-15): on sale 2009-11-25"
     }
    },
-   "order": 33,
+   "order": 34,
    "role": "tie-in",
    "relevant": [
     "green-lantern"
@@ -913,7 +941,7 @@
      "source": "Grand Comics Database, \"Blackest Night (2009 series) #5 [Ivan Reis / Oclair Albert Cover]\" (https://www.comics.org/api/issue/645096/?format=json, fetched 2026-11-16): on sale 2009-11-25"
     }
    },
-   "order": 34,
+   "order": 35,
    "role": "core",
    "relevant": [
     "green-lantern"
@@ -941,7 +969,7 @@
      "source": "Grand Comics Database, \"Justice League of America #39 [Direct Sales]\" (https://www.comics.org/api/issue/682763/?format=json, fetched 2026-12-02): on sale 2009-11-25"
     }
    },
-   "order": 35,
+   "order": 36,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -967,7 +995,7 @@
      "source": "Grand Comics Database, \"Teen Titans #77 [Direct Sales]\" (https://www.comics.org/api/issue/681434/?format=json, fetched 2026-12-02): on sale 2009-11-25"
     }
    },
-   "order": 36,
+   "order": 37,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -993,7 +1021,7 @@
      "source": "Grand Comics Database, \"Blackest Night: The Flash #1\" (https://www.comics.org/api/issue/682363/?format=json, fetched 2026-12-02): on sale 2009-12-03"
     }
    },
-   "order": 37,
+   "order": 38,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1019,7 +1047,7 @@
      "source": "Grand Comics Database, \"Blackest Night: Wonder Woman #1\" (https://www.comics.org/api/issue/682364/?format=json, fetched 2026-12-02): on sale 2009-12-03"
     }
    },
-   "order": 38,
+   "order": 39,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1045,7 +1073,7 @@
      "source": "Grand Comics Database, \"Adventure Comics #5 / 508 [5 Cover]\" (https://www.comics.org/api/issue/680941/?format=json, fetched 2026-12-02): on sale 2009-12-09"
     }
    },
-   "order": 39,
+   "order": 40,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1072,7 +1100,7 @@
      "source": "Grand Comics Database, \"Booster Gold #27\" (https://www.comics.org/api/issue/680942/?format=json, fetched 2026-12-02): on sale 2009-12-09"
     }
    },
-   "order": 40,
+   "order": 41,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1099,7 +1127,7 @@
      "source": "Grand Comics Database, \"Doom Patrol #5\" (https://www.comics.org/api/issue/681392/?format=json, fetched 2026-12-02): on sale 2009-12-09"
     }
    },
-   "order": 41,
+   "order": 42,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1125,7 +1153,7 @@
      "source": "Grand Comics Database, \"R.E.B.E.L.S. #11\" (https://www.comics.org/api/issue/680943/?format=json, fetched 2026-12-02): on sale 2009-12-09"
     }
    },
-   "order": 42,
+   "order": 43,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1151,7 +1179,7 @@
      "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #43 [Direct Sales]\" (https://www.comics.org/api/issue/690425/?format=json, fetched 2026-11-16): on sale 2009-12-16"
     }
    },
-   "order": 43,
+   "order": 44,
    "role": "tie-in",
    "relevant": [
     "green-lantern"
@@ -1179,7 +1207,7 @@
      "source": "Grand Comics Database, \"Justice League of America #40 [Direct Sales]\" (https://www.comics.org/api/issue/690432/?format=json, fetched 2026-12-02): on sale 2009-12-16"
     }
    },
-   "order": 44,
+   "order": 45,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1205,7 +1233,7 @@
      "source": "Grand Comics Database, \"The Outsiders #25\" (https://www.comics.org/api/issue/681414/?format=json, fetched 2026-12-02): on sale 2009-12-16"
     }
    },
-   "order": 45,
+   "order": 46,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1232,7 +1260,7 @@
      "source": "Grand Comics Database, \"Superman / Batman #67 [Direct Sales]\" (https://www.comics.org/api/issue/690428/?format=json, fetched 2026-12-02): on sale 2009-12-16"
     }
    },
-   "order": 46,
+   "order": 47,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1258,7 +1286,7 @@
      "source": "Grand Comics Database, \"Green Lantern (2005 series) #49 [Ed Benes Cover]\" (https://www.comics.org/api/issue/691866/?format=json, fetched 2026-11-15): on sale 2009-12-23"
     }
    },
-   "order": 47,
+   "order": 48,
    "role": "tie-in",
    "relevant": [
     "green-lantern"
@@ -1287,7 +1315,7 @@
      "source": "Grand Comics Database, \"Blackest Night: JSA #1\" (https://www.comics.org/api/issue/692265/?format=json, fetched 2026-12-02): on sale 2009-12-23"
     }
    },
-   "order": 48,
+   "order": 49,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1314,7 +1342,7 @@
      "source": "Grand Comics Database, \"Teen Titans #78 [Direct Sales]\" (https://www.comics.org/api/issue/681435/?format=json, fetched 2026-12-02): on sale 2009-12-23"
     }
    },
-   "order": 49,
+   "order": 50,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1340,7 +1368,7 @@
      "source": "Grand Comics Database, \"Blackest Night (2009 series) #6 [Ivan Reis Cover]\" (https://www.comics.org/api/issue/645097/?format=json, fetched 2026-11-16): on sale 2009-12-30"
     }
    },
-   "order": 50,
+   "order": 51,
    "role": "core",
    "relevant": [
     "green-lantern"
@@ -1368,7 +1396,7 @@
      "source": "Grand Comics Database, \"Blackest Night: Wonder Woman #2\" (https://www.comics.org/api/issue/697684/?format=json, fetched 2026-12-02): on sale 2010-01-06"
     }
    },
-   "order": 51,
+   "order": 52,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1395,7 +1423,7 @@
      "source": "Grand Comics Database, \"Suicide Squad #67\" (https://www.comics.org/api/issue/697693/?format=json, fetched 2026-12-02): on sale 2010-01-06"
     }
    },
-   "order": 52,
+   "order": 53,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1422,7 +1450,7 @@
      "source": "Grand Comics Database, \"Weird Western Tales #71\" (https://www.comics.org/api/issue/697710/?format=json, fetched 2026-12-02): on sale 2010-01-06"
     }
    },
-   "order": 53,
+   "order": 54,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1448,7 +1476,7 @@
      "source": "Grand Comics Database, \"Secret Six #17\" (https://www.comics.org/api/issue/702657/?format=json, fetched 2026-12-02): on sale 2010-01-13"
     }
    },
-   "order": 54,
+   "order": 55,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1457,34 +1485,6 @@
     ],
     "artists": [
      "Jim Calafiore"
-    ]
-   },
-   "relevant": []
-  },
-  {
-   "issueId": "catwoman-2002-83",
-   "series": "Catwoman",
-   "vol": "2002",
-   "num": "83",
-   "title": "Catwoman (2002) #83",
-   "date": {
-    "cover": "2010-03",
-    "source": "DC Database, \"Catwoman Vol 3 83\" (rev 3908078, fetched 2026-12-02): cover date 2010-03",
-    "order": {
-     "date": "2010-01-13",
-     "source": "Grand Comics Database, \"Catwoman #83\" (https://www.comics.org/api/issue/702825/?format=json, fetched 2026-12-02): on sale 2010-01-13"
-    }
-   },
-   "order": 55,
-   "role": "tie-in",
-   "credits": {
-    "writers": [
-     "Tony Bedard"
-    ],
-    "artists": [
-     "Fabrizio Fiorentino",
-     "Ibraim Roberson",
-     "Marcos Marz"
     ]
    },
    "relevant": []
@@ -1516,34 +1516,6 @@
    "relevant": []
   },
   {
-   "issueId": "green-lantern-corps-2006-44",
-   "series": "Green Lantern Corps",
-   "vol": "2006",
-   "num": "44",
-   "title": "Green Lantern Corps (2006) #44",
-   "date": {
-    "cover": "2010-03",
-    "source": "DC Database, \"Green Lantern Corps Vol 2 44\" (rev 3635030, fetched 2026-11-15): cover date 2010-03",
-    "order": {
-     "date": "2010-01-20",
-     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #44 [Direct Sales]\" (https://www.comics.org/api/issue/703389/?format=json, fetched 2026-11-16): on sale 2010-01-20"
-    }
-   },
-   "order": 57,
-   "role": "tie-in",
-   "relevant": [
-    "green-lantern"
-   ],
-   "credits": {
-    "writers": [
-     "Peter Tomasi"
-    ],
-    "artists": [
-     "Patrick Gleason"
-    ]
-   }
-  },
-  {
    "issueId": "blackest-night-the-flash-2010-2",
    "series": "Blackest Night: The Flash",
    "vol": "2010",
@@ -1557,7 +1529,7 @@
      "source": "Grand Comics Database, \"Blackest Night: The Flash #2\" (https://www.comics.org/api/issue/703385/?format=json, fetched 2026-12-02): on sale 2010-01-20"
     }
    },
-   "order": 58,
+   "order": 57,
    "role": "tie-in",
    "credits": {
     "writers": [
@@ -1568,6 +1540,34 @@
     ]
    },
    "relevant": []
+  },
+  {
+   "issueId": "green-lantern-corps-2006-44",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "44",
+   "title": "Green Lantern Corps (2006) #44",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 44\" (rev 3635030, fetched 2026-11-15): cover date 2010-03",
+    "order": {
+     "date": "2010-01-20",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #44 [Direct Sales]\" (https://www.comics.org/api/issue/703389/?format=json, fetched 2026-11-16): on sale 2010-01-20"
+    }
+   },
+   "order": 58,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
   },
   {
    "issueId": "the-phantom-stranger-1969-42",

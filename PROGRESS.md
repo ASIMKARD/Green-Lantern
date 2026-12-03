@@ -534,6 +534,19 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - the 58 volumes: 9 are one-shots with an issue page only. Of 313 nearby issue pages, the only ones naming an event but not listed are the four John settled on 3 Dec (GL (2005) #26, #40–42);
        - no Starbreaker Supremacy or First Light event page;
        - no Green Lantern (2023) #42, Green Lantern Corps (2025) #23, Lanterns or Training Day.
+     - **John's comparison (3 Dec, "Move all four"):**
+       - **The DCU Guide** has no Blackest Night or Brightest Day chronology: its event pages link to one, but the page doesn't exist.
+       - **Blackest Night:** John compared the drafts with Comic Book Herald's and Comic Book Reading Orders' orders. They agree with each other on 8 of 29 tie-ins, and the draft differed on 4 of those 8. His rule: follow the two where they agree, as for Godhead; every other tie-in keeps its release-date order. Both sources are recorded as unfetched (the proxy answers CONNECT 403, rechecked 3 Dec).
+         - Blackest Night: Titans (2009) #1 just before Green Lantern (2005) #45 (the same day; its page says it runs concurrently with Blackest Night #1–2, rev 3964504);
+         - Blackest Night: Titans (2009) #2 just before Green Lantern (2005) #46 (the same day);
+         - Catwoman (2002) #83 right after Green Lantern (2005) #46;
+         - Blackest Night: The Flash (2010) #2 just before Green Lantern Corps (2006) #44 (the same day).
+       - **Brightest Day:** no change. Comic Book Reading Orders lists each series as a block, so it is a checklist, not an interleaved order.
+       - **Applied** (Research-Repo `db01f7a`: `events5_order.py`, John's places in `stage5-decisions.json`):
+         - only `events/blackest-night.json` changes, and only these four chapters' places; every other chapter keeps its order;
+         - each now reads next to the issue John named; the tracker's 712 rows keep their order; every event reads in its own order;
+         - built v6 (`4a4016c190fa`), equal to the scratch build;
+         - two new same-day neighbours (Secret Six #17 → The Power of Shazam! #48; Green Lantern Corps (2006) #44 → The Phantom Stranger #42): no collection holds either pair, and the reading step can't tell either one (no synopsis), so the release-date order stands (Group A). 0 questions.
      - **Next:**
        1. John merges ASIMKARD/Pull-List-template#17. Then Green Lantern copies T9: `tools/build.py`, `app.js`, `test/suites/50-events.test.js`, `test/suites/9d-story-filters.test.js`, `test/layout/10-sweep.test.js`, `BUILD-NOTES.md`, `events/README.md` and CLAUDE.md's data rule. Record "T9 at `<commit>`" here and in `CLAUDE.md`.
        2. The v4 rebuild against `main`'s v3 (go-live): `--check`, the gate, the harness, the layout suite, the independent pass with the event-only chapters, CI, and the tag dry run saying v4. Then stop before the go-live PR and send John the summary.
