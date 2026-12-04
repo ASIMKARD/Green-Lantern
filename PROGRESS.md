@@ -588,8 +588,11 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          - The live `data.js` is version 4, build `142522a2cb6d`, with 839 rows, 9 events and 5 placements. Essential view has 713 issues; Complete view, 838.
          - The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
        - **Research-Repo:** John merged #12 (stage 5's research) as `0f639e3`.
-     - **Waiting on John's word:** the template's events PR (stage5-plan.md §8), the nine event files into the template's `events/`.
-     - **Next: stage 6, the pre-2004 landmarks** (PLAN.md). Its plan goes to John before anything starts.
+     - **The event masters (4 Dec):**
+       - **The PR:** John asked for the template's events PR. ASIMKARD/Pull-List-template#18 (`575259d`) puts the nine event files, byte for byte, in the template's `events/`. CI was green.
+       - **The merge:** John merged it as `42883f2`.
+       - **The hashes:** each master's sha256 on template `main` equals this repo's file on `main`, and starts with the hash this build carries: 9 of 9 (Research-Repo `event-masters-hashes-2026-12-04.tsv`).
+     - **Stage 6's plan** (Research-Repo `stage6-plan.md`, a draft) goes to John. Nothing in stage 6 starts before he approves it.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
