@@ -77,6 +77,55 @@ Green Lantern session folder (t6-design.md).
     320 px.
 - **The workbook:** Reading Order has Order date, Order date source and Placed ("after <target> — <source>").
 
+## Event chapters in the event's order (T8)
+
+John decided this for Green Lantern on 30 Nov ("T8 template fix"); the plan is in Research-Repo's Green Lantern #2
+session folder (stage5-plan.md, §5).
+
+- **The problem:** a cover month sorts by `seq` before event order. A tracker's own rows carry `seq` and a chapter it
+  lacks has none, so tie-ins read first in their month, whatever the event's order says.
+- **The rule:** a chapter the tracker lacks reads right after the event's chapter before it, by `order`.
+  - "Before it" may be the tracker's own row, or another chapter it lacks, so a run of tie-ins stays in the event's order.
+  - The chapter takes that chapter's era, and its month in the key, as a placed row does (T6's machinery). It keeps its
+    own `date`.
+  - It draws no "Placed after" line: there's no cited note, because the event file is the source. `data.js`'s `placed`
+    lists cited placements only, and the build report lists these under `eventOrder`.
+- **The event's first chapter,** when the tracker lacks it, goes in the stated era by its date, as before.
+- **Release order (`altKey`) is untouched:** a tie-in stays in its cover month, by release date.
+- **The build fails on:**
+  - a tie-in whose chapter before it is an ALT row;
+  - a cycle through the event's order and a cited `place`, named by T6's cycle check. A cycle always needs a cited
+    placement, because each of these links points to an earlier chapter of the event that added the row.
+- **The checks:** `50-events`, with the fixture's event and five variants:
+  - a chapter in another era;
+  - chapters listed out of order in the file;
+  - a T6 placement after a tie-in;
+  - a cycle;
+  - an ALT chapter.
+
+## The event note on its first chapter's arc (T9)
+
+John decided this for Green Lantern on 3 Dec ("Fix it, T9").
+
+- **The problem:** in Essential view an event's own arc heading says "Complete view adds N issues" and switches to
+  Complete when tapped. When every chapter the tracker lacks is Complete-only, that arc has no row in Essential view, so
+  nothing on the list says what Complete adds. Green Lantern's Blackest Night (47 such chapters) was the case.
+- **The build:** `data.js`'s `events[].first` is the reading-order index of the event's first chapter the tracker has: its
+  own row, never a chapter from the event file. It follows the reading order (T6 and T8 included), not the event's
+  `order`. An event the tracker holds no chapter of has no `first`.
+- **The app:** the note also heads the arc holding that chapter, on the arc's first card (in the v9 frame, its first heading),
+  as the event's own note does.
+  - There it names the event: "Blackest Night: Complete view adds 47 issues", since the arc is one of the tracker's own
+    storylines. On the event's own arc it reads as before.
+  - When that chapter is in the event's own arc, there is one note, unnamed.
+  - In Complete view it reads "<event>: Complete view: N issues more than Essential", as the event's own note does.
+- **The checks:**
+  - `50-events`: `first`'s value, that it follows the reading order (a T6 placement), and none when the tracker holds no
+    chapter;
+  - `9d-story-filters`: the named note, only on those two cards, tapping it, Complete view's wording; a variant where the
+    event's own arc is empty in Essential view, in both frames; the first chapter in the event's own arc; no `first`;
+  - `10-sweep`: both notes drawn inside their cards, their buttons 24 px or more, in every skin at 320, 360 and 390 px.
+
 ## Versions
 
 - The header shows a readable version ("v13"); Settings → About shows it with

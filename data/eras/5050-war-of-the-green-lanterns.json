@@ -39,6 +39,62 @@
    ]
   },
   {
+   "issueId": "brightest-day-2010-21",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "21",
+   "title": "Brightest Day (2010) #21",
+   "arc": "brightest-day-brightest-day-20",
+   "date": {
+    "cover": "2011-05",
+    "source": "DC Database, \"Brightest Day Vol 1 21\" (rev 3904488, fetched 2026-11-15): cover date 2011-05",
+    "order": {
+     "date": "2011-03-02",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #21\" (https://www.comics.org/api/issue/811231/?format=json, fetched 2026-11-16): on sale 2011-03-02"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "brightest-day-2010-22",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "22",
+   "title": "Brightest Day (2010) #22",
+   "arc": "brightest-day-brightest-day-21",
+   "date": {
+    "cover": "2011-05",
+    "source": "DC Database, \"Brightest Day Vol 1 22\" (rev 3904527, fetched 2026-11-15): cover date 2011-05",
+    "order": {
+     "date": "2011-03-16",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #22\" (https://www.comics.org/api/issue/814174/?format=json, fetched 2026-11-16): on sale 2011-03-16"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
    "issueId": "green-lantern-2005-64",
    "series": "Green Lantern",
    "vol": "2005",
@@ -160,6 +216,40 @@
    ]
   },
   {
+   "issueId": "brightest-day-2010-23",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "23",
+   "title": "Brightest Day (2010) #23",
+   "arc": "brightest-day-brightest-day-22",
+   "date": {
+    "cover": "2011-06",
+    "source": "DC Database, \"Brightest Day Vol 1 23\" (rev 3977646, fetched 2026-11-15): cover date 2011-06",
+    "order": {
+     "date": "2011-04-06",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #23\" (https://www.comics.org/api/issue/817062/?format=json, fetched 2026-11-16): on sale 2011-04-06"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   },
+   "presence": [
+    {
+     "who": "green-arrow",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-65",
    "series": "Green Lantern",
    "vol": "2005",
@@ -251,6 +341,36 @@
      "grade": "major"
     }
    ]
+  },
+  {
+   "issueId": "brightest-day-2010-24",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "24",
+   "title": "Brightest Day (2010) #24",
+   "arc": "brightest-day-brightest-day-23",
+   "date": {
+    "cover": "2011-06",
+    "source": "DC Database, \"Brightest Day Vol 1 24\" (rev 3907461, fetched 2026-11-15): cover date 2011-06",
+    "order": {
+     "date": "2011-04-27",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #24\" (https://www.comics.org/api/issue/824283/?format=json, fetched 2026-11-16): on sale 2011-04-27"
+    }
+   },
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Joe Prado",
+     "Patrick Gleason",
+     "Ardian Syaf",
+     "Scott Clark"
+    ]
+   }
   },
   {
    "issueId": "green-lantern-emerald-warriors-2010-9",

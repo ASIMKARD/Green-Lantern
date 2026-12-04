@@ -1,6 +1,6 @@
 # Green Lantern — progress
 
-Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 at `9aac63d` (15 Nov 2026), then T1 + T2 at `b9a0128` (21 Nov), then T7 at `d5c1585` (22 Nov), then T6 at `e21c338` (27 Nov). The approved plan is
+Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 at `9aac63d` (15 Nov 2026), then T1 + T2 at `b9a0128` (21 Nov), then T7 at `d5c1585` (22 Nov), then T6 at `e21c338` (27 Nov), then T8 at `3241eb8` (1 Dec), then T9 at `9a33acb` (3 Dec). The approved plan is
 `PLAN.md`; the rules are `CLAUDE.md`. Sessions: Green Lantern #1 (14–26 Nov) and Green Lantern #2 (26 Nov on), their logs in Master-Repo
 `log/green-lantern-1.md` and `log/green-lantern-2.md`.
 
@@ -418,7 +418,165 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - All 678 rows' tags, picks and ★ were read back from the built `data.js`, and they equal the re-graded rows.
        - `--check` is fresh, the gate gives 0 warnings, and harness 1843 and layout 490 have 0 failed.
        - The independent pass gives 678 checked, 0 mismatches.
-     - **Next: the go-live PR (v3) and Research-Repo's stage-4 PR,** opened once everything passes (John, 30 Nov). After John merges them, every file is verified live by hash.
+     - **Live: v3 (30 Nov).**
+       - The PRs: ASIMKARD/Green-Lantern#4 (go-live v3) and ASIMKARD/Research-Repo#11 (stage 4's research and the presence fixes).
+       - John merged ASIMKARD/Green-Lantern#4 as `40d78ea`. Its tree is the reviewed head `1d33c93`, and the `v3` tag points at the merge commit ("Readable version v3 (build 7fc2737a8696)"). The Pages deployment succeeded.
+       - **Verified live by hash** (Research-Repo `live-verify-2026-11-30-v3.tsv`): 248 of 250 files are identical.
+         - The live `data.js` is version 3, build `7fc2737a8696`, with 679 rows (678 issues and the Absolute gap note), 4 placements and 5 strands.
+         - The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
+       - John merged ASIMKARD/Research-Repo#11.
+   - **Stage 5, the canonical events (Green Lantern #2, from 30 Nov).**
+     - **The plan and T3's design note** went to John first: Research-Repo `stage5-plan.md` and `t3-design.md`.
+       - A finding while planning: the template read an event-only chapter first in its cover month, whatever the event's order. A scratch build with a test event showed it.
+     - **John's decisions (30 Nov),** recorded in Research-Repo `stage5-decisions.json`:
+       - Q1, "T8 template fix": each tie-in reads right after the event chapter before it. Its own template PR, with tests and each new check proved by putting the bug back.
+       - Q2, "All 66": every Brightest Day banner-title issue goes in the Complete view.
+       - Q3: tag only `green-lantern` for now.
+       - Q4, "Latest change wins": unmarking included.
+       - **T3 timing, "iPhone test first":** don't build T3 yet. A tiny test first: two pages on one site, each with its own manifest, each writing a timestamped value and showing the other's.
+         - It must tell John three things: Safari tab to Safari tab, Safari to a Home Screen app, and Home Screen app to Home Screen app.
+         - T3 is built as designed if sharing works; if not, John gets options.
+       - **The order of work:** the iPhone test kit; T8 (John merges it, then Green Lantern copies it); the 34 rows sub-era by sub-era on clean reports; the event report; the status check; the v4 rebuild against `main`'s v3. Stop before the go-live PR.
+     - **The iPhone test kit:** ready in Research-Repo `iphone-storage-test/` and tested in Chromium.
+       - Two pages, `a/` and `b/`, each with its own manifest and icons.
+       - Each shows a storage ID made once per storage, its own last value, and the other page's (when and where it was written).
+       - It waits for the throwaway repo John creates.
+     - **T8:** ASIMKARD/Pull-List-template#16, template `5210f5f`; harness 1863 (+19), layout 490; 10 bugs put back, each caught.
+     - **T8 copied in (1 Dec).** John merged ASIMKARD/Pull-List-template#16 as `3241eb8`.
+       - Copied unchanged: `tools/build.py`, `schema/dataset.schema.json`, `test/suites/50-events.test.js`, `BUILD-NOTES.md` and `events/README.md`. Green Lantern's copies equalled the template's before T8, byte for byte.
+       - `CLAUDE.md` takes T8's data rule and records "T8 at `3241eb8`".
+       - With no events yet, the build is still v3 `7fc2737a8696`, and no generated file changes.
+       - `--check` is fresh and the gate passes; harness 1862 (+19, `50-events`) and layout 490, 0 failed.
+     - **The storage test:** ASIMKARD/storage-test, branch `claude/serene-fermi-1io9gs` (`0f11b5c`), holds the kit. John allowed edits there for the storage test only.
+       - The session's proxy refuses GitHub's Pages API, so John turns Pages on (Settings → Pages, deploy from that branch, root).
+       - The site will be asimkard.github.io/storage-test/. T3 waits for his three answers.
+     - **The iPhone test and T3 (John, 3 Dec).** From John's screenshots:
+       - **Safari tab to Safari tab:** shared; A and B show one storage ID, 1XH9.
+       - **Safari to a Home Screen app:** not shared. App A has its own ID, XI5Y, and Safari's B never shows the app's value.
+       - **Home Screen app to Home Screen app:** not shared. App A is XI5Y and app B is A0LS, and neither sees the other.
+       - So on iOS each Home Screen app keeps its own storage, and T3 as designed would work only between Safari tabs.
+       - **John, "Park it":** no T3 for now. When a second tracker shares issues with Green Lantern, build an import version instead: one tracker imports another's backup or code and marks the shared issues by `issueId`. That works from the Home Screen.
+       - **Records:** Research-Repo `stage5-decisions.json` (`iphone_test`, `t3`) and `t3-design.md`, marked parked with the reason. John is deleting ASIMKARD/storage-test; the kit stays in Research-Repo.
+       - **Stage 5 carries on without T3:** the 34 rows, the event report, the status check, then the v4 rebuild, stopping before the go-live PR.
+     - **The 34 rows: all three sub-eras committed together** (clean reports; one test run).
+       - **The scripts** are stage 4's, as stage-5 copies: `stage5.py`, `verify_order5.py`, `stage5_checks.py` and `report_stage5.py`. They read `appearances4.json` and `stage5-decisions.json`.
+       - Built v4 (`361e1e4b06bd`): 713 rows, five placements. The gate gives 0 warnings; harness 1862, layout 490, 0 failed.
+       - **Blackest Night, 9 rows:** Blackest Night (2009) #0–8. #1–8 are ★ (the core path), with picks for Hal, John, Guy and Kyle.
+         - **#0** reads just after Green Lantern (2005) #43, by a `place` citing John's 19 Nov decision and its evidence: GL #43 ends with Black Hand becoming the first Black Lantern, #0 ends where #1 starts, and Blackest Night Saga prints #43, #0, #1.
+         - Stage 1's `sortDate` is gone (T6 refuses both). Its release date stays 2 May 2009 (ComicList), so Publication order keeps it in its June 2009 cover month, and the reader sees "Placed after Green Lantern (2005) #43".
+         - **The check,** read back from the build: the `place` is written, the `sortDate` is gone, #0 sits right after its target, and its release is in its cover month.
+         - **Proved by putting four bugs back** (`bn0_bugback.py`): no `place`; placed by its cover month; `sortDate` kept beside the `place`; the wrong side. Each was caught.
+         - Without the `place`, the order check alone still passed, because the old `sortDate` held the position. Only the new check caught it.
+       - **Brightest Day, 21 rows:** Brightest Day (2010) #0–20. 13 of them tag none of the ten characters.
+       - **War of the Green Lanterns, 4 rows:** Brightest Day #21–24, in that sub-era by stage 1's arcs.
+       - **Each:** the order equals stage 1's with the placements; the independent pass gives 687, 708 and 712 checked, 0 mismatches; rows match their pages; the presence check gives 0 failures; no committed row or pick changed.
+       - **No live row's tags or picks change** (`regrade4.py --expect=none`): all 712 rows re-graded by stage 4's rule give 0 tag changes and 0 pick changes.
+     - **The event report, steps 1 and 2 done (Research-Repo `c981cfd`, `92dac86`).**
+       - **Step 1, the chapters** (`events5.py` → `events5-chapters.json`): every event's chapters, read from its DC Database page.
+         - **The sources:** the named sections, or the page's `| Issues =` field (Sinestro Corps War, Lights Out, Godhead), or, for Uprising, whose page lists none, the issue pages' own Event field.
+         - **304 chapters, all resolved, none guessed:**
+           - Sinestro Corps War 16, Blackest Night 77, Brightest Day 127, War of the Green Lanterns 14, Wrath of the First Lantern 16, Rise of the Third Army 23, Lights Out 5, Godhead 20, Uprising 6;
+           - 126 are event-only: Blackest Night 47, Brightest Day 75, Godhead 4.
+         - **For John (saved for the report):**
+           - Brightest Day's page lists 99 crossover issues and a 3-issue Aftermath (75 event-only), not the 66 the plan estimated. The plan had missed its `{{c|Series #N}}` entries.
+           - Green Lantern (2005) #26 names the Sinestro Corps War in its Event field, and #39–42 name Blackest Night, but neither event page lists them.
+       - **Step 2, release dates** (`events5_gcd.py` → `events5-gcd.json`): 119 of the 121 event-only chapters without a DC Database on-sale date have a cited GCD date.
+         - fetch_gcd.py's rules are used, with four recorded fallbacks: a missing StartYear; the GCD's spellings ("/", "&"); one of several series holding every number; legacy numbers in a later series.
+         - Undated: Green Arrow and Black Canary #30 and New Gods: Godhead #1.
+     - **John, 3 Dec:**
+       - he checked `4a79ef6`;
+       - Brightest Day: "include all 75" ("All 66" chose the rule, so the count follows the page);
+       - The Search for Swamp Thing, GL (2005) #26 and #39–42 go to him as questions;
+       - settle the two undated chapters from the GCD if possible.
+     - **Steps 3 and 4 done (Research-Repo `c44d071`, `8f4e853`): the event report went to John on 3 Dec** (`change-report-stage5-events.md`).
+       - **The two undated chapters:** dated from the GCD, each matching its page on cover month and story title.
+         - Green Arrow and Black Canary #30 is filed as "Green Arrow" (2010) #30, the retitled series: 24 Feb 2010.
+         - Green Lantern/New Gods: Godhead #1: 1 Oct 2014.
+       - **The order** (`events5_order.py`):
+         - the tracker's chapters keep the tracker's order, and all 24 part-numbered stories agree with it;
+         - New Gods: Godhead #1 opens Godhead by its part numbering, and Doom Patrol #4 follows Blackest Night #4 by its note;
+         - collections (`collections5.py`, judged around each pair) settled none;
+         - the reading step on 90 same-day pairs: 1 picks up (as ordered), 50 no link, 39 can't be told (a synopsis is missing).
+       - **The drafts** (`events/<id>.json`, 304 chapters), built in a scratch copy of Green-Lantern:
+         - v5, 839 rows; every event reads in its own order (T8); the tracker's 712 rows are unmoved; no chapter is in two events;
+         - Essential 713 (Godhead #1 is core), Complete 838;
+         - harness 1871, layout 490;
+         - the Essential/Complete controls fit at 320 and 360 px in every skin (`events-toggle-320.js`);
+         - one mononym to add: "Justiniano".
+       - **Questions for John:**
+         1. The Search for Swamp Thing;
+         2. GL (2005) #26 in the Sinestro Corps War;
+         3. GL #39–42 in Blackest Night;
+         4. Godhead's Red Lanterns #36 and Infinity Man and the Forever People #5, ordered by one collection;
+         5. "Complete view adds N" doesn't show in Essential view for Blackest Night or Brightest Day (A: template change T9; B: the core arc; C: leave it).
+     - **John's answers (3 Dec):**
+       - Q1, "Include it": The Search for Swamp Thing, Complete view only;
+       - Q2–3, "Follow the event pages": GL (2005) #26 and #39–42 stay out;
+       - Q4, "Follow the reading orders": Godhead's three Infinity Man and the Forever People tie-ins go in DC's scheduled slots (#4 after New Guardians #35, #5 after GLC #36, #6 after GLC #37);
+       - Q5, "Fix it, T9".
+       - **The sources** he cited (DCU Guide, Comic Book Reading Orders, Comic Book Herald) are unfetched here: the agent proxy refuses them, and the web-fetch tool was refused by the session's permission check. His citations stand.
+       - **The DCU Guide comparison** of Blackest Night and Brightest Day: dcuguide.com is refused here, so John runs it from Research-Repo `events5-for-comparison.md`. Every difference goes to John as a question; nothing moves meanwhile.
+     - **The events committed (Research-Repo `d2df548`):**
+       - `events/<id>.json`, nine files with 304 chapters;
+       - `dataset.json`: `events` (each with its era and an arc for its tie-ins), the nine tie-in arcs (EVENT, Everything, Optional, importance 1), and "Justiniano" in `creatorMononyms`.
+       - **Built v5** (`53e61475ab52`): 839 rows, 9 events; Essential 713, Complete 838.
+       - **The checks:** every event reads in its own order (T8); the tracker's 712 rows keep their order. The gate gives 0 warnings; harness 1871, layout 490, 0 failed.
+     - **T9 in the template (3 Dec): Pull-List-template `7c442ab`, open as ASIMKARD/Pull-List-template#17, CI green.**
+       - **What it does:** the "Complete view adds N" note also heads the arc of the event's first chapter the tracker has, naming the event (`data.js` `events[].first`).
+       - **What it changes here:** Blackest Night's and Brightest Day's own arcs have 0 Essential rows (47 and 75 Complete-only), so their notes go on:
+         - Green Lantern (2005) #43's arc: "Blackest Night: Complete view adds 47 issues";
+         - Brightest Day (2010) #0's arc: "Brightest Day: Complete view adds 75 issues".
+         Godhead's goes on Green Lantern (2011) #35's arc. The other six events add 0, so they show no note.
+       - **Its checks:** harness 1885 (+22), layout 508 (+18), 0 failed; 10 bugs put back, each caught (Research-Repo `t9-bugback.py`, `5e68c53`).
+     - **The status check (3 Dec), nothing new** (Research-Repo `status_check5.py` → `status-stage5-2026-12-03.json`, `4bc91d9`; in `change-report-stage5.md`):
+       - the nine event pages are at the revisions the drafts read, listing the same chapters;
+       - all 304 chapter pages are at the revisions their dates cite, with the same dates;
+       - the 58 volumes: 9 are one-shots with an issue page only. Of 313 nearby issue pages, the only ones naming an event but not listed are the four John settled on 3 Dec (GL (2005) #26, #40–42);
+       - no Starbreaker Supremacy or First Light event page;
+       - no Green Lantern (2023) #42, Green Lantern Corps (2025) #23, Lanterns or Training Day.
+     - **John's comparison (3 Dec, "Move all four"):**
+       - **The DCU Guide** has no Blackest Night or Brightest Day chronology: its event pages link to one, but the page doesn't exist.
+       - **Blackest Night:** John compared the drafts with Comic Book Herald's and Comic Book Reading Orders' orders. They agree with each other on 8 of 29 tie-ins, and the draft differed on 4 of those 8. His rule: follow the two where they agree, as for Godhead; every other tie-in keeps its release-date order. Both sources are recorded as unfetched (the proxy answers CONNECT 403, rechecked 3 Dec).
+         - Blackest Night: Titans (2009) #1 just before Green Lantern (2005) #45 (the same day; its page says it runs concurrently with Blackest Night #1–2, rev 3964504);
+         - Blackest Night: Titans (2009) #2 just before Green Lantern (2005) #46 (the same day);
+         - Catwoman (2002) #83 right after Green Lantern (2005) #46;
+         - Blackest Night: The Flash (2010) #2 just before Green Lantern Corps (2006) #44 (the same day).
+       - **Brightest Day:** no change. Comic Book Reading Orders lists each series as a block, so it is a checklist, not an interleaved order.
+       - **Applied** (Research-Repo `db01f7a`: `events5_order.py`, John's places in `stage5-decisions.json`):
+         - only `events/blackest-night.json` changes, and only these four chapters' places; every other chapter keeps its order;
+         - each now reads next to the issue John named; the tracker's 712 rows keep their order; every event reads in its own order;
+         - built v6 (`4a4016c190fa`), equal to the scratch build;
+         - two new same-day neighbours (Secret Six #17 → The Power of Shazam! #48; Green Lantern Corps (2006) #44 → The Phantom Stranger #42): no collection holds either pair, and the reading step can't tell either one (no synopsis), so the release-date order stands (Group A). 0 questions.
+     - **T9 copied in (3 Dec).** John merged ASIMKARD/Pull-List-template#17 as `9a33acb`.
+       - **The files:** `tools/build.py`, `app.js`, `test/suites/50-events.test.js`, `test/suites/9d-story-filters.test.js`, `test/layout/10-sweep.test.js`, `BUILD-NOTES.md` and `events/README.md`. Before the copy, each was byte for byte the template's before T9 (`3241eb8`); after it, each is the template's `9a33acb`.
+       - `CLAUDE.md` takes T9's data rule, so its data rules equal the template's, and records "T9 at `9a33acb`".
+       - **Built v7** (`142522a2cb6d`); the gate gives 0 warnings.
+       - **In Essential view** (the real page in jsdom, both frames, every card open):
+         - "Blackest Night: Complete view adds 47 issues" heads Green Lantern (2005) #43's arc;
+         - "Brightest Day: Complete view adds 75 issues" heads Brightest Day (2010) #0's arc;
+         - Godhead's note is on its own arc (New Gods: Godhead #1) and on The Life Equation, "Godhead: Complete view adds 3 issues";
+         - no runtime errors.
+       - **Tests:** harness 1893 (+22, T9's own), layout 508 (+18, T9's own), 0 failed.
+     - **Go-live is v4:** rebuilt against `main`'s `data.js` (v3). Only the version changes from v7: build `142522a2cb6d`, 839 rows (838 issues and the Absolute gap note), 9 events.
+       - `--check` is fresh, the gate gives 0 warnings, and harness 1893 and layout 508 have 0 failed.
+       - **The independent pass** (Research-Repo `398efd9`):
+         - `verify_order5.py --tracker-only`: the tracker's 712 rows, rebuilt from the pages, 0 mismatches. The other 126 issues are the event files' chapters.
+         - `verify_events5.py`, new, from the event files and the written rules alone, 0 problems:
+           - all 304 chapters are in the build once, and each event reads in its own order;
+           - the 125 chapters the tracker lacks that don't open their event read right after their chapter, in its era; Godhead #1 opens Godhead in the stated era, in its cover month;
+           - each lacked chapter keeps its cover month in Publication order;
+           - the live v3 rows (678) keep their order;
+           - each event's `first` (T9) is right.
+         - **Proved by putting 8 bugs back** (`verify_events5_bugback.py`), each caught:
+           - a tie-in one place late;
+           - a tie-in away from its chapter;
+           - a tie-in in another era;
+           - the first chapter outside its cover month;
+           - a tie-in moved in Publication order;
+           - a chapter missing;
+           - `first` on the wrong row;
+           - a live row moved.
+       - **Next:** CI and the tag dry run saying v4. Then stop before the go-live PR, and send John the summary for his one-pass check. On his word, the PRs: Green-Lantern's go-live, Research-Repo's stage 5, and the template's events.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
@@ -525,9 +683,16 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
     - the team line: "Cameo, like the team". A character listed under a team's line takes that line's cameo or no-tag markers; a character listed under another character keeps his own grade.
   - The fixes go in stage 4's copy of appearances.py, with every committed row re-graded and folded into go-live v3. The changed rows go to him before the PRs.
   - "Your fix checks out." The scene label: "Cameo". A plain-text line under a heading passes its cameo or no-tag markers to the lines under it, like a team line; a character's line still passes nothing. If everything passes with exactly that change, open the go-live PR and Research-Repo's stage-4 PR.
+  - Merged Green-Lantern #4 (`40d78ea`, tagged `v3`) and Research-Repo #11: "verify live by hash and confirm the v3 tag".
+- **30 Nov – 3 Dec, stage 5:**
+  - Q1 "T8 template fix"; Q2 "All 66"; Q3 tag only `green-lantern`; Q4 "Latest change wins"; T3 timing "iPhone test first".
+  - Merged Pull-List-template#16 (T8): "Copy it into Green Lantern."
+  - 3 Dec, after the iPhone test: "Park it". No T3 for now; an import version when a second tracker shares issues.
 
 ## Decided, not yet built
-- **T3, cross-tracker progress for shared issues** (John, 14 Nov). It is built at stage 5, in its own template PR, which John approves first, like T1.
+- **T3, cross-tracker progress for shared issues: parked (John, 3 Dec, "Park it").** John's iPhone test showed each Home Screen app keeps its own storage, so the shared-storage design below works only between Safari tabs.
+  - When a second tracker shares issues with Green Lantern, an import version is built instead: one tracker imports another's backup or code and marks the shared issues by `issueId`.
+  - The original decision (John, 14 Nov): built at stage 5, in its own template PR, which John approves first, like T1.
   - "An issue marked read (or skipped) in any of my trackers counts as read in every tracker that has the same issueId."
   - Each tracker writes only its own storage. It reads the others' saved progress on asimkard.github.io and never writes to them.
   - The design is in `PLAN.md`, "T3":
@@ -550,8 +715,8 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 1 | Arc spine | approved (20 Nov); Research-Repo#6 merged (`a43c300`, 21 Nov) |
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
-| 4 | Spectrum spin-offs | **complete (Green Lantern #2, 30 Nov):** 91 rows in 8 sub-eras, no questions; stop before the go-live PR (v3) |
-| 5 | Canonical events, with T3 | — |
+| 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
+| 5 | Canonical events (T3 parked, 3 Dec) | in progress (Green Lantern #2): the 34 rows and the nine events committed (3 Dec); next T9, the status check, v4 |
 | 6 | Pre-2004 landmarks | — |
 | 7 | Elseworlds (ALT) | — |
 | 8 | The look, then the signature skin's deploy | — |

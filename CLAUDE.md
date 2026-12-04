@@ -1,7 +1,7 @@
 # CLAUDE.md — read this before touching anything
 
 This is the **Green Lantern** tracker, built on Pull-List-template v3 (copied at template
-`f7ae723`; template T0 at `9aac63d`; T1 + T2 at `b9a0128`; T7 at `d5c1585`; T6 at `e21c338`). Where the work stands and where the next step begins: `PROGRESS.md`. The approved
+`f7ae723`; template T0 at `9aac63d`; T1 + T2 at `b9a0128`; T7 at `d5c1585`; T6 at `e21c338`; T8 at `3241eb8`; T9 at `9a33acb`). Where the work stands and where the next step begins: `PROGRESS.md`. The approved
 plan: `PLAN.md`.
 
 ## Repo rules (read first, every session)
@@ -204,8 +204,12 @@ a running log of what it did, and a word-for-word archive of the session.
   issue in the reading order by a cited note, keeping its date; it must be in its target's era.
   Publication order sorts a cover month by `date.onsale`, else a cited `date.order`, blanks last,
   and ignores `place` and `seq`. `BUILD-NOTES.md`, "Two orders".
-- **Events state their era** in `dataset.json` (`events: [{id, era}]`); chapters
-  the tracker doesn't have are placed inside that era by date then event order.
+- **Events state their era** in `dataset.json` (`events: [{id, era}]`). A chapter the
+  tracker doesn't have reads right after the event's chapter before it, in that chapter's era
+  (T8; John, 30 Nov); the event's first chapter, when the tracker lacks it, goes in the stated
+  era by its date. Release order is untouched. `BUILD-NOTES.md`, "Event chapters in the event's order".
+  An event's "Complete view adds N" note also heads the arc of its first chapter the tracker has, naming the
+  event (T9; John, 3 Dec; `data.js` `events[].first`). `BUILD-NOTES.md`, "The event note on its first chapter's arc".
 - **An era's own colour** (`eras[].colour`, `#RRGGBB`, optional) is drawn exactly
   as given in Pull (John, 12 Oct), and ignored by every other skin. The build warns,
   never fails, when white text on it is under 4.5:1.

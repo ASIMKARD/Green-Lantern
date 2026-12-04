@@ -204,7 +204,8 @@
   "ChrisCross",
   "Montos",
   "Moritat",
-  "Xermanico"
+  "Xermanico",
+  "Justiniano"
  ],
  "arcs": [
   {
@@ -4991,6 +4992,637 @@
    }
   },
   {
+   "id": "blackest-night-blackest-night-0-prologue",
+   "name": "Blackest Night #0 (prologue)",
+   "era": "blackest-night",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2009",
+   "blurb": "Collected in Green Lantern: Agent Orange (2009).",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "id": "blackest-night-blackest-night",
+   "name": "Blackest Night",
+   "era": "blackest-night",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Barebones",
+   "importance": 5,
+   "year": "2009",
+   "blurb": "Collected in Blackest Night (2010).",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-2",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-3",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-4",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-5",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Oclair Albert"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-6",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Ardian Syaf",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-7",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-8",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-9",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-10",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-11",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Joe Prado",
+     "Scott Clark"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-12",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2010",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Joe Prado",
+     "Scott Clark"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-13",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Ardian Syaf",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-14",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-15",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Scott Clark"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-16",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-17",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-18",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-19",
+   "name": "Brightest Day",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Joe Prado",
+     "Oclair Albert",
+     "Rob Hunter"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-20",
+   "name": "Brightest Day",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-21",
+   "name": "Brightest Day",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-22",
+   "name": "Brightest Day",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "id": "brightest-day-brightest-day-23",
+   "name": "Brightest Day",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "2011",
+   "blurb": "Collected in Brightest Day Omnibus (2014).",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Joe Prado",
+     "Patrick Gleason",
+     "Ardian Syaf",
+     "Scott Clark"
+    ]
+   }
+  },
+  {
    "id": "atrocities",
    "name": "Atrocities",
    "era": "lights-out",
@@ -5090,6 +5722,114 @@
      "Szymon Kudranski"
     ]
    }
+  },
+  {
+   "id": "sinestro-corps-war-tie-ins",
+   "name": "Sinestro Corps War: the tie-ins",
+   "era": "sinestro-corps-war",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "blackest-night-tie-ins",
+   "name": "Blackest Night: the tie-ins",
+   "era": "blackest-night",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "brightest-day-tie-ins",
+   "name": "Brightest Day: the tie-ins",
+   "era": "brightest-day",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "war-of-the-green-lanterns-tie-ins",
+   "name": "War of the Green Lanterns: the tie-ins",
+   "era": "war-of-the-green-lanterns",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "wrath-of-the-first-lantern-tie-ins",
+   "name": "Wrath of the First Lantern: the tie-ins",
+   "era": "new-52",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "rise-of-the-third-army-tie-ins",
+   "name": "Rise of the Third Army: the tie-ins",
+   "era": "new-52",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "lights-out-tie-ins",
+   "name": "Lights Out: the tie-ins",
+   "era": "lights-out",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "godhead-tie-ins",
+   "name": "Godhead: the tie-ins",
+   "era": "lights-out",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
+  },
+  {
+   "id": "uprising-tie-ins",
+   "name": "Uprising: the tie-ins",
+   "era": "lights-out",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "EVENT",
+   "tier": "Everything",
+   "mo": "O",
+   "importance": 1
   }
  ],
  "sources": [
@@ -5115,5 +5855,52 @@
  ],
  "maintenance": [
   "Stage 2 (Green Lantern #1): the core spine, sub-era by sub-era. Each sub-era's rows are committed after John approves its report. Rows come from Research-Repo sessions/2026-11-14-green-lantern/ (stage2.py)."
+ ],
+ "events": [
+  {
+   "id": "sinestro-corps-war",
+   "era": "sinestro-corps-war",
+   "arc": "sinestro-corps-war-tie-ins"
+  },
+  {
+   "id": "blackest-night",
+   "era": "blackest-night",
+   "arc": "blackest-night-tie-ins"
+  },
+  {
+   "id": "brightest-day",
+   "era": "brightest-day",
+   "arc": "brightest-day-tie-ins"
+  },
+  {
+   "id": "war-of-the-green-lanterns",
+   "era": "war-of-the-green-lanterns",
+   "arc": "war-of-the-green-lanterns-tie-ins"
+  },
+  {
+   "id": "wrath-of-the-first-lantern",
+   "era": "new-52",
+   "arc": "wrath-of-the-first-lantern-tie-ins"
+  },
+  {
+   "id": "rise-of-the-third-army",
+   "era": "new-52",
+   "arc": "rise-of-the-third-army-tie-ins"
+  },
+  {
+   "id": "lights-out",
+   "era": "lights-out",
+   "arc": "lights-out-tie-ins"
+  },
+  {
+   "id": "godhead",
+   "era": "lights-out",
+   "arc": "godhead-tie-ins"
+  },
+  {
+   "id": "uprising",
+   "era": "lights-out",
+   "arc": "uprising-tie-ins"
+  }
  ]
 }

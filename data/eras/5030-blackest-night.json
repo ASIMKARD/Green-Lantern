@@ -47,6 +47,102 @@
    "core": true
   },
   {
+   "issueId": "blackest-night-2009-0",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "0",
+   "title": "Blackest Night (2009) #0",
+   "arc": "blackest-night-blackest-night-0-prologue",
+   "date": {
+    "cover": "2009-06",
+    "source": "DC Database, \"Blackest Night Vol 1 0\" (rev 3983318, fetched 2026-11-15): cover date 2009-06",
+    "order": {
+     "date": "2009-05-02",
+     "source": "ComicList for 05/02/2009 (Free Comic Book Day 2009), gocollect.com, cited by John (18 Nov); the DC Database page (rev 3983318) says it came out for Free Comic Book Day 2009 (https://gocollect.com/blog/comiclist-for-05-02-2009-free-comic-book-day-2009); John, 18 Nov"
+    }
+   },
+   "seq": 2,
+   "flags": [
+    "SPECIAL_NUMBERING"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "cameo"
+    }
+   ],
+   "place": {
+    "after": "green-lantern-2005-43",
+    "source": "John, 19 Nov: \"Blackest Night (2009) #0 goes just after Green Lantern (2005) #43, before Blackest Night #1. Its cover date stays June 2009.\" Green Lantern (2005) #43 ends with Black Hand becoming the first Black Lantern; Blackest Night #0 ends with him digging up Batman's skull, where Blackest Night #1 starts; \"Blackest Night Saga (Collected)\" (DC Database, rev 3426516) prints Green Lantern #43, Blackest Night #0, Blackest Night #1."
+   }
+  },
+  {
+   "issueId": "blackest-night-2009-1",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "1",
+   "title": "Blackest Night (2009) #1",
+   "arc": "blackest-night-blackest-night",
+   "date": {
+    "cover": "2009-09",
+    "source": "DC Database, \"Blackest Night Vol 1 1\" (rev 3904727, fetched 2026-11-15): cover date 2009-09",
+    "order": {
+     "date": "2009-07-15",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #1 [Ivan Reis / Oclair Albert Cover]\" (https://www.comics.org/api/issue/645092/?format=json, fetched 2026-11-16): on sale 2009-07-15"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "hal-jordan",
+    "john-stewart",
+    "guy-gardner",
+    "kyle-rayner"
+   ]
+  },
+  {
    "issueId": "blackest-night-tales-of-the-corps-2009-1",
    "series": "Blackest Night: Tales of the Corps",
    "vol": "2009",
@@ -227,6 +323,51 @@
    ]
   },
   {
+   "issueId": "blackest-night-2009-2",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "2",
+   "title": "Blackest Night (2009) #2",
+   "arc": "blackest-night-blackest-night",
+   "date": {
+    "cover": "2009-10",
+    "source": "DC Database, \"Blackest Night Vol 1 2\" (rev 3349532, fetched 2026-11-15): cover date 2009-10",
+    "order": {
+     "date": "2009-08-12",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #2 [Ivan Reis Cover]\" (https://www.comics.org/api/issue/645093/?format=json, fetched 2026-11-16): on sale 2009-08-12"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "hal-jordan",
+    "guy-gardner",
+    "kyle-rayner"
+   ]
+  },
+  {
    "issueId": "green-lantern-2005-45",
    "series": "Green Lantern",
    "vol": "2005",
@@ -306,6 +447,49 @@
      "who": "star-sapphires",
      "grade": "minor"
     }
+   ]
+  },
+  {
+   "issueId": "blackest-night-2009-3",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "3",
+   "title": "Blackest Night (2009) #3",
+   "arc": "blackest-night-blackest-night",
+   "date": {
+    "cover": "2009-11",
+    "source": "DC Database, \"Blackest Night Vol 1 3\" (rev 3991388, fetched 2026-11-15): cover date 2009-11",
+    "order": {
+     "date": "2009-09-16",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #3 [Ivan Reis / Oclair Albert Cover]\" (https://www.comics.org/api/issue/645094/?format=json, fetched 2026-11-16): on sale 2009-09-16"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "major"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "hal-jordan"
    ]
   },
   {
@@ -398,6 +582,38 @@
      "grade": "minor"
     }
    ]
+  },
+  {
+   "issueId": "blackest-night-2009-4",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "4",
+   "title": "Blackest Night (2009) #4",
+   "arc": "blackest-night-blackest-night",
+   "date": {
+    "cover": "2009-12",
+    "source": "DC Database, \"Blackest Night Vol 1 4\" (rev 3351080, fetched 2026-11-15): cover date 2009-12",
+    "order": {
+     "date": "2009-10-28",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #4 [Ivan Reis Cover]\" (https://www.comics.org/api/issue/645095/?format=json, fetched 2026-11-16): on sale 2009-10-28"
+    }
+   },
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   },
+   "presence": [
+    {
+     "who": "green-arrow",
+     "grade": "minor"
+    }
+   ],
+   "core": true
   },
   {
    "issueId": "green-lantern-2005-47",
@@ -530,6 +746,53 @@
    ]
   },
   {
+   "issueId": "blackest-night-2009-5",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "5",
+   "title": "Blackest Night (2009) #5",
+   "arc": "blackest-night-blackest-night",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Blackest Night Vol 1 5\" (rev 3634790, fetched 2026-11-15): cover date 2010-01",
+    "order": {
+     "date": "2009-11-25",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #5 [Ivan Reis / Oclair Albert Cover]\" (https://www.comics.org/api/issue/645096/?format=json, fetched 2026-11-16): on sale 2009-11-25"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "minor"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "major"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "major"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "hal-jordan"
+   ]
+  },
+  {
    "issueId": "green-lantern-corps-2006-43",
    "series": "Green Lantern Corps",
    "vol": "2006",
@@ -606,6 +869,50 @@
      "who": "green-arrow",
      "grade": "minor"
     }
+   ]
+  },
+  {
+   "issueId": "blackest-night-2009-6",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "6",
+   "title": "Blackest Night (2009) #6",
+   "arc": "blackest-night-blackest-night",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Blackest Night Vol 1 6\" (rev 3634791, fetched 2026-11-15): cover date 2010-02",
+    "order": {
+     "date": "2009-12-30",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #6 [Ivan Reis Cover]\" (https://www.comics.org/api/issue/645097/?format=json, fetched 2026-11-16): on sale 2009-12-30"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "minor"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "hal-jordan",
+    "john-stewart"
    ]
   },
   {
@@ -793,6 +1100,68 @@
    ]
   },
   {
+   "issueId": "blackest-night-2009-7",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "7",
+   "title": "Blackest Night (2009) #7",
+   "arc": "blackest-night-blackest-night",
+   "date": {
+    "cover": "2010-04",
+    "source": "DC Database, \"Blackest Night Vol 1 7\" (rev 3696484, fetched 2026-11-15): cover date 2010-04",
+    "order": {
+     "date": "2010-02-24",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #7 [Ivan Reis / Oclair Albert Cover]\" (https://www.comics.org/api/issue/645098/?format=json, fetched 2026-11-16): on sale 2010-02-24"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "major"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "minor"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "major"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "major"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "hal-jordan",
+    "john-stewart",
+    "guy-gardner",
+    "kyle-rayner"
+   ]
+  },
+  {
    "issueId": "green-lantern-corps-2006-46",
    "series": "Green Lantern Corps",
    "vol": "2006",
@@ -885,6 +1254,68 @@
    "coreFor": [
     "hal-jordan",
     "john-stewart"
+   ]
+  },
+  {
+   "issueId": "blackest-night-2009-8",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "8",
+   "title": "Blackest Night (2009) #8",
+   "arc": "blackest-night-blackest-night",
+   "date": {
+    "cover": "2010-05",
+    "source": "DC Database, \"Blackest Night Vol 1 8\" (rev 3634793, fetched 2026-11-15): cover date 2010-05",
+    "order": {
+     "date": "2010-03-31",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #8 [Ivan Reis / Oclair Albert Cover]\" (https://www.comics.org/api/issue/645099/?format=json, fetched 2026-11-16): on sale 2010-03-31"
+    }
+   },
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "kyle-rayner",
+     "grade": "minor"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "minor"
+    },
+    {
+     "who": "indigo-tribe",
+     "grade": "minor"
+    },
+    {
+     "who": "star-sapphires",
+     "grade": "minor"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "hal-jordan",
+    "john-stewart",
+    "guy-gardner",
+    "kyle-rayner"
    ]
   }
  ]
