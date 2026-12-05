@@ -625,6 +625,17 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - rows against pages 20/20; presence 47 tags, 0 failures;
        - 8 collections; one, Green Lantern/Green Arrow Vol. 2, lists its book series by series, so it gives no interleaved order.
      - **The build:** v6 (`de1c142c875d`), 865 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **The Corps and Emerald Dawn (4800), committed on a clean report:**
+     - **The rows:** 16 landmarks.
+       - Alan Moore's three stories: "Mogo Doesn't Socialize" (Green Lantern (1960) #188, story 2), "Tygers" (Tales of the Green Lantern Corps (1981) Annual #2, story 4) and "In Blackest Night" (Annual #3);
+       - Emerald Dawn #1–6 and Emerald Dawn II #1–6;
+       - Ganthet's Tale.
+     - **The checks:**
+       - the order follows the rule, and the independent pass gives 41 checked, 0 mismatches;
+       - the live rows keep their order;
+       - rows against pages 16/16; presence 66 tags, 0 failures;
+       - the 6 collections all print them in our order.
+     - **The build:** v7 (`9e5195dc2daa`), 881 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
    - **Saved for John** (it holds back the last sub-era, Emerald Twilight to the Spectre): Emerald Knights #99. The DC Database's page for the trade lists Green Lantern (1990) #99 too, and so does #99's own page.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).

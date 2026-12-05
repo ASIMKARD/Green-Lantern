@@ -22,6 +22,11 @@
    "rank": 4700
   },
   {
+   "id": "corps-and-emerald-dawn",
+   "name": "The Corps and Emerald Dawn",
+   "rank": 4800
+  },
+  {
    "id": "rebirth",
    "name": "Rebirth",
    "rank": 5000
@@ -94,7 +99,8 @@
    "label": "1959–2004",
    "eras": [
     "silver-age",
-    "hard-traveling-heroes"
+    "hard-traveling-heroes",
+    "corps-and-emerald-dawn"
    ]
   },
   {
@@ -337,6 +343,145 @@
     ],
     "artists": [
      "Joe Staton"
+    ]
+   }
+  },
+  {
+   "id": "landmark-mogo-doesnt-socialize",
+   "name": "Mogo Doesn't Socialize",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "1985",
+   "blurb": "Alan Moore and Dave Gibbons's Mogo, the backup in Green Lantern #188. Collected in Across the Universe: The DC Universe Stories of Alan Moore (2003).",
+   "credits": {
+    "writers": [
+     "Alan Moore"
+    ],
+    "artists": [
+     "Dave Gibbons"
+    ]
+   }
+  },
+  {
+   "id": "landmark-tygers",
+   "name": "Tygers",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Corps"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "1986",
+   "blurb": "Alan Moore and Kevin O'Neill's Tygers: Abin Sur and the prophecy of the Blackest Night. Collected in Across the Universe: The DC Universe Stories of Alan Moore (2003).",
+   "credits": {
+    "writers": [
+     "Alan Moore"
+    ],
+    "artists": [
+     "Kevin O'Neill"
+    ]
+   }
+  },
+  {
+   "id": "landmark-in-blackest-night",
+   "name": "In Blackest Night",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Corps"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "1987",
+   "blurb": "Alan Moore's In Blackest Night: a Lantern for a sector without light. Collected in Across the Universe: The DC Universe Stories of Alan Moore (2003).",
+   "credits": {
+    "writers": [
+     "Alan Moore"
+    ],
+    "artists": [
+     "Bill Willingham"
+    ]
+   }
+  },
+  {
+   "id": "landmark-emerald-dawn",
+   "name": "Emerald Dawn",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "1989",
+   "blurb": "Hal Jordan's origin after Crisis on Infinite Earths. Collected in Green Lantern: Emerald Dawn (1991).",
+   "credits": {
+    "writers": [
+     "Jim Owsley",
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright",
+     "Keith Giffen",
+     "Romeo Tanghal"
+    ]
+   }
+  },
+  {
+   "id": "landmark-emerald-dawn-ii",
+   "name": "Emerald Dawn II",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1991",
+   "blurb": "Hal Jordan trains under Sinestro. Collected in Green Lantern: Emerald Dawn II (2003).",
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright",
+     "Keith Giffen"
+    ]
+   }
+  },
+  {
+   "id": "landmark-ganthets-tale",
+   "name": "Ganthet's Tale",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1992",
+   "blurb": "The Guardians of the Universe, by Larry Niven and John Byrne.",
+   "credits": {
+    "writers": [
+     "Larry Niven",
+     "John Byrne"
+    ],
+    "artists": [
+     "John Byrne"
     ]
    }
   },
@@ -5967,6 +6112,7 @@
  "sources": [
   "data/eras/4600-silver-age.json",
   "data/eras/4700-hard-traveling-heroes.json",
+  "data/eras/4800-corps-and-emerald-dawn.json",
   "data/eras/5000-rebirth.json",
   "data/eras/5010-sinestro-corps-war.json",
   "data/eras/5020-secret-origin.json",
