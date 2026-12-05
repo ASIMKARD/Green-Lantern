@@ -663,6 +663,15 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - rows against pages 14/14; presence 100 tags, 0 failures;
        - 6 collections; the Emerald Knights page lists the book series by series.
      - **The build:** v8 (`06e6de4ff573`), 895 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **The status check (5 Dec), nothing new** (Research-Repo `status_check6.py`): all 55 landmark pages are at their cited revisions; no Green Lantern (2023) #42, Green Lantern Corps (2025) #23, Lanterns or Training Day.
+   - **Go-live is v5:** rebuilt against `main`'s `data.js` (v4). Only the version changes from v8: build `06e6de4ff573`, 895 rows, 55 of them landmarks and the second gap note.
+     - `--check` is fresh, the gate gives 0 warnings, and harness 1893 and layout 508 have 0 failed.
+     - **The independent passes** (Research-Repo `3ccef79`):
+       - the tracker's 712 rows (`verify_order5.py --tracker-only --modern-only`): 0 mismatches;
+       - the 55 landmarks (`verify_order6.py`): 0 mismatches;
+       - the 304 event chapters (`verify_events5.py`): 0 problems, with the live v4 rows (838) in their order. Its 8 put-back bugs were all caught again.
+     - **The stage report** for John's one-pass check: Research-Repo `change-report-stage6.md`.
+     - **Next:** CI and the tag dry run saying v5. Then stop before the go-live PR. On John's word, the PRs: Green-Lantern's go-live and Research-Repo's stage 6.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
 ## Decisions (John)
@@ -802,6 +811,6 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
-| 6 | Pre-2004 landmarks | — |
+| 6 | Pre-2004 landmarks | built and checked (5 Dec): 55 landmarks in 4 sub-eras; go-live v5 waits for John's one-pass check |
 | 7 | Elseworlds (ALT) | — |
 | 8 | The look, then the signature skin's deploy | — |
