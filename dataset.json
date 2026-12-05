@@ -27,6 +27,11 @@
    "rank": 4800
   },
   {
+   "id": "emerald-twilight",
+   "name": "Emerald Twilight to the Spectre",
+   "rank": 4900
+  },
+  {
    "id": "rebirth",
    "name": "Rebirth",
    "rank": 5000
@@ -100,7 +105,8 @@
    "eras": [
     "silver-age",
     "hard-traveling-heroes",
-    "corps-and-emerald-dawn"
+    "corps-and-emerald-dawn",
+    "emerald-twilight"
    ]
   },
   {
@@ -482,6 +488,125 @@
     ],
     "artists": [
      "John Byrne"
+    ]
+   }
+  },
+  {
+   "id": "landmark-emerald-twilight",
+   "name": "Emerald Twilight",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "M",
+   "tier": "Barebones",
+   "importance": 5,
+   "year": "1994",
+   "blurb": "Hal Jordan's fall; Kyle Rayner's first appearance in #48. Collected in Green Lantern: Emerald Twilight (1994).",
+   "credits": {
+    "writers": [
+     "Ron Marz"
+    ],
+    "artists": [
+     "Bill Willingham",
+     "Fred Haynes",
+     "Darryl Banks"
+    ]
+   }
+  },
+  {
+   "id": "landmark-kyle-rayners-first-issue",
+   "name": "Kyle Rayner's first issue as Green Lantern",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1994",
+   "blurb": "Kyle Rayner as Green Lantern. Collected in Green Lantern: A New Dawn (1998).",
+   "credits": {
+    "writers": [
+     "Ron Marz"
+    ],
+    "artists": [
+     "Darryl Banks"
+    ]
+   }
+  },
+  {
+   "id": "landmark-the-final-night",
+   "name": "The Final Night",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1996",
+   "blurb": "Hal Jordan's sacrifice. Collected in The Final Night (1996).",
+   "credits": {
+    "writers": [
+     "Karl Kesel"
+    ],
+    "artists": [
+     "Stuart Immonen"
+    ]
+   }
+  },
+  {
+   "id": "landmark-emerald-knights",
+   "name": "Emerald Knights",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1998",
+   "blurb": "Kyle Rayner and a young Hal Jordan from the past. Collected in Green Lantern: Emerald Knights (1998).",
+   "credits": {
+    "writers": [
+     "Ron Marz",
+     "Chuck Dixon"
+    ],
+    "artists": [
+     "Darryl Banks",
+     "Jeff Johnson",
+     "Paul Pelletier",
+     "Anthony Williams",
+     "Doug Braithwaite",
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "id": "landmark-day-of-judgment",
+   "name": "Day of Judgment",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1999",
+   "blurb": "Hal Jordan becomes the Spectre.",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Matthew Smith",
+     "Christopher Jones"
     ]
    }
   },
@@ -6113,6 +6238,7 @@
   "data/eras/4600-silver-age.json",
   "data/eras/4700-hard-traveling-heroes.json",
   "data/eras/4800-corps-and-emerald-dawn.json",
+  "data/eras/4900-emerald-twilight.json",
   "data/eras/5000-rebirth.json",
   "data/eras/5010-sinestro-corps-war.json",
   "data/eras/5020-secret-origin.json",

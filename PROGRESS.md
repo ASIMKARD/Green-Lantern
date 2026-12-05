@@ -636,8 +636,33 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - rows against pages 16/16; presence 66 tags, 0 failures;
        - the 6 collections all print them in our order.
      - **The build:** v7 (`9e5195dc2daa`), 881 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
-   - **Saved for John** (it holds back the last sub-era, Emerald Twilight to the Spectre): Emerald Knights #99. The DC Database's page for the trade lists Green Lantern (1990) #99 too, and so does #99's own page.
-       - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
+   - **John's answers and fixes (5 Dec):**
+     - **#99, "Keep as decided":** Emerald Knights stays #100–106 and Green Arrow #136. #99 ("Future Shock Part 2") is left out: the trade reprints only its last two pages.
+     - **Picks, "All GL #2 offered":**
+       - Hal: The Flash #226, Green Lantern (1990) #100, Day of Judgment #5;
+       - Kyle: #51, #100, The Final Night #4;
+       - Guy: The Final Night #4.
+       #226's pick is the one change to a row already committed (Hard-Traveling Heroes).
+     - **Two tagging bugs, fixed in `appearances6.py`** (stage 6's copy of the tagging script; earlier stages' files stay as they are):
+       1. A bracketed identity link right after a codename counts for that identity: The Final Night #4's "{{a|Parallax}} (Hal Jordan)".
+       2. "Main Characters" is a heading like "Featured Characters": Green Lantern (1990) #102.
+       Both are in PLAN.md §1's rule.
+     - **The re-grade:**
+       - the 712 live rows (`regrade4.py --expect=none`) give 0 tag and 0 pick changes;
+       - the 55 landmarks (`regrade6.py`) give exactly the three tags John named: The Final Night #4 Hal major; #102 Hal major and Kyle major.
+       - Each fix was proved by putting the bug back (`tagging6_bugback.py`): each case caught, and the fixed rule passes again.
+     - **Proposed, not added:** Hal's pick on The Final Night #4, his sacrifice.
+   - **Emerald Twilight to the Spectre (4900), committed on a clean report:**
+     - **The rows:** 14 landmarks.
+       - Emerald Twilight #48–50: ★, Mandatory, Barebones. Hal's picks on all three; Kyle's on #48 and #50.
+       - Green Lantern (1990) #51, The Final Night #4, Emerald Knights (#100–106 and Green Arrow #136), Day of Judgment #5.
+     - **The checks:**
+       - the order follows the rule, and the independent pass gives 55 checked, 0 mismatches;
+       - Green Arrow #136 reads before #104 by both pages' notes;
+       - the live rows keep their order;
+       - rows against pages 14/14; presence 100 tags, 0 failures;
+       - 6 collections; the Emerald Knights page lists the book series by series.
+     - **The build:** v8 (`06e6de4ff573`), 895 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
 ## Decisions (John)

@@ -586,7 +586,10 @@
      "grade": "major"
     }
    ],
-   "core": true
+   "core": true,
+   "coreFor": [
+    "hal-jordan"
+   ]
   },
   {
    "issueId": "tales-of-the-green-lantern-corps-1981-1",
