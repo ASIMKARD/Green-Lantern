@@ -6,11 +6,16 @@
   "wordmark": "Green Lantern",
   "title": "Green Lantern — Reading Order",
   "strapline": "From Green Lantern: Rebirth (2004) on",
-  "span": "2004–2027",
+  "span": "1959–2027",
   "theme": "#0B5D33",
   "strictCredits": true
  },
  "eras": [
+  {
+   "id": "silver-age",
+   "name": "The Silver Age",
+   "rank": 4600
+  },
   {
    "id": "rebirth",
    "name": "Rebirth",
@@ -79,6 +84,14 @@
  ],
  "periods": [
   {
+   "id": "landmarks",
+   "name": "Landmarks",
+   "label": "1959–2004",
+   "eras": [
+    "silver-age"
+   ]
+  },
+  {
    "id": "johns",
    "name": "The Johns era",
    "label": "2004–2013",
@@ -146,7 +159,8 @@
   "SOLO",
   "MINI",
   "SPIN-OFF",
-  "EVENT"
+  "EVENT",
+  "LANDMARK"
  ],
  "tiers": [
   "Barebones",
@@ -208,6 +222,72 @@
   "Justiniano"
  ],
  "arcs": [
+  {
+   "id": "landmark-hal-jordans-debut",
+   "name": "Hal Jordan's debut",
+   "era": "silver-age",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "1959",
+   "blurb": "Hal Jordan becomes Green Lantern: the Silver Age Green Lantern's first appearances (Showcase #22, 1959). Collected in The Green Lantern Archives Vol. 1 (1993).",
+   "credits": {
+    "writers": [
+     "John Broome"
+    ],
+    "artists": [
+     "Gil Kane"
+    ]
+   }
+  },
+  {
+   "id": "landmark-sinestros-debut",
+   "name": "Sinestro's debut",
+   "era": "silver-age",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "1961",
+   "blurb": "Sinestro's first appearance. Collected in The Green Lantern Archives Vol. 2 (2000).",
+   "credits": {
+    "writers": [
+     "John Broome"
+    ],
+    "artists": [
+     "Gil Kane"
+    ]
+   }
+  },
+  {
+   "id": "landmark-guy-gardners-debut",
+   "name": "Guy Gardner's debut",
+   "era": "silver-age",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "1968",
+   "blurb": "Guy Gardner's first appearance. Collected in Green Lantern: A Celebration of 75 Years (2015).",
+   "credits": {
+    "writers": [
+     "John Broome"
+    ],
+    "artists": [
+     "Gil Kane"
+    ]
+   }
+  },
   {
    "id": "green-lantern-rebirth-rebirth",
    "name": "Rebirth",
@@ -5833,6 +5913,7 @@
   }
  ],
  "sources": [
+  "data/eras/4600-silver-age.json",
   "data/eras/5000-rebirth.json",
   "data/eras/5010-sinestro-corps-war.json",
   "data/eras/5020-secret-origin.json",

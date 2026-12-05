@@ -592,7 +592,30 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - **The PR:** John asked for the template's events PR. ASIMKARD/Pull-List-template#18 (`575259d`) puts the nine event files, byte for byte, in the template's `events/`. CI was green.
        - **The merge:** John merged it as `42883f2`.
        - **The hashes:** each master's sha256 on template `main` equals this repo's file on `main`, and starts with the hash this build carries: 9 of 9 (Research-Repo `event-masters-hashes-2026-12-04.tsv`).
-     - **Stage 6's plan** (Research-Repo `stage6-plan.md`, a draft) goes to John. Nothing in stage 6 starts before he approves it.
+     - **Stage 6's plan** (Research-Repo `stage6-plan.md`) went to John on 4 Dec.
+6. **Stage 6, the pre-2004 landmarks (Green Lantern #2).**
+   - **John approved it (5 Dec), with these decisions** (Research-Repo `stage6-decisions.json`). The total is 55 rows in 16 arcs:
+     - **Hard-Traveling Heroes, "As collected":** 17 rows. Green Lantern (1960) #76–87 and #89, plus the backups in The Flash #217–219 and #226.
+     - **The bridges, all three:** Green Lantern (1990) #51, The Final Night #4 and Day of Judgment #5.
+     - **Emerald Knights, "As collected":** #100–106 and Green Arrow (1988) #136.
+     - **Q3–Q6, as recommended:** Secret Files left out; LANDMARK in Pull's fallback grey; one "Landmarks, 1959–2004" band; the "landmarks only" gap note.
+     - **Picks:** extra per-Lantern picks for the new issues are proposed in the report, not added.
+   - **The pipeline** (Research-Repo `43fb463`):
+     - `appearances6.py`: presence by stage 4's rule, with a backup graded on its own story;
+     - `stage6_gcd.py`: release dates, all 22 found;
+     - `stage6_collections.py`: the collections, 39 named;
+     - `stage6.py`: the rows from their pages, built and read back;
+     - `verify_order6.py`: the independent pass;
+     - `report_stage6.py`: the reports.
+   - **The Silver Age (4600), committed on a clean report:**
+     - **The rows:** the gap note "Landmarks only, 1959–2004"; Showcase (1956) #22–24, with Hal's pick on #22; Green Lantern (1960) #7; and #59, with Guy's pick.
+     - **The checks:**
+       - the order follows the rule, and the independent pass gives 5 checked, 0 mismatches;
+       - the live rows keep their order, and no committed file changed;
+       - rows against pages 5/5; presence 6 tags, 0 failures;
+       - the 5 collections all print them in our order.
+     - **The build:** v5 (`b28589d04a37`), 845 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **Saved for John** (it holds back the last sub-era, Emerald Twilight to the Spectre): Emerald Knights #99. The DC Database's page for the trade lists Green Lantern (1990) #99 too, and so does #99's own page.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
