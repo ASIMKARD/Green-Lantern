@@ -615,6 +615,16 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - rows against pages 5/5; presence 6 tags, 0 failures;
        - the 5 collections all print them in our order.
      - **The build:** v5 (`b28589d04a37`), 845 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **Hard-Traveling Heroes (4700), committed on a clean report:**
+     - **The rows:** 20 landmarks.
+       - Green Lantern (1960) #76–87 and #89, then the backups in The Flash #217–219 and #226: ★, Mandatory, Barebones, with John Stewart's pick on #87.
+       - Tales of the Green Lantern Corps (1981) #1–3.
+     - **The checks:**
+       - the order follows the rule, and the independent pass gives 25 checked, 0 mismatches;
+       - the live rows keep their order;
+       - rows against pages 20/20; presence 47 tags, 0 failures;
+       - 8 collections; one, Green Lantern/Green Arrow Vol. 2, lists its book series by series, so it gives no interleaved order.
+     - **The build:** v6 (`de1c142c875d`), 865 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
    - **Saved for John** (it holds back the last sub-era, Emerald Twilight to the Spectre): Emerald Knights #99. The DC Database's page for the trade lists Green Lantern (1990) #99 too, and so does #99's own page.
        - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).

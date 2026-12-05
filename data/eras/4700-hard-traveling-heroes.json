@@ -1,0 +1,691 @@
+{
+ "$schema": "../../schema/era-file.schema.json",
+ "era": "hard-traveling-heroes",
+ "rows": [
+  {
+   "issueId": "green-lantern-1960-76",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "76",
+   "title": "Green Lantern (1960) #76",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1970-04",
+    "source": "DC Database, \"Green Lantern Vol 2 76\" (rev 4007307, fetched 2026-12-04): cover date 1970-04",
+    "order": {
+     "date": "1970-02-19",
+     "source": "Grand Comics Database, \"Green Lantern (1960 series) #76\" (https://www.comics.org/api/issue/23384/?format=json, fetched 2026-12-05): on sale 1970-02-19"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-1960-77",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "77",
+   "title": "Green Lantern (1960) #77",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1970-06",
+    "source": "DC Database, \"Green Lantern Vol 2 77\" (rev 4007360, fetched 2026-12-04): cover date 1970-06",
+    "order": {
+     "date": "1970-04-09",
+     "source": "Grand Comics Database, \"Green Lantern (1960 series) #77\" (https://www.comics.org/api/issue/23504/?format=json, fetched 2026-12-05): on sale 1970-04-09"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-1960-78",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "78",
+   "title": "Green Lantern (1960) #78",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1970-07",
+    "source": "DC Database, \"Green Lantern Vol 2 78\" (rev 4007405, fetched 2026-12-04): cover date 1970-07",
+    "order": {
+     "date": "1970-05-26",
+     "source": "Grand Comics Database, \"Green Lantern (1960 series) #78\" (https://www.comics.org/api/issue/23564/?format=json, fetched 2026-12-05): on sale 1970-05-26"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-1960-79",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "79",
+   "title": "Green Lantern (1960) #79",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1970-09",
+    "source": "DC Database, \"Green Lantern Vol 2 79\" (rev 4007409, fetched 2026-12-04): cover date 1970-09",
+    "order": {
+     "date": "1970-07-14",
+     "source": "Grand Comics Database, \"Green Lantern (1960 series) #79\" (https://www.comics.org/api/issue/23693/?format=json, fetched 2026-12-05): on sale 1970-07-14"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-1960-80",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "80",
+   "title": "Green Lantern (1960) #80",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1970-10",
+    "source": "DC Database, \"Green Lantern Vol 2 80\" (rev 4007414, fetched 2026-12-04): cover date 1970-10",
+    "order": {
+     "date": "1970-08-25",
+     "source": "Grand Comics Database, \"Green Lantern (1960 series) #80\" (https://www.comics.org/api/issue/23756/?format=json, fetched 2026-12-05): on sale 1970-08-25"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-1960-81",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "81",
+   "title": "Green Lantern (1960) #81",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1970-12",
+    "source": "DC Database, \"Green Lantern Vol 2 81\" (rev 3993092, fetched 2026-12-04): cover date 1970-12",
+    "order": {
+     "date": "1970-10-15",
+     "source": "Grand Comics Database, \"Green Lantern (1960 series) #81\" (https://www.comics.org/api/issue/23878/?format=json, fetched 2026-12-05): on sale 1970-10-15"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-1960-82",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "82",
+   "title": "Green Lantern (1960) #82",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1971-03",
+    "onsale": "1970-12-24",
+    "source": "DC Database, \"Green Lantern Vol 2 82\" (rev 3993093, fetched 2026-12-04): cover date 1971-03"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-1960-83",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "83",
+   "title": "Green Lantern (1960) #83",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1971-05",
+    "onsale": "1971-02-23",
+    "source": "DC Database, \"Green Lantern Vol 2 83\" (rev 3952642, fetched 2026-12-04): cover date 1971-05"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-1960-84",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "84",
+   "title": "Green Lantern (1960) #84",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1971-07",
+    "onsale": "1971-04-27",
+    "source": "DC Database, \"Green Lantern Vol 2 84\" (rev 3952709, fetched 2026-12-04): cover date 1971-07"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-1960-85",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "85",
+   "title": "Green Lantern (1960) #85",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1971-09",
+    "onsale": "1971-06-24",
+    "source": "DC Database, \"Green Lantern Vol 2 85\" (rev 3952739, fetched 2026-12-04): cover date 1971-09"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-1960-86",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "86",
+   "title": "Green Lantern (1960) #86",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1971-11",
+    "onsale": "1971-08-24",
+    "source": "DC Database, \"Green Lantern Vol 2 86\" (rev 3952828, fetched 2026-12-04): cover date 1971-11"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-1960-87",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "87",
+   "title": "Green Lantern (1960) #87",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1972-01",
+    "onsale": "1971-10-28",
+    "source": "DC Database, \"Green Lantern Vol 2 87\" (rev 3952970, fetched 2026-12-04): cover date 1972-01"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true,
+   "coreFor": [
+    "john-stewart"
+   ]
+  },
+  {
+   "issueId": "green-lantern-1960-89",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "89",
+   "title": "Green Lantern (1960) #89",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1972-05",
+    "onsale": "1972-02-22",
+    "source": "DC Database, \"Green Lantern Vol 2 89\" (rev 3953612, fetched 2026-12-04): cover date 1972-05"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "the-flash-1959-217",
+   "series": "The Flash",
+   "vol": "1959",
+   "num": "217",
+   "title": "The Flash (1959) #217",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1972-09",
+    "onsale": "1972-06-13",
+    "source": "DC Database, \"The Flash Vol 1 217\" (rev 3953840, fetched 2026-12-04): cover date 1972-09"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "the-flash-1959-218",
+   "series": "The Flash",
+   "vol": "1959",
+   "num": "218",
+   "title": "The Flash (1959) #218",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1972-11",
+    "onsale": "1972-08-15",
+    "source": "DC Database, \"The Flash Vol 1 218\" (rev 3953942, fetched 2026-12-04): cover date 1972-11"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "the-flash-1959-219",
+   "series": "The Flash",
+   "vol": "1959",
+   "num": "219",
+   "title": "The Flash (1959) #219",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1973-01",
+    "onsale": "1972-10-17",
+    "source": "DC Database, \"The Flash Vol 1 219\" (rev 3969175, fetched 2026-12-04): cover date 1973-01"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "the-flash-1959-226",
+   "series": "The Flash",
+   "vol": "1959",
+   "num": "226",
+   "title": "The Flash (1959) #226",
+   "arc": "landmark-hard-traveling-heroes",
+   "date": {
+    "cover": "1974-04",
+    "onsale": "1973-12-26",
+    "source": "DC Database, \"The Flash Vol 1 226\" (rev 3968051, fetched 2026-12-04): cover date 1974-04"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Dick Giordano"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ],
+   "core": true
+  },
+  {
+   "issueId": "tales-of-the-green-lantern-corps-1981-1",
+   "series": "Tales of the Green Lantern Corps",
+   "vol": "1981",
+   "num": "1",
+   "title": "Tales of the Green Lantern Corps (1981) #1",
+   "arc": "landmark-tales-of-the-green-lantern-corps",
+   "date": {
+    "cover": "1981-05",
+    "onsale": "1981-02-05",
+    "source": "DC Database, \"Tales of the Green Lantern Corps Vol 1 1\" (rev 3934458, fetched 2026-12-04): cover date 1981-05"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Mike W. Barr",
+     "Len Wein"
+    ],
+    "artists": [
+     "Joe Staton"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "green-arrow",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
+   "issueId": "tales-of-the-green-lantern-corps-1981-2",
+   "series": "Tales of the Green Lantern Corps",
+   "vol": "1981",
+   "num": "2",
+   "title": "Tales of the Green Lantern Corps (1981) #2",
+   "arc": "landmark-tales-of-the-green-lantern-corps",
+   "date": {
+    "cover": "1981-06",
+    "onsale": "1981-03-05",
+    "source": "DC Database, \"Tales of the Green Lantern Corps Vol 1 2\" (rev 3934734, fetched 2026-12-04): cover date 1981-06"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Mike W. Barr",
+     "Len Wein"
+    ],
+    "artists": [
+     "Joe Staton"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "tales-of-the-green-lantern-corps-1981-3",
+   "series": "Tales of the Green Lantern Corps",
+   "vol": "1981",
+   "num": "3",
+   "title": "Tales of the Green Lantern Corps (1981) #3",
+   "arc": "landmark-tales-of-the-green-lantern-corps",
+   "date": {
+    "cover": "1981-07",
+    "onsale": "1981-04-09",
+    "source": "DC Database, \"Tales of the Green Lantern Corps Vol 1 3\" (rev 3935726, fetched 2026-12-04): cover date 1981-07"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Mike W. Barr",
+     "Len Wein"
+    ],
+    "artists": [
+     "Joe Staton"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "john-stewart",
+     "grade": "minor"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ]
+  }
+ ]
+}

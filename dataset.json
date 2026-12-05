@@ -17,6 +17,11 @@
    "rank": 4600
   },
   {
+   "id": "hard-traveling-heroes",
+   "name": "Hard-Traveling Heroes",
+   "rank": 4700
+  },
+  {
    "id": "rebirth",
    "name": "Rebirth",
    "rank": 5000
@@ -88,7 +93,8 @@
    "name": "Landmarks",
    "label": "1959–2004",
    "eras": [
-    "silver-age"
+    "silver-age",
+    "hard-traveling-heroes"
    ]
   },
   {
@@ -285,6 +291,52 @@
     ],
     "artists": [
      "Gil Kane"
+    ]
+   }
+  },
+  {
+   "id": "landmark-hard-traveling-heroes",
+   "name": "Hard-Traveling Heroes",
+   "era": "hard-traveling-heroes",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "M",
+   "tier": "Barebones",
+   "importance": 5,
+   "year": "1970",
+   "blurb": "Dennis O'Neil and Neal Adams's Green Lantern/Green Arrow, ending in The Flash's backups; John Stewart's first appearance in #87. Collected in Green Lantern/Green Arrow (2012).",
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams",
+     "Dick Giordano"
+    ]
+   }
+  },
+  {
+   "id": "landmark-tales-of-the-green-lantern-corps",
+   "name": "Tales of the Green Lantern Corps",
+   "era": "hard-traveling-heroes",
+   "strands": [
+    "Corps"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1981",
+   "blurb": "The first Green Lantern Corps miniseries.",
+   "credits": {
+    "writers": [
+     "Mike W. Barr",
+     "Len Wein"
+    ],
+    "artists": [
+     "Joe Staton"
     ]
    }
   },
@@ -5914,6 +5966,7 @@
  ],
  "sources": [
   "data/eras/4600-silver-age.json",
+  "data/eras/4700-hard-traveling-heroes.json",
   "data/eras/5000-rebirth.json",
   "data/eras/5010-sinestro-corps-war.json",
   "data/eras/5020-secret-origin.json",
