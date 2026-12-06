@@ -671,7 +671,21 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - the 55 landmarks (`verify_order6.py`): 0 mismatches;
        - the 304 event chapters (`verify_events5.py`): 0 problems, with the live v4 rows (838) in their order. Its 8 put-back bugs were all caught again.
      - **The stage report** for John's one-pass check: Research-Repo `change-report-stage6.md`.
-     - **Next:** CI and the tag dry run saying v5. Then stop before the go-live PR. On John's word, the PRs: Green-Lantern's go-live and Research-Repo's stage 6.
+     - **John's one-pass check (5 Dec):** "I've checked 3cfcd5e and stage 6 is clean." He added Hal's pick on The Final Night #4 ("Yes, add it").
+       - Go-live v5 was rebuilt against `main`'s v4: build `93b2aa0da8c8`, head `f2cd43b`.
+       - The only change from `3cfcd5e` is that pick and the generated files.
+       - Every check was rerun: harness 1893 and layout 508, 0 failed; the independent passes 712/0, 55/0, and 304 event chapters with 0 problems; CI green.
+   - **Live: v5 (6 Dec).**
+     - **The PRs:** ASIMKARD/Green-Lantern#6 (go-live v5) and ASIMKARD/Research-Repo#13 (stage 6's research).
+     - **The merge:** John merged ASIMKARD/Green-Lantern#6 as `8a2e424`.
+       - Its tree is the reviewed head `f2cd43b`.
+       - The `v5` tag points at the merge commit ("Readable version v5 (build 93b2aa0da8c8)").
+       - The Pages deployment, the version tag and CI all succeeded.
+     - **Verified live by hash** (Research-Repo `live-verify-2026-12-06-v5.tsv`, `004453c`): 261 of 263 files are identical.
+       - The live `data.js` is version 5, build `93b2aa0da8c8`, with 895 rows, 17 eras, 9 events and 55 landmarks. Essential view has 768 issues; Complete view, 893.
+       - The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
+     - **Research-Repo:** John merged #13 (stage 6's research) as `0fc71af`.
+   - **Next: stage 7, Elseworlds (ALT)** (PLAN.md). Its plan goes to John before anything starts.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
 ## Decisions (John)
@@ -811,6 +825,6 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
-| 6 | Pre-2004 landmarks | built and checked (5 Dec): 55 landmarks in 4 sub-eras; go-live v5 waits for John's one-pass check |
+| 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
 | 7 | Elseworlds (ALT) | — |
 | 8 | The look, then the signature skin's deploy | — |
