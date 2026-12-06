@@ -611,6 +611,50 @@
    }
   },
   {
+   "id": "landmark-willworld",
+   "name": "Willworld",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "2001",
+   "blurb": "Hal Jordan in the Willworld.",
+   "credits": {
+    "writers": [
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Seth Fisher"
+    ]
+   }
+  },
+  {
+   "id": "landmark-brightest-day-blackest-night",
+   "name": "Brightest Day, Blackest Night",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "2002",
+   "blurb": "Alan Scott meets Solomon Grundy: a retelling of Grundy's first appearance (All-American Comics #61, 1944).",
+   "credits": {
+    "writers": [
+     "Steven T. Seagle"
+    ],
+    "artists": [
+     "John K. Snyder III"
+    ]
+   }
+  },
+  {
    "id": "green-lantern-rebirth-rebirth",
    "name": "Rebirth",
    "era": "rebirth",

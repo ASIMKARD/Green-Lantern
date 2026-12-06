@@ -685,8 +685,37 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - The live `data.js` is version 5, build `93b2aa0da8c8`, with 895 rows, 17 eras, 9 events and 55 landmarks. Essential view has 768 issues; Complete view, 893.
        - The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
      - **Research-Repo:** John merged #13 (stage 6's research) as `0fc71af`.
-   - **Next: stage 7, Elseworlds (ALT)** (PLAN.md). Its plan goes to John before anything starts.
+   - **Then stage 7, Elseworlds (ALT)** (PLAN.md): its plan went to John first (below).
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
+
+7. **Stage 7, the Elseworlds (ALT) and two landmarks (Green Lantern #2).**
+   - **The plan** (Research-Repo `stage7-plan.md`, `6b6a061`), **approved by John (7 Dec)** with his answers:
+     - **Q1, all three:** Earth One Vol. 1–2, the two Tangent one-shots, and Legacy and Alliance.
+     - **Q2 A:** Batman: In Darkest Knight and Superman: Last Son of Earth #1–2. Last Stand on Krypton is left out, with its reason.
+     - **Q3 C:** Willworld (2001) and Brightest Day, Blackest Night (2002) join Emerald Twilight to the Spectre, after Day of Judgment #5, graded and tagged by stage 6's rules. Dragon Lord is left out, with its reason.
+     - **Q4 A:** The New Frontier: ★, importance 5, Barebones, still Optional.
+     - That makes 27 rows in a new last era, "Elseworlds" (rank 9000, every row ALT), plus 2 landmarks. No live row moves.
+   - **The pipeline** (Research-Repo `1ade65a`):
+     - `stage7_gcd.py`: stage 6's copy, with three recorded fallbacks (graphic-novel series, a one-record series as #1, an annual's series by year); 29 of 29 release dates;
+     - `stage7_collections.py`: 6 collections;
+     - `appearances7.py`: `appearances6.py`'s rule, imported unchanged;
+     - `stage7.py`: each sub-era added to the tracker as committed, built and read back;
+     - `verify_order7.py`: the independent pass;
+     - `report_stage7.py`: the reports.
+     - Legacy's row cites its page of record, "Green Lantern: Legacy Vol 1 1". The plan's "Green Lantern: Legacy" redirects to it, at the same revision.
+   - **Emerald Twilight to the Spectre (4900): two landmarks added on a clean report:**
+     - **The rows:**
+       - Green Lantern: Willworld (2001): Hal Jordan major;
+       - Green Lantern: Brightest Day, Blackest Night (2002) #1: no tags (Alan Scott isn't one of the ten).
+       - Both are Optional, Everything, importance 3, and read after Day of Judgment #5.
+     - **The checks:**
+       - the whole era's order follows the rule, and the independent pass gives 16 checked, 0 mismatches;
+       - every committed row keeps its reading order and its release order;
+       - only the era's file changed, by the two rows;
+       - rows against pages 2/2; presence 1 tag, 0 failures.
+     - **Picks:** none added. Hal's on Willworld is offered in the report, which recommends none: Willworld is a standalone story, not a turning point.
+     - **The build:** v6 (`4004ca5afa19`), 897 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **Next: the Elseworlds era (9000),** 27 ALT rows, then the status check and go-live v6. Stop before the go-live PR.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -826,5 +855,5 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
-| 7 | Elseworlds (ALT) | — |
+| 7 | Elseworlds (ALT) | plan approved (7 Dec); the two landmarks committed; the Elseworlds era next |
 | 8 | The look, then the signature skin's deploy | — |
