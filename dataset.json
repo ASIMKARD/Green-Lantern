@@ -6,11 +6,31 @@
   "wordmark": "Green Lantern",
   "title": "Green Lantern — Reading Order",
   "strapline": "From Green Lantern: Rebirth (2004) on",
-  "span": "2004–2027",
+  "span": "1959–2027",
   "theme": "#0B5D33",
   "strictCredits": true
  },
  "eras": [
+  {
+   "id": "silver-age",
+   "name": "The Silver Age",
+   "rank": 4600
+  },
+  {
+   "id": "hard-traveling-heroes",
+   "name": "Hard-Traveling Heroes",
+   "rank": 4700
+  },
+  {
+   "id": "corps-and-emerald-dawn",
+   "name": "The Corps and Emerald Dawn",
+   "rank": 4800
+  },
+  {
+   "id": "emerald-twilight",
+   "name": "Emerald Twilight to the Spectre",
+   "rank": 4900
+  },
   {
    "id": "rebirth",
    "name": "Rebirth",
@@ -79,6 +99,17 @@
  ],
  "periods": [
   {
+   "id": "landmarks",
+   "name": "Landmarks",
+   "label": "1959–2004",
+   "eras": [
+    "silver-age",
+    "hard-traveling-heroes",
+    "corps-and-emerald-dawn",
+    "emerald-twilight"
+   ]
+  },
+  {
    "id": "johns",
    "name": "The Johns era",
    "label": "2004–2013",
@@ -146,7 +177,8 @@
   "SOLO",
   "MINI",
   "SPIN-OFF",
-  "EVENT"
+  "EVENT",
+  "LANDMARK"
  ],
  "tiers": [
   "Barebones",
@@ -208,6 +240,376 @@
   "Justiniano"
  ],
  "arcs": [
+  {
+   "id": "landmark-hal-jordans-debut",
+   "name": "Hal Jordan's debut",
+   "era": "silver-age",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "1959",
+   "blurb": "Hal Jordan becomes Green Lantern: the Silver Age Green Lantern's first appearances (Showcase #22, 1959). Collected in The Green Lantern Archives Vol. 1 (1993).",
+   "credits": {
+    "writers": [
+     "John Broome"
+    ],
+    "artists": [
+     "Gil Kane"
+    ]
+   }
+  },
+  {
+   "id": "landmark-sinestros-debut",
+   "name": "Sinestro's debut",
+   "era": "silver-age",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "1961",
+   "blurb": "Sinestro's first appearance. Collected in The Green Lantern Archives Vol. 2 (2000).",
+   "credits": {
+    "writers": [
+     "John Broome"
+    ],
+    "artists": [
+     "Gil Kane"
+    ]
+   }
+  },
+  {
+   "id": "landmark-guy-gardners-debut",
+   "name": "Guy Gardner's debut",
+   "era": "silver-age",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 3,
+   "year": "1968",
+   "blurb": "Guy Gardner's first appearance. Collected in Green Lantern: A Celebration of 75 Years (2015).",
+   "credits": {
+    "writers": [
+     "John Broome"
+    ],
+    "artists": [
+     "Gil Kane"
+    ]
+   }
+  },
+  {
+   "id": "landmark-hard-traveling-heroes",
+   "name": "Hard-Traveling Heroes",
+   "era": "hard-traveling-heroes",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "M",
+   "tier": "Barebones",
+   "importance": 5,
+   "year": "1970",
+   "blurb": "Dennis O'Neil and Neal Adams's Green Lantern/Green Arrow, ending in The Flash's backups; John Stewart's first appearance in #87. Collected in Green Lantern/Green Arrow (2012).",
+   "credits": {
+    "writers": [
+     "Dennis O'Neil"
+    ],
+    "artists": [
+     "Neal Adams",
+     "Dick Giordano"
+    ]
+   }
+  },
+  {
+   "id": "landmark-tales-of-the-green-lantern-corps",
+   "name": "Tales of the Green Lantern Corps",
+   "era": "hard-traveling-heroes",
+   "strands": [
+    "Corps"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1981",
+   "blurb": "The first Green Lantern Corps miniseries.",
+   "credits": {
+    "writers": [
+     "Mike W. Barr",
+     "Len Wein"
+    ],
+    "artists": [
+     "Joe Staton"
+    ]
+   }
+  },
+  {
+   "id": "landmark-mogo-doesnt-socialize",
+   "name": "Mogo Doesn't Socialize",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "1985",
+   "blurb": "Alan Moore and Dave Gibbons's Mogo, the backup in Green Lantern #188. Collected in Across the Universe: The DC Universe Stories of Alan Moore (2003).",
+   "credits": {
+    "writers": [
+     "Alan Moore"
+    ],
+    "artists": [
+     "Dave Gibbons"
+    ]
+   }
+  },
+  {
+   "id": "landmark-tygers",
+   "name": "Tygers",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Corps"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "1986",
+   "blurb": "Alan Moore and Kevin O'Neill's Tygers: Abin Sur and the prophecy of the Blackest Night. Collected in Across the Universe: The DC Universe Stories of Alan Moore (2003).",
+   "credits": {
+    "writers": [
+     "Alan Moore"
+    ],
+    "artists": [
+     "Kevin O'Neill"
+    ]
+   }
+  },
+  {
+   "id": "landmark-in-blackest-night",
+   "name": "In Blackest Night",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Corps"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "1987",
+   "blurb": "Alan Moore's In Blackest Night: a Lantern for a sector without light. Collected in Across the Universe: The DC Universe Stories of Alan Moore (2003).",
+   "credits": {
+    "writers": [
+     "Alan Moore"
+    ],
+    "artists": [
+     "Bill Willingham"
+    ]
+   }
+  },
+  {
+   "id": "landmark-emerald-dawn",
+   "name": "Emerald Dawn",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Essential",
+   "importance": 4,
+   "year": "1989",
+   "blurb": "Hal Jordan's origin after Crisis on Infinite Earths. Collected in Green Lantern: Emerald Dawn (1991).",
+   "credits": {
+    "writers": [
+     "Jim Owsley",
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright",
+     "Keith Giffen",
+     "Romeo Tanghal"
+    ]
+   }
+  },
+  {
+   "id": "landmark-emerald-dawn-ii",
+   "name": "Emerald Dawn II",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1991",
+   "blurb": "Hal Jordan trains under Sinestro. Collected in Green Lantern: Emerald Dawn II (2003).",
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright",
+     "Keith Giffen"
+    ]
+   }
+  },
+  {
+   "id": "landmark-ganthets-tale",
+   "name": "Ganthet's Tale",
+   "era": "corps-and-emerald-dawn",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1992",
+   "blurb": "The Guardians of the Universe, by Larry Niven and John Byrne.",
+   "credits": {
+    "writers": [
+     "Larry Niven",
+     "John Byrne"
+    ],
+    "artists": [
+     "John Byrne"
+    ]
+   }
+  },
+  {
+   "id": "landmark-emerald-twilight",
+   "name": "Emerald Twilight",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "M",
+   "tier": "Barebones",
+   "importance": 5,
+   "year": "1994",
+   "blurb": "Hal Jordan's fall; Kyle Rayner's first appearance in #48. Collected in Green Lantern: Emerald Twilight (1994).",
+   "credits": {
+    "writers": [
+     "Ron Marz"
+    ],
+    "artists": [
+     "Bill Willingham",
+     "Fred Haynes",
+     "Darryl Banks"
+    ]
+   }
+  },
+  {
+   "id": "landmark-kyle-rayners-first-issue",
+   "name": "Kyle Rayner's first issue as Green Lantern",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1994",
+   "blurb": "Kyle Rayner as Green Lantern. Collected in Green Lantern: A New Dawn (1998).",
+   "credits": {
+    "writers": [
+     "Ron Marz"
+    ],
+    "artists": [
+     "Darryl Banks"
+    ]
+   }
+  },
+  {
+   "id": "landmark-the-final-night",
+   "name": "The Final Night",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1996",
+   "blurb": "Hal Jordan's sacrifice. Collected in The Final Night (1996).",
+   "credits": {
+    "writers": [
+     "Karl Kesel"
+    ],
+    "artists": [
+     "Stuart Immonen"
+    ]
+   }
+  },
+  {
+   "id": "landmark-emerald-knights",
+   "name": "Emerald Knights",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1998",
+   "blurb": "Kyle Rayner and a young Hal Jordan from the past. Collected in Green Lantern: Emerald Knights (1998).",
+   "credits": {
+    "writers": [
+     "Ron Marz",
+     "Chuck Dixon"
+    ],
+    "artists": [
+     "Darryl Banks",
+     "Jeff Johnson",
+     "Paul Pelletier",
+     "Anthony Williams",
+     "Doug Braithwaite",
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "id": "landmark-day-of-judgment",
+   "name": "Day of Judgment",
+   "era": "emerald-twilight",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "LANDMARK",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1999",
+   "blurb": "Hal Jordan becomes the Spectre.",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Matthew Smith",
+     "Christopher Jones"
+    ]
+   }
+  },
   {
    "id": "green-lantern-rebirth-rebirth",
    "name": "Rebirth",
@@ -5833,6 +6235,10 @@
   }
  ],
  "sources": [
+  "data/eras/4600-silver-age.json",
+  "data/eras/4700-hard-traveling-heroes.json",
+  "data/eras/4800-corps-and-emerald-dawn.json",
+  "data/eras/4900-emerald-twilight.json",
   "data/eras/5000-rebirth.json",
   "data/eras/5010-sinestro-corps-war.json",
   "data/eras/5020-secret-origin.json",

@@ -1,0 +1,485 @@
+{
+ "$schema": "../../schema/era-file.schema.json",
+ "era": "corps-and-emerald-dawn",
+ "rows": [
+  {
+   "issueId": "green-lantern-1960-188",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "188",
+   "title": "Green Lantern (1960) #188",
+   "arc": "landmark-mogo-doesnt-socialize",
+   "date": {
+    "cover": "1985-05",
+    "onsale": "1985-01-29",
+    "source": "DC Database, \"Green Lantern Vol 2 188\" (rev 3940164, fetched 2026-12-04): cover date 1985-05"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Alan Moore"
+    ],
+    "artists": [
+     "Dave Gibbons"
+    ]
+   }
+  },
+  {
+   "issueId": "tales-of-the-green-lantern-corps-1981-annual-2",
+   "series": "Tales of the Green Lantern Corps",
+   "vol": "1981",
+   "num": "Annual 2",
+   "title": "Tales of the Green Lantern Corps (1981) Annual #2",
+   "arc": "landmark-tygers",
+   "date": {
+    "cover": "1986-12",
+    "onsale": "1986-08-12",
+    "source": "DC Database, \"Tales of the Green Lantern Corps Annual Vol 1 2\" (rev 3968602, fetched 2026-12-04): cover date 1986-12"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Alan Moore"
+    ],
+    "artists": [
+     "Kevin O'Neill"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "cameo"
+    }
+   ]
+  },
+  {
+   "issueId": "tales-of-the-green-lantern-corps-1981-annual-3",
+   "series": "Tales of the Green Lantern Corps",
+   "vol": "1981",
+   "num": "Annual 3",
+   "title": "Tales of the Green Lantern Corps (1981) Annual #3",
+   "arc": "landmark-in-blackest-night",
+   "date": {
+    "cover": "1987-08",
+    "onsale": "1987-04-21",
+    "source": "DC Database, \"Tales of the Green Lantern Corps Annual Vol 1 3\" (rev 3968761, fetched 2026-12-04): cover date 1987-08"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Alan Moore"
+    ],
+    "artists": [
+     "Bill Willingham"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-1989-1",
+   "series": "Green Lantern: Emerald Dawn",
+   "vol": "1989",
+   "num": "1",
+   "title": "Green Lantern: Emerald Dawn (1989) #1",
+   "arc": "landmark-emerald-dawn",
+   "date": {
+    "cover": "1989-12",
+    "onsale": "1989-11-02",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn Vol 1 1\" (rev 3985148, fetched 2026-12-04): cover date 1989-12"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Jim Owsley"
+    ],
+    "artists": [
+     "Mark Bright"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-1989-2",
+   "series": "Green Lantern: Emerald Dawn",
+   "vol": "1989",
+   "num": "2",
+   "title": "Green Lantern: Emerald Dawn (1989) #2",
+   "arc": "landmark-emerald-dawn",
+   "date": {
+    "cover": "1990-01",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn Vol 1 2\" (rev 3991870, fetched 2026-12-04): cover date 1990-01",
+    "order": {
+     "date": "1989-11-30",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Dawn (1989 series) #2 [Direct]\" (https://www.comics.org/api/issue/47435/?format=json, fetched 2026-12-05): on sale 1989-11-30"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Keith Giffen",
+     "Romeo Tanghal"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-1989-3",
+   "series": "Green Lantern: Emerald Dawn",
+   "vol": "1989",
+   "num": "3",
+   "title": "Green Lantern: Emerald Dawn (1989) #3",
+   "arc": "landmark-emerald-dawn",
+   "date": {
+    "cover": "1990-02",
+    "onsale": "1990-01-04",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn Vol 1 3\" (rev 3995725, fetched 2026-12-04): cover date 1990-02"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-1989-4",
+   "series": "Green Lantern: Emerald Dawn",
+   "vol": "1989",
+   "num": "4",
+   "title": "Green Lantern: Emerald Dawn (1989) #4",
+   "arc": "landmark-emerald-dawn",
+   "date": {
+    "cover": "1990-03",
+    "onsale": "1990-02-01",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn Vol 1 4\" (rev 3999105, fetched 2026-12-04): cover date 1990-03"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-1989-5",
+   "series": "Green Lantern: Emerald Dawn",
+   "vol": "1989",
+   "num": "5",
+   "title": "Green Lantern: Emerald Dawn (1989) #5",
+   "arc": "landmark-emerald-dawn",
+   "date": {
+    "cover": "1990-04",
+    "onsale": "1990-03-01",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn Vol 1 5\" (rev 3976745, fetched 2026-12-04): cover date 1990-04"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-1989-6",
+   "series": "Green Lantern: Emerald Dawn",
+   "vol": "1989",
+   "num": "6",
+   "title": "Green Lantern: Emerald Dawn (1989) #6",
+   "arc": "landmark-emerald-dawn",
+   "date": {
+    "cover": "1990-05",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn Vol 1 6\" (rev 3976810, fetched 2026-12-04): cover date 1990-05",
+    "order": {
+     "date": "1990-03-29",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Dawn (1989 series) #6 [Direct]\" (https://www.comics.org/api/issue/47895/?format=json, fetched 2026-12-05): on sale 1990-03-29"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-ii-1991-1",
+   "series": "Green Lantern: Emerald Dawn II",
+   "vol": "1991",
+   "num": "1",
+   "title": "Green Lantern: Emerald Dawn II (1991) #1",
+   "arc": "landmark-emerald-dawn-ii",
+   "date": {
+    "cover": "1991-04",
+    "onsale": "1991-03-07",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn II Vol 1 1\" (rev 3979873, fetched 2026-12-04): cover date 1991-04"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-ii-1991-2",
+   "series": "Green Lantern: Emerald Dawn II",
+   "vol": "1991",
+   "num": "2",
+   "title": "Green Lantern: Emerald Dawn II (1991) #2",
+   "arc": "landmark-emerald-dawn-ii",
+   "date": {
+    "cover": "1991-05",
+    "onsale": "1991-04-04",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn II Vol 1 2\" (rev 3979888, fetched 2026-12-04): cover date 1991-05"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-ii-1991-3",
+   "series": "Green Lantern: Emerald Dawn II",
+   "vol": "1991",
+   "num": "3",
+   "title": "Green Lantern: Emerald Dawn II (1991) #3",
+   "arc": "landmark-emerald-dawn-ii",
+   "date": {
+    "cover": "1991-06",
+    "onsale": "1991-05-09",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn II Vol 1 3\" (rev 3979889, fetched 2026-12-04): cover date 1991-06"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-ii-1991-4",
+   "series": "Green Lantern: Emerald Dawn II",
+   "vol": "1991",
+   "num": "4",
+   "title": "Green Lantern: Emerald Dawn II (1991) #4",
+   "arc": "landmark-emerald-dawn-ii",
+   "date": {
+    "cover": "1991-07",
+    "onsale": "1991-06-06",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn II Vol 1 4\" (rev 3979890, fetched 2026-12-04): cover date 1991-07"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-ii-1991-5",
+   "series": "Green Lantern: Emerald Dawn II",
+   "vol": "1991",
+   "num": "5",
+   "title": "Green Lantern: Emerald Dawn II (1991) #5",
+   "arc": "landmark-emerald-dawn-ii",
+   "date": {
+    "cover": "1991-08",
+    "onsale": "1991-07-05",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn II Vol 1 5\" (rev 3979892, fetched 2026-12-04): cover date 1991-08"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright",
+     "Keith Giffen"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-emerald-dawn-ii-1991-6",
+   "series": "Green Lantern: Emerald Dawn II",
+   "vol": "1991",
+   "num": "6",
+   "title": "Green Lantern: Emerald Dawn II (1991) #6",
+   "arc": "landmark-emerald-dawn-ii",
+   "date": {
+    "cover": "1991-09",
+    "onsale": "1991-08-08",
+    "source": "DC Database, \"Green Lantern: Emerald Dawn II Vol 1 6\" (rev 3979894, fetched 2026-12-04): cover date 1991-09"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Gerard Jones"
+    ],
+    "artists": [
+     "Mark Bright",
+     "Keith Giffen"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-ganthets-tale-1992",
+   "series": "Green Lantern: Ganthet's Tale",
+   "vol": "1992",
+   "title": "Green Lantern: Ganthet's Tale (1992)",
+   "arc": "landmark-ganthets-tale",
+   "date": {
+    "cover": "1992-11",
+    "source": "DC Database, \"Green Lantern: Ganthet's Tale\" (rev 3986190, fetched 2026-12-04): cover date 1992-11",
+    "order": {
+     "date": "1992-09-17",
+     "source": "Grand Comics Database, \"Green Lantern: Ganthet's Tale (1992 series) #\" (https://www.comics.org/api/issue/52255/?format=json, fetched 2026-12-05): on sale 1992-09-17"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Larry Niven",
+     "John Byrne"
+    ],
+    "artists": [
+     "John Byrne"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  }
+ ]
+}

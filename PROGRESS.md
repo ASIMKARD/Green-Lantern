@@ -576,8 +576,102 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
            - a chapter missing;
            - `first` on the wrong row;
            - a live row moved.
-       - **Next:** CI and the tag dry run saying v4. Then stop before the go-live PR, and send John the summary for his one-pass check. On his word, the PRs: Green-Lantern's go-live, Research-Repo's stage 5, and the template's events.
-       - **Fixed:** `stage2.py` lists a sub-era's volumes in reading order. Ordering them by first cover date left ties to Python's set order, which changes run to run.
+       - CI is green on `9f200f2`, and the tag dry run said "would tag 9f200f2 as v4 (was v3 at 40d78ea)".
+       - **John's one-pass check (3 Dec):** "I've checked 9f200f2 in one pass and it's clean." He asked for the go-live PR and Research-Repo's stage-5 PR once CI was green.
+     - **Live: v4 (4 Dec).**
+       - **The PRs:** ASIMKARD/Green-Lantern#5 (go-live v4) and ASIMKARD/Research-Repo#12 (stage 5's research).
+       - **The merge:** John merged ASIMKARD/Green-Lantern#5 as `a42e73e`.
+         - Its tree is the reviewed head `9f200f2`.
+         - The `v4` tag points at the merge commit ("Readable version v4 (build 142522a2cb6d)").
+         - The Pages deployment, the version tag and CI all succeeded.
+       - **Verified live by hash** (Research-Repo `live-verify-2026-12-04-v4.tsv`, `d959a10`): 257 of 259 files are identical.
+         - The live `data.js` is version 4, build `142522a2cb6d`, with 839 rows, 9 events and 5 placements. Essential view has 713 issues; Complete view, 838.
+         - The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
+       - **Research-Repo:** John merged #12 (stage 5's research) as `0f639e3`.
+     - **The event masters (4 Dec):**
+       - **The PR:** John asked for the template's events PR. ASIMKARD/Pull-List-template#18 (`575259d`) puts the nine event files, byte for byte, in the template's `events/`. CI was green.
+       - **The merge:** John merged it as `42883f2`.
+       - **The hashes:** each master's sha256 on template `main` equals this repo's file on `main`, and starts with the hash this build carries: 9 of 9 (Research-Repo `event-masters-hashes-2026-12-04.tsv`).
+     - **Stage 6's plan** (Research-Repo `stage6-plan.md`) went to John on 4 Dec.
+6. **Stage 6, the pre-2004 landmarks (Green Lantern #2).**
+   - **John approved it (5 Dec), with these decisions** (Research-Repo `stage6-decisions.json`). The total is 55 rows in 16 arcs:
+     - **Hard-Traveling Heroes, "As collected":** 17 rows. Green Lantern (1960) #76–87 and #89, plus the backups in The Flash #217–219 and #226.
+     - **The bridges, all three:** Green Lantern (1990) #51, The Final Night #4 and Day of Judgment #5.
+     - **Emerald Knights, "As collected":** #100–106 and Green Arrow (1988) #136.
+     - **Q3–Q6, as recommended:** Secret Files left out; LANDMARK in Pull's fallback grey; one "Landmarks, 1959–2004" band; the "landmarks only" gap note.
+     - **Picks:** extra per-Lantern picks for the new issues are proposed in the report, not added.
+   - **The pipeline** (Research-Repo `43fb463`):
+     - `appearances6.py`: presence by stage 4's rule, with a backup graded on its own story;
+     - `stage6_gcd.py`: release dates, all 22 found;
+     - `stage6_collections.py`: the collections, 39 named;
+     - `stage6.py`: the rows from their pages, built and read back;
+     - `verify_order6.py`: the independent pass;
+     - `report_stage6.py`: the reports.
+   - **The Silver Age (4600), committed on a clean report:**
+     - **The rows:** the gap note "Landmarks only, 1959–2004"; Showcase (1956) #22–24, with Hal's pick on #22; Green Lantern (1960) #7; and #59, with Guy's pick.
+     - **The checks:**
+       - the order follows the rule, and the independent pass gives 5 checked, 0 mismatches;
+       - the live rows keep their order, and no committed file changed;
+       - rows against pages 5/5; presence 6 tags, 0 failures;
+       - the 5 collections all print them in our order.
+     - **The build:** v5 (`b28589d04a37`), 845 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **Hard-Traveling Heroes (4700), committed on a clean report:**
+     - **The rows:** 20 landmarks.
+       - Green Lantern (1960) #76–87 and #89, then the backups in The Flash #217–219 and #226: ★, Mandatory, Barebones, with John Stewart's pick on #87.
+       - Tales of the Green Lantern Corps (1981) #1–3.
+     - **The checks:**
+       - the order follows the rule, and the independent pass gives 25 checked, 0 mismatches;
+       - the live rows keep their order;
+       - rows against pages 20/20; presence 47 tags, 0 failures;
+       - 8 collections; one, Green Lantern/Green Arrow Vol. 2, lists its book series by series, so it gives no interleaved order.
+     - **The build:** v6 (`de1c142c875d`), 865 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **The Corps and Emerald Dawn (4800), committed on a clean report:**
+     - **The rows:** 16 landmarks.
+       - Alan Moore's three stories: "Mogo Doesn't Socialize" (Green Lantern (1960) #188, story 2), "Tygers" (Tales of the Green Lantern Corps (1981) Annual #2, story 4) and "In Blackest Night" (Annual #3);
+       - Emerald Dawn #1–6 and Emerald Dawn II #1–6;
+       - Ganthet's Tale.
+     - **The checks:**
+       - the order follows the rule, and the independent pass gives 41 checked, 0 mismatches;
+       - the live rows keep their order;
+       - rows against pages 16/16; presence 66 tags, 0 failures;
+       - the 6 collections all print them in our order.
+     - **The build:** v7 (`9e5195dc2daa`), 881 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **John's answers and fixes (5 Dec):**
+     - **#99, "Keep as decided":** Emerald Knights stays #100–106 and Green Arrow #136. #99 ("Future Shock Part 2") is left out: the trade reprints only its last two pages.
+     - **Picks, "All GL #2 offered":**
+       - Hal: The Flash #226, Green Lantern (1990) #100, Day of Judgment #5;
+       - Kyle: #51, #100, The Final Night #4;
+       - Guy: The Final Night #4.
+       #226's pick is the one change to a row already committed (Hard-Traveling Heroes).
+     - **Two tagging bugs, fixed in `appearances6.py`** (stage 6's copy of the tagging script; earlier stages' files stay as they are):
+       1. A bracketed identity link right after a codename counts for that identity: The Final Night #4's "{{a|Parallax}} (Hal Jordan)".
+       2. "Main Characters" is a heading like "Featured Characters": Green Lantern (1990) #102.
+       Both are in PLAN.md §1's rule.
+     - **The re-grade:**
+       - the 712 live rows (`regrade4.py --expect=none`) give 0 tag and 0 pick changes;
+       - the 55 landmarks (`regrade6.py`) give exactly the three tags John named: The Final Night #4 Hal major; #102 Hal major and Kyle major.
+       - Each fix was proved by putting the bug back (`tagging6_bugback.py`): each case caught, and the fixed rule passes again.
+     - **Proposed, not added:** Hal's pick on The Final Night #4, his sacrifice.
+   - **Emerald Twilight to the Spectre (4900), committed on a clean report:**
+     - **The rows:** 14 landmarks.
+       - Emerald Twilight #48–50: ★, Mandatory, Barebones. Hal's picks on all three; Kyle's on #48 and #50.
+       - Green Lantern (1990) #51, The Final Night #4, Emerald Knights (#100–106 and Green Arrow #136), Day of Judgment #5.
+     - **The checks:**
+       - the order follows the rule, and the independent pass gives 55 checked, 0 mismatches;
+       - Green Arrow #136 reads before #104 by both pages' notes;
+       - the live rows keep their order;
+       - rows against pages 14/14; presence 100 tags, 0 failures;
+       - 6 collections; the Emerald Knights page lists the book series by series.
+     - **The build:** v8 (`06e6de4ff573`), 895 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **The status check (5 Dec), nothing new** (Research-Repo `status_check6.py`): all 55 landmark pages are at their cited revisions; no Green Lantern (2023) #42, Green Lantern Corps (2025) #23, Lanterns or Training Day.
+   - **Go-live is v5:** rebuilt against `main`'s `data.js` (v4). Only the version changes from v8: build `06e6de4ff573`, 895 rows, 55 of them landmarks and the second gap note.
+     - `--check` is fresh, the gate gives 0 warnings, and harness 1893 and layout 508 have 0 failed.
+     - **The independent passes** (Research-Repo `3ccef79`):
+       - the tracker's 712 rows (`verify_order5.py --tracker-only --modern-only`): 0 mismatches;
+       - the 55 landmarks (`verify_order6.py`): 0 mismatches;
+       - the 304 event chapters (`verify_events5.py`): 0 problems, with the live v4 rows (838) in their order. Its 8 put-back bugs were all caught again.
+     - **The stage report** for John's one-pass check: Research-Repo `change-report-stage6.md`.
+     - **Next:** CI and the tag dry run saying v5. Then stop before the go-live PR. On John's word, the PRs: Green-Lantern's go-live and Research-Repo's stage 6.
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
 
 ## Decisions (John)
@@ -716,7 +810,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 2 | Core spine (goes live as v1) | **live as v1 (27 Nov)**: 382 issues; T6 applied; Green Lantern (2023) #41 added; every file verified live by hash |
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
-| 5 | Canonical events (T3 parked, 3 Dec) | in progress (Green Lantern #2): the 34 rows and the nine events committed (3 Dec); next T9, the status check, v4 |
-| 6 | Pre-2004 landmarks | — |
+| 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
+| 6 | Pre-2004 landmarks | built and checked (5 Dec): 55 landmarks in 4 sub-eras; go-live v5 waits for John's one-pass check |
 | 7 | Elseworlds (ALT) | — |
 | 8 | The look, then the signature skin's deploy | — |

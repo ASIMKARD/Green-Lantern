@@ -1,0 +1,173 @@
+{
+ "$schema": "../../schema/era-file.schema.json",
+ "era": "silver-age",
+ "rows": [
+  {
+   "id": "gap-landmarks",
+   "title": "Landmarks only, 1959–2004",
+   "arc": "landmark-hal-jordans-debut",
+   "flags": [
+    "GAPNOTE"
+   ],
+   "note": "Landmarks only, 1959–2004: the full run before Rebirth is a later phase.",
+   "date": {
+    "cover": "1959-10",
+    "source": "DC Database, \"Showcase Vol 1 22\" (rev 3993007, fetched 2026-12-04): cover date 1959-10"
+   },
+   "seq": 0
+  },
+  {
+   "issueId": "showcase-1956-22",
+   "series": "Showcase",
+   "vol": "1956",
+   "num": "22",
+   "title": "Showcase (1956) #22",
+   "arc": "landmark-hal-jordans-debut",
+   "date": {
+    "cover": "1959-10",
+    "onsale": "1959-07-28",
+    "source": "DC Database, \"Showcase Vol 1 22\" (rev 3993007, fetched 2026-12-04): cover date 1959-10"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "John Broome"
+    ],
+    "artists": [
+     "Gil Kane"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ],
+   "coreFor": [
+    "hal-jordan"
+   ]
+  },
+  {
+   "issueId": "showcase-1956-23",
+   "series": "Showcase",
+   "vol": "1956",
+   "num": "23",
+   "title": "Showcase (1956) #23",
+   "arc": "landmark-hal-jordans-debut",
+   "date": {
+    "cover": "1959-12",
+    "onsale": "1959-09-24",
+    "source": "DC Database, \"Showcase Vol 1 23\" (rev 3992800, fetched 2026-12-04): cover date 1959-12"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "John Broome"
+    ],
+    "artists": [
+     "Gil Kane"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "showcase-1956-24",
+   "series": "Showcase",
+   "vol": "1956",
+   "num": "24",
+   "title": "Showcase (1956) #24",
+   "arc": "landmark-hal-jordans-debut",
+   "date": {
+    "cover": "1960-02",
+    "onsale": "1959-11-25",
+    "source": "DC Database, \"Showcase Vol 1 24\" (rev 3991988, fetched 2026-12-04): cover date 1960-02"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "John Broome"
+    ],
+    "artists": [
+     "Gil Kane"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-1960-7",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "7",
+   "title": "Green Lantern (1960) #7",
+   "arc": "landmark-sinestros-debut",
+   "date": {
+    "cover": "1961-08",
+    "onsale": "1961-05-23",
+    "source": "DC Database, \"Green Lantern Vol 2 7\" (rev 3990985, fetched 2026-12-04): cover date 1961-08"
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "John Broome"
+    ],
+    "artists": [
+     "Gil Kane"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-1960-59",
+   "series": "Green Lantern",
+   "vol": "1960",
+   "num": "59",
+   "title": "Green Lantern (1960) #59",
+   "arc": "landmark-guy-gardners-debut",
+   "date": {
+    "cover": "1968-03",
+    "source": "DC Database, \"Green Lantern Vol 2 59\" (rev 3972053, fetched 2026-12-04): cover date 1968-03",
+    "order": {
+     "date": "1968-01-11",
+     "source": "Grand Comics Database, \"Green Lantern (1960 series) #59\" (https://www.comics.org/api/issue/21701/?format=json, fetched 2026-12-05): on sale 1968-01-11"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "John Broome"
+    ],
+    "artists": [
+     "Gil Kane"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    },
+    {
+     "who": "guy-gardner",
+     "grade": "minor"
+    }
+   ],
+   "coreFor": [
+    "guy-gardner"
+   ]
+  }
+ ]
+}

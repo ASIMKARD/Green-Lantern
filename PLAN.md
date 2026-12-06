@@ -50,12 +50,13 @@
 **The data**
 - Characters: `hal-jordan`, `john-stewart`, `guy-gardner`, `kyle-rayner`, `simon-baz`, `jessica-cruz`, `jo-mullein`, and `green-arrow` (the spec's presence flag for Hard-Traveling Heroes).
 - Grades come from each issue page's Appearances section, by one written rule:
-  - **Featured** → major;
+  - **Featured** (or **Main Characters**) → major. (John, 5 Dec: Green Lantern (1990) #102 heads its list "Main Characters".)
   - **on panel elsewhere** → minor;
   - **marked cameo, or only in a flashback** → cameo;
   - **mentioned only** → no tag.
   - **Listed under a team's line** (Green Lantern Corps, Justice League ...): the character takes that line's cameo or no-tag markers (Cameo, Flashback, Dream, Hologram ..., Mentioned, Cover, BTS). A character listed under another character keeps his own grade: Simon Baz under Krona's spirit in Green Lantern Corps (2025) #8 and Green Lantern (2023) #27 stays minor. (John, 30 Nov: "Cameo, like the team".)
   - **Listed under a scene label:** a plain-text line under a heading (a scene label with no character link, such as "In Black Hand's vision {{flashback}}" in Green Lantern (2005) #43) passes its cameo or no-tag markers to the lines under it, like a team line. A character's line still passes nothing. (John, 30 Nov: "Cameo".)
+  - **A bracketed identity after a codename:** a line such as "{{a|[[Parallax (New Earth)|Parallax]]}} ([[Hal Jordan (New Earth)|Hal Jordan]]) {{ApDeath}}" (The Final Night #4) counts for the identity in brackets too, with the line's markers. (John, 5 Dec.)
 - CORE and landmark rows are checked by hand.
 
 **Template change T1 (approved route: from GL, before stage 2).**
