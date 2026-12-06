@@ -95,6 +95,11 @@
    "id": "dawn-of-dc",
    "name": "Dawn of DC to today",
    "rank": 5120
+  },
+  {
+   "id": "elseworlds",
+   "name": "Elseworlds",
+   "rank": 9000
   }
  ],
  "periods": [
@@ -162,6 +167,14 @@
    "label": "2023–",
    "eras": [
     "dawn-of-dc"
+   ]
+  },
+  {
+   "id": "elseworlds",
+   "name": "Elseworlds",
+   "label": "1994–2025",
+   "eras": [
+    "elseworlds"
    ]
   }
  ],
@@ -6276,6 +6289,235 @@
    "tier": "Everything",
    "mo": "O",
    "importance": 1
+  },
+  {
+   "id": "elseworlds-batman-in-darkest-knight",
+   "name": "Batman: In Darkest Knight",
+   "era": "elseworlds",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "1994",
+   "blurb": "An Elseworlds (Earth-32): Bruce Wayne receives Abin Sur's power ring. Collected in Elseworlds: Batman Vol. 1 (2016).",
+   "credits": {
+    "writers": [
+     "Mike W. Barr"
+    ],
+    "artists": [
+     "Jerry Bingham"
+    ]
+   }
+  },
+  {
+   "id": "elseworlds-ring-of-evil",
+   "name": "Ring of Evil",
+   "era": "elseworlds",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "1994",
+   "blurb": "An Elseworlds annual in its own reality (\"Ring of Evil\"), with that world's Hal Jordan and John Stewart.",
+   "credits": {
+    "writers": [
+     "David DeVries"
+    ],
+    "artists": [
+     "Dean Zachary"
+    ]
+   }
+  },
+  {
+   "id": "elseworlds-superman-last-son-of-earth",
+   "name": "Superman: Last Son of Earth",
+   "era": "elseworlds",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "2000",
+   "blurb": "An Elseworlds in which Kal-El finds a Green Lantern power ring and becomes Green Lantern.",
+   "credits": {
+    "writers": [
+     "Steve Gerber"
+    ],
+    "artists": [
+     "Doug Wheatley"
+    ]
+   }
+  },
+  {
+   "id": "elseworlds-1001-emerald-nights",
+   "name": "1001 Emerald Nights",
+   "era": "elseworlds",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "year": "2001",
+   "blurb": "An Elseworlds in its own reality (\"1001 Emerald Nights\"), with Al Jhor Dan and Ibn Rayner. Collected in Elseworlds: Justice League Vol. 3 (2019).",
+   "credits": {
+    "writers": [
+     "Terry LaBan"
+    ],
+    "artists": [
+     "Rebecca Guay"
+    ]
+   }
+  },
+  {
+   "id": "elseworlds-evils-might",
+   "name": "Evil's Might",
+   "era": "elseworlds",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2002",
+   "blurb": "An Elseworlds in its own reality (\"Evil's Might\"), with that world's Kyle Rayner.",
+   "credits": {
+    "writers": [
+     "Howard Chaykin",
+     "David Tischman"
+    ],
+    "artists": [
+     "Marshall Rogers"
+    ]
+   }
+  },
+  {
+   "id": "elseworlds-green-lantern-dark",
+   "name": "Green Lantern Dark",
+   "era": "elseworlds",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2024",
+   "blurb": "An Elseworlds in its own reality (\"Green Lantern Dark\"), with Rina Mori.",
+   "credits": {
+    "writers": [
+     "Tate Brombal"
+    ],
+    "artists": [
+     "Werther Dell'Edera"
+    ]
+   }
+  },
+  {
+   "id": "elseworlds-dc-the-new-frontier",
+   "name": "DC: The New Frontier",
+   "era": "elseworlds",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Barebones",
+   "importance": 5,
+   "year": "2004",
+   "blurb": "Earth-21: a retelling of the Silver Age, starring Hal Jordan. Collected in DC: The New Frontier Deluxe Edition (2015).",
+   "credits": {
+    "writers": [
+     "Darwyn Cooke"
+    ],
+    "artists": [
+     "Darwyn Cooke"
+    ]
+   }
+  },
+  {
+   "id": "elseworlds-green-lantern-earth-one",
+   "name": "Green Lantern: Earth One",
+   "era": "elseworlds",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2018",
+   "blurb": "Earth-1: Hal Jordan, a mining worker in the asteroid belt, finds a ring and a lantern-shaped power battery in a buried alien ship.",
+   "credits": {
+    "writers": [
+     "Corinna Bechko",
+     "Gabriel Hardman"
+    ],
+    "artists": [
+     "Gabriel Hardman"
+    ]
+   }
+  },
+  {
+   "id": "elseworlds-tangent-green-lantern",
+   "name": "Tangent: Green Lantern",
+   "era": "elseworlds",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "1997",
+   "blurb": "Earth-9, the Tangent line: a Green Lantern who tells the tales of the dead.",
+   "credits": {
+    "writers": [
+     "James Robinson",
+     "John Ostrander",
+     "Andy Lanning",
+     "Dan Abnett"
+    ],
+    "artists": [
+     "J.H. Williams III",
+     "Georges Jeanty",
+     "Mike Mayhew",
+     "Ryan Sook",
+     "Wade Von Grawbadger"
+    ]
+   }
+  },
+  {
+   "id": "elseworlds-green-lantern-legacy",
+   "name": "Green Lantern: Legacy and Alliance",
+   "era": "elseworlds",
+   "strands": [
+    "Green Lantern"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "year": "2020",
+   "blurb": "Tai Pham, in the \"Green Lantern: Legacy\" reality: graphic novels for younger readers.",
+   "credits": {
+    "writers": [
+     "Minh Lê"
+    ],
+    "artists": [
+     "Andie Tong"
+    ]
+   }
   }
  ],
  "sources": [
@@ -6295,12 +6537,17 @@
   "data/eras/5090-rebirth-2016.json",
   "data/eras/5100-the-green-lantern.json",
   "data/eras/5110-infinite-frontier.json",
-  "data/eras/5120-dawn-of-dc.json"
+  "data/eras/5120-dawn-of-dc.json",
+  "data/eras/9000-elseworlds.json"
  ],
  "legend": [
   {
    "term": "Absolute Green Lantern",
    "meaning": "in the Absolute tracker (asimkard.github.io/Absolute/), not here"
+  },
+  {
+   "term": "Elseworlds",
+   "meaning": "stories outside the main continuity; 'Show alternate stories' hides them"
   }
  ],
  "maintenance": [

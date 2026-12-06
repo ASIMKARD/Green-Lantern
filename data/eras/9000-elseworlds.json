@@ -1,0 +1,783 @@
+{
+ "$schema": "../../schema/era-file.schema.json",
+ "era": "elseworlds",
+ "rows": [
+  {
+   "issueId": "batman-in-darkest-knight-1994",
+   "series": "Batman: In Darkest Knight",
+   "vol": "1994",
+   "title": "Batman: In Darkest Knight (1994)",
+   "arc": "elseworlds-batman-in-darkest-knight",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "1994-02",
+    "source": "DC Database, \"Batman: In Darkest Knight\" (rev 3985032, fetched 2026-12-06): cover date 1994-02",
+    "order": {
+     "date": "1993-12-16",
+     "source": "Grand Comics Database, \"Batman: In Darkest Knight (1994 series) #\" (https://www.comics.org/api/issue/54294/?format=json, fetched 2026-12-06): on sale 1993-12-16"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Mike W. Barr"
+    ],
+    "artists": [
+     "Jerry Bingham"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-1990-annual-3",
+   "series": "Green Lantern",
+   "vol": "1990",
+   "num": "Annual 3",
+   "title": "Green Lantern (1990) Annual #3",
+   "arc": "elseworlds-ring-of-evil",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "1994-09",
+    "source": "DC Database, \"Green Lantern Annual Vol 3 3\" (rev 3635000, fetched 2026-12-06): cover date 1994-09",
+    "order": {
+     "date": "1994-08-11",
+     "source": "Grand Comics Database, \"Green Lantern Annual (1992 series) #3 [Direct Sales]\" (https://www.comics.org/api/issue/54265/?format=json, fetched 2026-12-06): on sale 1994-08-11"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "David DeVries"
+    ],
+    "artists": [
+     "Dean Zachary"
+    ]
+   }
+  },
+  {
+   "issueId": "tangent-comics-green-lantern-1997-1",
+   "series": "Tangent Comics: Green Lantern",
+   "vol": "1997",
+   "num": "1",
+   "title": "Tangent Comics: Green Lantern (1997) #1",
+   "arc": "elseworlds-tangent-green-lantern",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "1997-12",
+    "source": "DC Database, \"Tangent Comics: Green Lantern Vol 1 1\" (rev 3843752, fetched 2026-12-06): cover date 1997-12",
+    "order": {
+     "date": "1997-10-01",
+     "source": "Grand Comics Database, \"Tangent Comics / Green Lantern (1997 series) #1 [Direct Sales]\" (https://www.comics.org/api/issue/59920/?format=json, fetched 2026-12-06): on sale 1997-10-01"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "James Robinson",
+     "John Ostrander",
+     "Andy Lanning",
+     "Dan Abnett"
+    ],
+    "artists": [
+     "J.H. Williams III",
+     "Georges Jeanty",
+     "Mike Mayhew",
+     "Ryan Sook"
+    ]
+   }
+  },
+  {
+   "issueId": "tangent-comics-tales-of-the-green-lantern-1998-1",
+   "series": "Tangent Comics: Tales of the Green Lantern",
+   "vol": "1998",
+   "num": "1",
+   "title": "Tangent Comics: Tales of the Green Lantern (1998) #1",
+   "arc": "elseworlds-tangent-green-lantern",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "1998-09",
+    "source": "DC Database, \"Tangent Comics: Tales of the Green Lantern Vol 1 1\" (rev 3307731, fetched 2026-12-06): cover date 1998-09",
+    "order": {
+     "date": "1998-07-29",
+     "source": "Grand Comics Database, \"Tangent Comics / Tales of the Green Lantern (1998 series) #1\" (https://www.comics.org/api/issue/250095/?format=json, fetched 2026-12-06): on sale 1998-07-29"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "James Robinson",
+     "Dan Abnett",
+     "Andy Lanning",
+     "John Ostrander"
+    ],
+    "artists": [
+     "J.H. Williams III",
+     "Mike Mayhew",
+     "Wade Von Grawbadger",
+     "Georges Jeanty",
+     "Ryan Sook"
+    ]
+   }
+  },
+  {
+   "issueId": "superman-last-son-of-earth-2000-1",
+   "series": "Superman: Last Son of Earth",
+   "vol": "2000",
+   "num": "1",
+   "title": "Superman: Last Son of Earth (2000) #1",
+   "arc": "elseworlds-superman-last-son-of-earth",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2000-07",
+    "source": "DC Database, \"Superman: Last Son of Earth Vol 1 1\" (rev 3624605, fetched 2026-12-06): cover date 2000-07",
+    "order": {
+     "date": "2000-07-19",
+     "source": "Grand Comics Database, \"Superman: Last Son of Earth (2000 series) #1\" (https://www.comics.org/api/issue/63113/?format=json, fetched 2026-12-06): on sale 2000-07-19"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Steve Gerber"
+    ],
+    "artists": [
+     "Doug Wheatley"
+    ]
+   }
+  },
+  {
+   "issueId": "superman-last-son-of-earth-2000-2",
+   "series": "Superman: Last Son of Earth",
+   "vol": "2000",
+   "num": "2",
+   "title": "Superman: Last Son of Earth (2000) #2",
+   "arc": "elseworlds-superman-last-son-of-earth",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2000-08",
+    "source": "DC Database, \"Superman: Last Son of Earth Vol 1 2\" (rev 3370510, fetched 2026-12-06): cover date 2000-08",
+    "order": {
+     "date": "2000-08-16",
+     "source": "Grand Comics Database, \"Superman: Last Son of Earth (2000 series) #2\" (https://www.comics.org/api/issue/63114/?format=json, fetched 2026-12-06): on sale 2000-08-16"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Steve Gerber"
+    ],
+    "artists": [
+     "Doug Wheatley"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-1001-emerald-nights-2001",
+   "series": "Green Lantern: 1001 Emerald Nights",
+   "vol": "2001",
+   "title": "Green Lantern: 1001 Emerald Nights (2001)",
+   "arc": "elseworlds-1001-emerald-nights",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2001-05",
+    "source": "DC Database, \"Green Lantern: 1001 Emerald Nights\" (rev 3367812, fetched 2026-12-06): cover date 2001-05",
+    "order": {
+     "date": "2001-03-21",
+     "source": "Grand Comics Database, \"Green Lantern: 1001 Emerald Nights (2001 series) #\" (https://www.comics.org/api/issue/210022/?format=json, fetched 2026-12-06): on sale 2001-03-21"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Terry LaBan"
+    ],
+    "artists": [
+     "Rebecca Guay"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-evils-might-2002-1",
+   "series": "Green Lantern: Evil's Might",
+   "vol": "2002",
+   "num": "1",
+   "title": "Green Lantern: Evil's Might (2002) #1",
+   "arc": "elseworlds-evils-might",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2002-08",
+    "source": "DC Database, \"Green Lantern: Evil's Might Vol 1 1\" (rev 3314653, fetched 2026-12-06): cover date 2002-08",
+    "order": {
+     "date": "2002-08-28",
+     "source": "Grand Comics Database, \"Green Lantern: Evil's Might (2002 series) #1\" (https://www.comics.org/api/issue/243094/?format=json, fetched 2026-12-06): on sale 2002-08-28"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Howard Chaykin",
+     "David Tischman"
+    ],
+    "artists": [
+     "Marshall Rogers"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-evils-might-2002-2",
+   "series": "Green Lantern: Evil's Might",
+   "vol": "2002",
+   "num": "2",
+   "title": "Green Lantern: Evil's Might (2002) #2",
+   "arc": "elseworlds-evils-might",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2002-11",
+    "source": "DC Database, \"Green Lantern: Evil's Might Vol 1 2\" (rev 3928268, fetched 2026-12-06): cover date 2002-11",
+    "order": {
+     "date": "2002-10-02",
+     "source": "Grand Comics Database, \"Green Lantern: Evil's Might (2002 series) #2\" (https://www.comics.org/api/issue/243095/?format=json, fetched 2026-12-06): on sale 2002-10-02"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Howard Chaykin",
+     "David Tischman"
+    ],
+    "artists": [
+     "Marshall Rogers"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-evils-might-2002-3",
+   "series": "Green Lantern: Evil's Might",
+   "vol": "2002",
+   "num": "3",
+   "title": "Green Lantern: Evil's Might (2002) #3",
+   "arc": "elseworlds-evils-might",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2002-12",
+    "source": "DC Database, \"Green Lantern: Evil's Might Vol 1 3\" (rev 3314658, fetched 2026-12-06): cover date 2002-12",
+    "order": {
+     "date": "2002-11-13",
+     "source": "Grand Comics Database, \"Green Lantern: Evil's Might (2002 series) #3\" (https://www.comics.org/api/issue/243096/?format=json, fetched 2026-12-06): on sale 2002-11-13"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Howard Chaykin",
+     "David Tischman"
+    ],
+    "artists": [
+     "Marshall Rogers"
+    ]
+   }
+  },
+  {
+   "issueId": "dc-the-new-frontier-2004-1",
+   "series": "DC: The New Frontier",
+   "vol": "2004",
+   "num": "1",
+   "title": "DC: The New Frontier (2004) #1",
+   "arc": "elseworlds-dc-the-new-frontier",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2004-03",
+    "source": "DC Database, \"DC: The New Frontier Vol 1 1\" (rev 3980775, fetched 2026-12-06): cover date 2004-03",
+    "order": {
+     "date": "2004-01-21",
+     "source": "Grand Comics Database, \"DC: The New Frontier (2004 series) #1\" (https://www.comics.org/api/issue/209299/?format=json, fetched 2026-12-06): on sale 2004-01-21"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Darwyn Cooke"
+    ],
+    "artists": [
+     "Darwyn Cooke"
+    ]
+   },
+   "core": true
+  },
+  {
+   "issueId": "dc-the-new-frontier-2004-2",
+   "series": "DC: The New Frontier",
+   "vol": "2004",
+   "num": "2",
+   "title": "DC: The New Frontier (2004) #2",
+   "arc": "elseworlds-dc-the-new-frontier",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2004-04",
+    "source": "DC Database, \"DC: The New Frontier Vol 1 2\" (rev 3350281, fetched 2026-12-06): cover date 2004-04",
+    "order": {
+     "date": "2004-02-18",
+     "source": "Grand Comics Database, \"DC: The New Frontier (2004 series) #2\" (https://www.comics.org/api/issue/209300/?format=json, fetched 2026-12-06): on sale 2004-02-18"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Darwyn Cooke"
+    ],
+    "artists": [
+     "Darwyn Cooke"
+    ]
+   },
+   "core": true
+  },
+  {
+   "issueId": "dc-the-new-frontier-2004-3",
+   "series": "DC: The New Frontier",
+   "vol": "2004",
+   "num": "3",
+   "title": "DC: The New Frontier (2004) #3",
+   "arc": "elseworlds-dc-the-new-frontier",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2004-05",
+    "source": "DC Database, \"DC: The New Frontier Vol 1 3\" (rev 3884360, fetched 2026-12-06): cover date 2004-05",
+    "order": {
+     "date": "2004-03-17",
+     "source": "Grand Comics Database, \"DC: The New Frontier (2004 series) #3\" (https://www.comics.org/api/issue/209301/?format=json, fetched 2026-12-06): on sale 2004-03-17"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Darwyn Cooke"
+    ],
+    "artists": [
+     "Darwyn Cooke"
+    ]
+   },
+   "core": true
+  },
+  {
+   "issueId": "dc-the-new-frontier-2004-4",
+   "series": "DC: The New Frontier",
+   "vol": "2004",
+   "num": "4",
+   "title": "DC: The New Frontier (2004) #4",
+   "arc": "elseworlds-dc-the-new-frontier",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2004-07",
+    "source": "DC Database, \"DC: The New Frontier Vol 1 4\" (rev 3648442, fetched 2026-12-06): cover date 2004-07",
+    "order": {
+     "date": "2004-05-26",
+     "source": "Grand Comics Database, \"DC: The New Frontier (2004 series) #4\" (https://www.comics.org/api/issue/209302/?format=json, fetched 2026-12-06): on sale 2004-05-26"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Darwyn Cooke"
+    ],
+    "artists": [
+     "Darwyn Cooke"
+    ]
+   },
+   "core": true
+  },
+  {
+   "issueId": "dc-the-new-frontier-2004-5",
+   "series": "DC: The New Frontier",
+   "vol": "2004",
+   "num": "5",
+   "title": "DC: The New Frontier (2004) #5",
+   "arc": "elseworlds-dc-the-new-frontier",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2004-09",
+    "source": "DC Database, \"DC: The New Frontier Vol 1 5\" (rev 3584095, fetched 2026-12-06): cover date 2004-09",
+    "order": {
+     "date": "2004-07-28",
+     "source": "Grand Comics Database, \"DC: The New Frontier (2004 series) #5\" (https://www.comics.org/api/issue/209303/?format=json, fetched 2026-12-06): on sale 2004-07-28"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Darwyn Cooke"
+    ],
+    "artists": [
+     "Darwyn Cooke"
+    ]
+   },
+   "core": true
+  },
+  {
+   "issueId": "dc-the-new-frontier-2004-6",
+   "series": "DC: The New Frontier",
+   "vol": "2004",
+   "num": "6",
+   "title": "DC: The New Frontier (2004) #6",
+   "arc": "elseworlds-dc-the-new-frontier",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2004-11",
+    "source": "DC Database, \"DC: The New Frontier Vol 1 6\" (rev 3875786, fetched 2026-12-06): cover date 2004-11",
+    "order": {
+     "date": "2004-09-29",
+     "source": "Grand Comics Database, \"DC: The New Frontier (2004 series) #6\" (https://www.comics.org/api/issue/209304/?format=json, fetched 2026-12-06): on sale 2004-09-29"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Darwyn Cooke"
+    ],
+    "artists": [
+     "Darwyn Cooke"
+    ]
+   },
+   "core": true
+  },
+  {
+   "issueId": "green-lantern-earth-one-2018-1",
+   "series": "Green Lantern: Earth One",
+   "vol": "2018",
+   "num": "1",
+   "title": "Green Lantern: Earth One (2018) #1",
+   "arc": "elseworlds-green-lantern-earth-one",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2018-05",
+    "source": "DC Database, \"Green Lantern: Earth One Vol 1 1\" (rev 3669701, fetched 2026-12-06): cover date 2018-05",
+    "order": {
+     "date": "2018-03-14",
+     "source": "Grand Comics Database, \"Green Lantern: Earth One (2018 series) #1\" (https://www.comics.org/api/issue/1790914/?format=json, fetched 2026-12-06): on sale 2018-03-14"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Corinna Bechko",
+     "Gabriel Hardman"
+    ],
+    "artists": [
+     "Gabriel Hardman"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-legacy-2020-1",
+   "series": "Green Lantern: Legacy",
+   "vol": "2020",
+   "num": "1",
+   "title": "Green Lantern: Legacy (2020) #1",
+   "arc": "elseworlds-green-lantern-legacy",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2020-03",
+    "source": "DC Database, \"Green Lantern: Legacy Vol 1 1\" (rev 3635158, fetched 2026-12-06): cover date 2020-03",
+    "order": {
+     "date": "2020-01-15",
+     "source": "Grand Comics Database, \"Green Lantern: Legacy (2020 series) #\" (https://www.comics.org/api/issue/2055145/?format=json, fetched 2026-12-06): on sale 2020-01-15"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Minh Lê"
+    ],
+    "artists": [
+     "Andie Tong"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-earth-one-2018-2",
+   "series": "Green Lantern: Earth One",
+   "vol": "2018",
+   "num": "2",
+   "title": "Green Lantern: Earth One (2018) #2",
+   "arc": "elseworlds-green-lantern-earth-one",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2020-08",
+    "source": "DC Database, \"Green Lantern: Earth One Vol 1 2\" (rev 3669702, fetched 2026-12-06): cover date 2020-08",
+    "order": {
+     "date": "2020-08-11",
+     "source": "Grand Comics Database, \"Green Lantern: Earth One (2018 series) #2\" (https://www.comics.org/api/issue/2133395/?format=json, fetched 2026-12-06): on sale 2020-08-11"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Corinna Bechko",
+     "Gabriel Hardman"
+    ],
+    "artists": [
+     "Gabriel Hardman"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-alliance-2022",
+   "series": "Green Lantern: Alliance",
+   "vol": "2022",
+   "title": "Green Lantern: Alliance (2022)",
+   "arc": "elseworlds-green-lantern-legacy",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2022-12",
+    "source": "DC Database, \"Green Lantern: Alliance\" (rev 3985686, fetched 2026-12-06): cover date 2022-12",
+    "order": {
+     "date": "2022-10-18",
+     "source": "Grand Comics Database, \"Green Lantern: Alliance (2022 series) #\" (https://www.comics.org/api/issue/2440340/?format=json, fetched 2026-12-06): on sale 2022-10-18"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Minh Lê"
+    ],
+    "artists": [
+     "Andie Tong"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-dark-2024-1",
+   "series": "Green Lantern Dark",
+   "vol": "2024",
+   "num": "1",
+   "title": "Green Lantern Dark (2024) #1",
+   "arc": "elseworlds-green-lantern-dark",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2024-12",
+    "source": "DC Database, \"Green Lantern Dark Vol 1 1\" (rev 3787320, fetched 2026-12-06): cover date 2024-12",
+    "order": {
+     "date": "2024-10-23",
+     "source": "Grand Comics Database, \"Green Lantern Dark (2024 series) #1 [Werther Dell'Edera Cover]\" (https://www.comics.org/api/issue/2668761/?format=json, fetched 2026-12-06): on sale 2024-10-23"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Tate Brombal"
+    ],
+    "artists": [
+     "Werther Dell'Edera"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-dark-2024-2",
+   "series": "Green Lantern Dark",
+   "vol": "2024",
+   "num": "2",
+   "title": "Green Lantern Dark (2024) #2",
+   "arc": "elseworlds-green-lantern-dark",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2025-02",
+    "source": "DC Database, \"Green Lantern Dark Vol 1 2\" (rev 3787321, fetched 2026-12-06): cover date 2025-02",
+    "order": {
+     "date": "2024-12-26",
+     "source": "Grand Comics Database, \"Green Lantern Dark (2024 series) #2 [Werther Dell'Edera Cover]\" (https://www.comics.org/api/issue/2689626/?format=json, fetched 2026-12-06): on sale 2024-12-26"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Tate Brombal"
+    ],
+    "artists": [
+     "Werther Dell'Edera"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-dark-2024-3",
+   "series": "Green Lantern Dark",
+   "vol": "2024",
+   "num": "3",
+   "title": "Green Lantern Dark (2024) #3",
+   "arc": "elseworlds-green-lantern-dark",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2025-04",
+    "source": "DC Database, \"Green Lantern Dark Vol 1 3\" (rev 3787322, fetched 2026-12-06): cover date 2025-04",
+    "order": {
+     "date": "2025-02-26",
+     "source": "Grand Comics Database, \"Green Lantern Dark (2024 series) #3 [Werther Dell'Edera Cover]\" (https://www.comics.org/api/issue/2713765/?format=json, fetched 2026-12-06): on sale 2025-02-26"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Tate Brombal"
+    ],
+    "artists": [
+     "Werther Dell'Edera"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-dark-2024-4",
+   "series": "Green Lantern Dark",
+   "vol": "2024",
+   "num": "4",
+   "title": "Green Lantern Dark (2024) #4",
+   "arc": "elseworlds-green-lantern-dark",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2025-06",
+    "source": "DC Database, \"Green Lantern Dark Vol 1 4\" (rev 3816972, fetched 2026-12-06): cover date 2025-06",
+    "order": {
+     "date": "2025-04-23",
+     "source": "Grand Comics Database, \"Green Lantern Dark (2024 series) #4 [Werther Dell'Edera Cover]\" (https://www.comics.org/api/issue/2728263/?format=json, fetched 2026-12-06): on sale 2025-04-23"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Tate Brombal"
+    ],
+    "artists": [
+     "Werther Dell'Edera"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-dark-2024-5",
+   "series": "Green Lantern Dark",
+   "vol": "2024",
+   "num": "5",
+   "title": "Green Lantern Dark (2024) #5",
+   "arc": "elseworlds-green-lantern-dark",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2025-08",
+    "source": "DC Database, \"Green Lantern Dark Vol 1 5\" (rev 3928943, fetched 2026-12-06): cover date 2025-08",
+    "order": {
+     "date": "2025-06-25",
+     "source": "Grand Comics Database, \"Green Lantern Dark (2024 series) #5 [Werther Dell'Edera Cover]\" (https://www.comics.org/api/issue/2749600/?format=json, fetched 2026-12-06): on sale 2025-06-25"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Tate Brombal"
+    ],
+    "artists": [
+     "Werther Dell'Edera"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-dark-2024-6",
+   "series": "Green Lantern Dark",
+   "vol": "2024",
+   "num": "6",
+   "title": "Green Lantern Dark (2024) #6",
+   "arc": "elseworlds-green-lantern-dark",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2025-10",
+    "source": "DC Database, \"Green Lantern Dark Vol 1 6\" (rev 3809945, fetched 2026-12-06): cover date 2025-10",
+    "order": {
+     "date": "2025-08-27",
+     "source": "Grand Comics Database, \"Green Lantern Dark (2024 series) #6 [Werther Dell'Edera Cover]\" (https://www.comics.org/api/issue/2766299/?format=json, fetched 2026-12-06): on sale 2025-08-27"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Tate Brombal"
+    ],
+    "artists": [
+     "Werther Dell'Edera"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-dark-2024-7",
+   "series": "Green Lantern Dark",
+   "vol": "2024",
+   "num": "7",
+   "title": "Green Lantern Dark (2024) #7",
+   "arc": "elseworlds-green-lantern-dark",
+   "flags": [
+    "ALT"
+   ],
+   "date": {
+    "cover": "2025-12",
+    "source": "DC Database, \"Green Lantern Dark Vol 1 7\" (rev 3831380, fetched 2026-12-06): cover date 2025-12",
+    "order": {
+     "date": "2025-10-22",
+     "source": "Grand Comics Database, \"Green Lantern Dark (2024 series) #7 [Werther Dell'Edera Cover]\" (https://www.comics.org/api/issue/2779254/?format=json, fetched 2026-12-06): on sale 2025-10-22"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Tate Brombal"
+    ],
+    "artists": [
+     "Werther Dell'Edera"
+    ]
+   }
+  }
+ ]
+}

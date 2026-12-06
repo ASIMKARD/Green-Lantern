@@ -715,7 +715,26 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - rows against pages 2/2; presence 1 tag, 0 failures.
      - **Picks:** none added. Hal's on Willworld is offered in the report, which recommends none: Willworld is a standalone story, not a turning point.
      - **The build:** v6 (`4004ca5afa19`), 897 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
-   - **Next: the Elseworlds era (9000),** 27 ALT rows, then the status check and go-live v6. Stop before the go-live PR.
+   - **Elseworlds (9000), a new last era, committed on a clean report:**
+     - **The rows:** 27, every one ALT and Optional, in 10 arcs (type MINI, strand Green Lantern), by cover month, then release date:
+       - Batman: In Darkest Knight (1994); Green Lantern (1990) Annual #3, "Ring of Evil";
+       - Tangent Comics: Green Lantern (1997) #1 and Tales of the Green Lantern (1998) #1;
+       - Superman: Last Son of Earth #1–2; Green Lantern: 1001 Emerald Nights; Green Lantern: Evil's Might #1–3;
+       - DC: The New Frontier #1–6: ★, importance 5, Barebones (John, 7 Dec, Q4 A);
+       - Green Lantern: Earth One #1 (2018), Green Lantern: Legacy (2020) #1, Earth One #2 (2020), Green Lantern: Alliance (2022);
+       - Green Lantern Dark #1–7.
+       - Importance 3 for the books with the DC Database's recommended-reading mark (Ring of Evil, Last Son of Earth, 1001 Emerald Nights); 2 for the rest; all Everything but The New Frontier.
+     - **`dataset.json`:** the era (rank 9000), its band "Elseworlds, 1994–2025", the 10 arcs, and a legend line ("stories outside the main continuity; 'Show alternate stories' hides them").
+     - **Presence:** no tags. Every Lantern link on these pages names another world, so the 26 counterparts are listed in the report and never counted (John, 23 and 26 Nov). No picks.
+     - **The checks:**
+       - the order follows the rule, and the independent pass gives 43 checked (both stage 7 eras), 0 mismatches; ALT on exactly these 27 rows;
+       - every committed row keeps its reading order and its release order, and no committed file changed;
+       - rows against pages 27/27; the 3 New Frontier collections print them in our order;
+       - Alliance's "sequel to Legacy" note holds: Legacy reads before it.
+     - **In real Chromium,** on the tracker's own data: 18 eras, the last "Elseworlds 0/27 read"; "Show alternate stories" is on by default, and turning it off hides the era; no page errors.
+     - **The build:** v7 (`1e599ebd24f7`), 924 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **The status check (6 Dec), nothing new** (Research-Repo `status_check7.py`): all 29 stage 7 pages at their cited revisions; no Green Lantern (2023) #42 or Green Lantern Corps (2025) #23, and no Lanterns or Green Lantern Vol 8 volume; Green Lantern Dark ends at #7; the sweep of 133 Green Lantern volume and one-shot pages finds 5 filed as Elseworlds, all held.
+   - **Next: go-live v6,** rebuilt against `main`'s v5, with every check. Stop before the go-live PR.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -855,5 +874,5 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
-| 7 | Elseworlds (ALT) | plan approved (7 Dec); the two landmarks committed; the Elseworlds era next |
+| 7 | Elseworlds (ALT) | plan approved (7 Dec); the two landmarks and the Elseworlds era (27 ALT rows) committed; go-live v6 next |
 | 8 | The look, then the signature skin's deploy | — |
