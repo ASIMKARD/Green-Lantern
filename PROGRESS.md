@@ -734,7 +734,15 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
      - **In real Chromium,** on the tracker's own data: 18 eras, the last "Elseworlds 0/27 read"; "Show alternate stories" is on by default, and turning it off hides the era; no page errors.
      - **The build:** v7 (`1e599ebd24f7`), 924 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
    - **The status check (6 Dec), nothing new** (Research-Repo `status_check7.py`): all 29 stage 7 pages at their cited revisions; no Green Lantern (2023) #42 or Green Lantern Corps (2025) #23, and no Lanterns or Green Lantern Vol 8 volume; Green Lantern Dark ends at #7; the sweep of 133 Green Lantern volume and one-shot pages finds 5 filed as Elseworlds, all held.
-   - **Next: go-live v6,** rebuilt against `main`'s v5, with every check. Stop before the go-live PR.
+   - **Go-live is v6:** rebuilt against `main`'s `data.js` (v5). Only the version changes from v7: build `1e599ebd24f7`, 924 rows, 18 eras.
+     - `--check` is fresh, the gate gives 0 warnings, and harness 1893 and layout 508 have 0 failed.
+     - **The independent passes** (Research-Repo `205667e`):
+       - the tracker's 712 spine rows (`verify_order5.py --tracker-only --spine-only`, a new flag that also leaves out the Elseworlds): 0 mismatches;
+       - every landmark and Elseworlds row, 84 (`verify_order7.py --with-landmarks`): 0 mismatches, ALT on exactly the 27;
+       - the 304 event chapters (`verify_events5.py`): 0 problems, with the live v5 rows (893) in their order. Its 8 put-back bugs were all caught again.
+     - **The re-grade** (`regrade7.py`): the spine's 712 rows (`regrade4.py --expect=none`) give 0 tag and 0 pick changes; the 84 landmark and Elseworlds rows give 0 tag changes, and no ALT row carries a tag.
+     - **The stage report** for John's one-pass check: Research-Repo `change-report-stage7.md`.
+     - **Stopped before the go-live PR** (John, 7 Dec: "stopping before the go-live PR").
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -874,5 +882,5 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
-| 7 | Elseworlds (ALT) | plan approved (7 Dec); the two landmarks and the Elseworlds era (27 ALT rows) committed; go-live v6 next |
+| 7 | Elseworlds (ALT) | the two landmarks and the Elseworlds era (27 ALT rows) committed; go-live v6 built, stopped before its PR |
 | 8 | The look, then the signature skin's deploy | — |
