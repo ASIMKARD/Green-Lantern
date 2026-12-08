@@ -804,6 +804,21 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - **E's era-shade check, by 40-look's rule:** under "One per era" no neighbouring eras share a colour; under "One colour" all 64 are one colour. 8 of 8 rings pass. On the tracker's 18 eras every era differs from every other in every ring.
        - **Screenshots:** E's landing with a band open in Will, Rage and Hope under both era settings, at the same mock-ups link (version 4).
    - **T5's design note** (Research-Repo `t5-design.md`, also on the mock-ups page) **went to John for approval (8 Dec),** with one question: the skin's name in the skin control (Emerald, or Deep Corps). The icon frames wait for his symbol.
+   - **John's answer (8 Dec).**
+     - **The skin's name** in Settings → Look → Skin: "Lantern".
+     - **T5's design note is approved,** with three additions:
+       - **a. Older saves:** settings, backups and sync codes with no ring in them (v6 and earlier, v2 codes included) load as "Skin default" with no error. It is tested, and v7's in-place upgrade proof includes it.
+       - **b. The v9 frame:** 47-frame-v9 stays unchanged, and the "Skin default changes nothing" comparison covers the sig-v9 fixture too.
+       - **c. "Pale washes" by scheme:** a self-test that a light skin with dark era washes is still caught. "Narrow the rule; don't weaken it."
+       - "Start T5 now: template branch, then the PR for me to merge."
+     - **The Lantern look: "styling now, layout later."**
+       - For v7, the Lantern skin (E) becomes more lantern-like inside the current x frame. No control moves; the frame rule and 47-frame-v9 hold.
+       - His ideas: era boxes shaped like lanterns, power-battery ribs and a glow on the header, progress bars that charge like a battery, glowing ring-construct buttons, and a place for his symbol as the emblem.
+       - The same rules: colours from tokens only and following the ring, motion scaled by `--motion`, contrast measured on every paper and ring, controls at least 24 px.
+       - No Green Lantern emblem or logo is drawn or traced: generic shapes and effects only. The one emblem is John's symbol, used exactly as he sends it (crop, resize, pad only).
+       - **Mock-ups first:** 2–3 lantern styling options for E on the mock-ups page, the same four screens in Will and two other rings. John picks before any of it goes into Green Lantern.
+     - **Carried forward: a lantern layout (things move).** The rearranging part goes into **Template #6** as a template change, and Green Lantern gets it in its own step after that. Nothing moves in v7.
+     - **The order:** build T5 and open its PR, then the lantern mock-ups while John merges it. Stop before Green Lantern's go-live PR, as planned.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -927,7 +942,8 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
     - backups and codes carry only the tracker's own marks.
   - Tested in Chromium with two trackers sharing an event; then the iPhone steps (Safari tabs and two home-screen apps).
   - Absolute's own skin and every existing tracker stay unchanged until each is updated, and 47-frame-v9 stays green.
-- **T5:** the spectrum swatches for the signature skin, at stage 8, after John sees the mock-ups.
+- **T5:** the ring colours (Settings → Look → Ring colour), approved 8 Dec with additions a–c (stage 8, above); its template PR is in progress.
+- **The lantern layout** (John, 8 Dec): the part of the Lantern look that moves things goes into **Template #6** as a template change, then into Green Lantern in its own step after that. v7 keeps the x frame as it is.
 - **Stage 5, collections as chapter order** (John, 20 Nov): judge interleaving around the pair, meaning both series alternate near the two issues, not anywhere in the book.
   - A book that interleaves one story but prints others as blocks shouldn't count as chapter order for the blocks. Example: Green Lantern by Geoff Johns Omnibus Vol. 1 interleaves the Sinestro Corps War but prints Recharge #1–5 before Green Lantern (2005) #1–20.
   - Write it into `collections.py`'s rule at stage 5 (in that stage's own research folder); nothing in stage 1 changes.
@@ -944,4 +960,4 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
 | 7 | Elseworlds (ALT) | **live as v6 (8 Dec)**: 27 ALT rows in the Elseworlds era and 2 landmarks; every file verified live by hash |
-| 8 | The look, then the signature skin's deploy | E picked (8 Dec), with era shades; T5's design note with John; waiting for his approval and his symbol |
+| 8 | The look, then the signature skin's deploy | E picked (8 Dec), named "Lantern"; T5 approved (8 Dec), its template PR being built; then the lantern styling mock-ups; waiting for John's symbol |
