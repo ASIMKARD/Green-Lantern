@@ -774,6 +774,13 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
      - **Drawn in real Chromium** at 390 px on the tracker's own data: the landing, an era open, Reading and Settings → Look, then each direction in each of the seven ring colours. Paper and Night are shown with the accent alone.
      - **Measured:** 7 skins × 7 papers × 8 ring settings, with 49 pairs each (40-look's text pairs and outlines, plus every era box's text). 19,208 measurements, 0 failures and 0 page errors. Where a ring needed it, the accent's lightness was stepped and recorded.
      - **The icon** waits for John's image.
+   - **More green (John, 8 Dec):** "Make three more directions, D, E and F, each with far more green than A–C, ideally green from top to bottom". Each takes on a ring's colour just as strongly, and A–C stay on the page.
+     - **The three new directions** (Research-Repo `50861c1`). Each draws its page, cards, header, tab bar and era boxes from the ring's hue, so a red ring turns the whole app red:
+       - D, "Emerald City": a light green page, pale green cards, a deep green header, tab bar and band heads with a bright green glow, and solid green era boxes;
+       - E, "Deep Corps": a deep green page with raised green cards, glowing in the ring colour;
+       - F, "Power Battery": a vivid green page, deep green cards and bar, and bright solid era boxes with dark text.
+     - **Re-measured, all ten skins,** with four arc-card pairs added (53 pairs): 29,680 measurements, 0 failures and 0 page errors.
+     - **The same page, updated** (version 2), now shows all six directions with 82 screenshots.
    - **Stopped for John's pick** of a direction (the plan's first stop). Next: T5's design note, for his approval.
 
 ## Decisions (John)
