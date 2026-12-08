@@ -755,7 +755,26 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - The live `data.js` is version 6, build `1e599ebd24f7`, with 924 rows, 18 eras (the last is the Elseworlds) and 27 ALT rows. Essential view has 797 issues; Complete view, 922.
        - The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
      - **Research-Repo:** John merged #14 (stage 7's research) as `d35b203`.
-   - **Next: stage 8, the look** (PLAN.md §4). Its plan goes to John before anything starts (Research-Repo `stage8-plan.md`).
+   - **Then stage 8, the look** (PLAN.md §4): its plan went to John first (below).
+8. **Stage 8, the look and the signature skin (Green Lantern #2).**
+   - **The plan** (Research-Repo `stage8-plan.md`), **approved by John (8 Dec)** with his answers:
+     - **Q1 B:** the strapline and the manifest's description become "The Green Lantern reading order, 1959 to today".
+     - **Q2 A:** the tracker's own fonts (Anton and IBM Plex), nothing new.
+     - **Q3:** John sends the Green Lantern symbol he wants as the icon. It is used exactly as supplied: cropped, resized and padded for each size and the manifest, never redrawn or traced. The three original options are left off the mock-ups, which show his symbol at each icon size instead. Until it arrives, everything else goes ahead.
+     - **Q4:** the Ring colour row shows in every skin, starting on "Skin default", so nothing changes until a reader picks a colour.
+       - In most skins a ring colour changes only the accent.
+       - In the emerald signature skin the whole look takes on the ring's colour (its era boxes, header and highlights), all of it measured for contrast on every paper.
+       - This goes in T5's design note for approval.
+     - "Start with the mock-ups, and stop at each stop the plan names."
+   - **The mock-ups (8 Dec):** a private Artifact page, https://claude.ai/artifact/VAdFDKQR5zLRHpTngrNNQS (Research-Repo `9506155`).
+     - **Three directions,** each a candidate `franchise.signature` built on a scratch copy of this repo with its own `tools/build.py`, so the build's signature checks hold:
+       - A, "Lantern Light": light, with a ring-washed header and era boxes;
+       - B, "Oa at Night": dark, with a glowing ring colour;
+       - C, "Corps Uniform": a near-black header, tab bar and band heads, with era boxes solid in the ring colour.
+     - **Drawn in real Chromium** at 390 px on the tracker's own data: the landing, an era open, Reading and Settings → Look, then each direction in each of the seven ring colours. Paper and Night are shown with the accent alone.
+     - **Measured:** 7 skins × 7 papers × 8 ring settings, with 49 pairs each (40-look's text pairs and outlines, plus every era box's text). 19,208 measurements, 0 failures and 0 page errors. Where a ring needed it, the accent's lightness was stepped and recorded.
+     - **The icon** waits for John's image.
+   - **Stopped for John's pick** of a direction (the plan's first stop). Next: T5's design note, for his approval.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -896,4 +915,4 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
 | 7 | Elseworlds (ALT) | **live as v6 (8 Dec)**: 27 ALT rows in the Elseworlds era and 2 landmarks; every file verified live by hash |
-| 8 | The look, then the signature skin's deploy | — |
+| 8 | The look, then the signature skin's deploy | plan approved (8 Dec); the mock-ups sent; waiting for John's pick and his symbol |
