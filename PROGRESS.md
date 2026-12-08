@@ -819,6 +819,26 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - **Mock-ups first:** 2–3 lantern styling options for E on the mock-ups page, the same four screens in Will and two other rings. John picks before any of it goes into Green Lantern.
      - **Carried forward: a lantern layout (things move).** The rearranging part goes into **Template #6** as a template change, and Green Lantern gets it in its own step after that. Nothing moves in v7.
      - **The order:** build T5 and open its PR, then the lantern mock-ups while John merges it. Stop before Green Lantern's go-live PR, as planned.
+   - **T5's template PR: Pull-List-template #19** (`c8161c4`, then `b21e034`), for John to merge. CI is green.
+     - The Ring colour row comes from `franchise.rings`. The ring owns `--hue`, `--sat`, `--ring-dl` and `--ring-dlm`, and every era carries `--ef`.
+     - Older saves open as "Skin default" (addition a). "Skin default changes nothing" covers basic and sig-v9 against a capture from template `42883f2`, and 47-frame-v9 is unchanged (b). Pale washes go by scheme, with the self-test (c).
+     - **45-root, a ring axis:** when the data offers the rings, the tracker's own-data contrast and era banners run under all 8 ring settings. Go-live v7 measures the Lantern skin in every ring this way.
+     - Template harness 1936 and layout 521, both 0 failed. Each of 9 new checks was proved by putting its bug back.
+   - **The lantern styling mock-ups** (Research-Repo `bd0bcfd`; the same page, version 5: https://claude.ai/artifact/VAdFDKQR5zLRHpTngrNNQS).
+     - **How they were built:** scratch copies of this repo with T5's files from the PR, so the ring is the real setting, not an emulation. The skin is E as the "Lantern" skin, with its tokens on `var(--hue)`.
+     - **Three options:**
+       - L1, "Lantern Glow": each era box is a lantern, with a dome, a cap and handle above it, and a base band; two ribs along the header's foot; battery-cell progress; pressed buttons glow.
+       - L2, "Power Battery": rib bands on the header over a rising glow; era boxes as battery bodies, with ribs top and foot and a terminal on top; charged battery cells; a faint construct glow on every button.
+       - L3, "Construct": glowing outlines with an inner glow; lantern-outline era boxes with cage ribs at either end; every button a glowing outline; progress as beams with a bright core; read marks glow.
+     - **Each option** has the four screens in Will, Rage and Hope (40 screenshots), and a slot at the header's top right for John's symbol (36 px, a placeholder ring for now). No emblem is drawn.
+     - **Measured with the tracker's own T5 suites on each build:**
+       - 45-root: every skin × 7 papers × 8 rings, 1,440 era banners, and reachability;
+       - 55-decor: L1's 324 decorations and L2's 162;
+       - 10-sweep.
+       - Result: 0 failed.
+     - **Geometry** (`stage8_lantern.js geom`): 48 views at 320, 390 and 1024 px, default and largest. The symbol's slot covers no header text, and no rib runs under an era box's text or bar. None of the 3,744 control boxes moves compared with E.
+     - **No motion:** a signature's stylesheet allows no keyframes or transitions, so the "charging" bars show cells and nothing moves. A charging animation scaled by `--motion` would be a template change, and could join the lantern layout in Template #6.
+     - **Next:** John picks L1, L2 or L3 (or a mix) and merges T5. Then this repo copies T5 and builds the Lantern skin with his pick.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -942,7 +962,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
     - backups and codes carry only the tracker's own marks.
   - Tested in Chromium with two trackers sharing an event; then the iPhone steps (Safari tabs and two home-screen apps).
   - Absolute's own skin and every existing tracker stay unchanged until each is updated, and 47-frame-v9 stays green.
-- **T5:** the ring colours (Settings → Look → Ring colour), approved 8 Dec with additions a–c (stage 8, above); its template PR is in progress.
+- **T5:** the ring colours (Settings → Look → Ring colour), approved 8 Dec with additions a–c (stage 8, above); its template PR is Pull-List-template #19, for John to merge.
 - **The lantern layout** (John, 8 Dec): the part of the Lantern look that moves things goes into **Template #6** as a template change, then into Green Lantern in its own step after that. v7 keeps the x frame as it is.
 - **Stage 5, collections as chapter order** (John, 20 Nov): judge interleaving around the pair, meaning both series alternate near the two issues, not anywhere in the book.
   - A book that interleaves one story but prints others as blocks shouldn't count as chapter order for the blocks. Example: Green Lantern by Geoff Johns Omnibus Vol. 1 interleaves the Sinestro Corps War but prints Recharge #1–5 before Green Lantern (2005) #1–20.
@@ -960,4 +980,4 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
 | 7 | Elseworlds (ALT) | **live as v6 (8 Dec)**: 27 ALT rows in the Elseworlds era and 2 landmarks; every file verified live by hash |
-| 8 | The look, then the signature skin's deploy | E picked (8 Dec), named "Lantern"; T5 approved (8 Dec), its template PR being built; then the lantern styling mock-ups; waiting for John's symbol |
+| 8 | The look, then the signature skin's deploy | E picked (8 Dec), named "Lantern"; T5's PR (template #19) with John; three lantern styling options on the mock-ups page for his pick; waiting for his symbol |
