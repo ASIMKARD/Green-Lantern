@@ -839,6 +839,23 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
      - **Geometry** (`stage8_lantern.js geom`): 48 views at 320, 390 and 1024 px, default and largest. The symbol's slot covers no header text, and no rib runs under an era box's text or bar. None of the 3,744 control boxes moves compared with E.
      - **No motion:** a signature's stylesheet allows no keyframes or transitions, so the "charging" bars show cells and nothing moves. A charging animation scaled by `--motion` would be a template change, and could join the lantern layout in Template #6.
      - **Next:** John picks L1, L2 or L3 (or a mix) and merges T5. Then this repo copies T5 and builds the Lantern skin with his pick.
+   - **John's decisions (9 Dec).**
+     - **Lantern styling: L1, "Lantern Glow", exactly as in the mock-ups** (no bolder pass).
+     - **No symbol placeholder ships.** Until his symbol arrives, the slot isn't drawn at all. When it arrives: crop, resize and pad only.
+       - The stylesheet: Research-Repo `stage8-lantern/lantern-gl.css`, which is E plus L1 without the slot.
+     - **T5:** the Master Chat reviewed #19 and John merges it. Before copying, check with GitHub's public API that it has merged.
+     - **Next, once it has merged:**
+       - copy T5's files, and record the template commit here and in CLAUDE.md;
+       - build the Lantern skin: E with era shades, L1, the name "Lantern", `franchise.rings` with the Lantern names, and the strapline on the page and in the manifest;
+       - run all gates on this repo's data: the harness, the full layout suite (45-root's ring axis, 55-decor and 10-sweep included) and the verify gate;
+       - rebuild v7 against `main` and run the upgrade proof;
+       - stop before the go-live PR, so John can check it on his phone.
+     - **The bookmark bug, fixed in T5's PR (John: "not a separate PR").**
+       - After a sync-code merge, a drawn row's bookmark star stayed unpressed until a reload. Live v6 does the same.
+       - A merged review was stale the same way: the drawn row's ✎ showed no stars.
+       - Pull-List-template `d53afe6` brings both up to date. `9e-sync` gained 5 checks; putting the bug back fails them.
+       - The upgrade proof (`upgrade-proof/proof7.js`) now expects the star pressed after a merge. It fails 3 checks against a v7 built before the fix, and passes 35 of 35 with it.
+       - The Master Chat checks `d53afe6` before John merges.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
