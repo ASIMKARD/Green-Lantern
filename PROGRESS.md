@@ -781,6 +781,12 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - F, "Power Battery": a vivid green page, deep green cards and bar, and bright solid era boxes with dark text.
      - **Re-measured, all ten skins,** with four arc-card pairs added (53 pairs): 29,680 measurements, 0 failures and 0 page errors.
      - **The same page, updated** (version 2), now shows all six directions with 82 screenshots.
+   - **The ring names (John, 8 Dec):** the Ring colour options take the Lantern spectrum's names, in this order: Skin default, Rage, Avarice, Fear, Will, Hope, Compassion, Love (red, orange, yellow, green, blue, indigo, violet).
+     - Only the labels change: the stored values stay the colour ids (red, orange, …), so the tokens, saved settings and tests stay as they are.
+     - The names belong to Green Lantern, not the template: they go in this tracker's own data. The template's T5 row keeps plain colour names as its default, so the franchise guard and other trackers are unaffected.
+     - Each option keeps a small dot in its ring colour, and its accessible name gives both, e.g. "Will (green)".
+     - Longer labels (Compassion, Avarice): the row must fit at 320 px in every skin, by 10-sweep's clipping check, wrapping rather than scrolling if it doesn't.
+     - The T5 design note and the mock-ups page use the names. The page has them now (version 3).
    - **Stopped for John's pick** of a direction (the plan's first stop). Next: T5's design note, for his approval.
 
 ## Decisions (John)
