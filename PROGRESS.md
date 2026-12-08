@@ -743,6 +743,19 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
      - **The re-grade** (`regrade7.py`): the spine's 712 rows (`regrade4.py --expect=none`) give 0 tag and 0 pick changes; the 84 landmark and Elseworlds rows give 0 tag changes, and no ALT row carries a tag.
      - **The stage report** for John's one-pass check: Research-Repo `change-report-stage7.md`.
      - **Stopped before the go-live PR** (John, 7 Dec: "stopping before the go-live PR").
+     - **John's one-pass check (7 Dec):** "I've checked 307403c and stage 7 is clean: no live row changed or moved, the two landmarks read after Day of Judgment #5, all 27 Elseworlds rows are ALT, in release order and untagged, The New Frontier has its star, and all 29 rows match their pages with release dates."
+       - **His decision:** no pick on Willworld.
+   - **Live: v6 (8 Dec).**
+     - **The PRs:** ASIMKARD/Green-Lantern#7 (go-live v6) and ASIMKARD/Research-Repo#14 (stage 7's research).
+     - **The merge:** John merged ASIMKARD/Green-Lantern#7 as `6f6c557`.
+       - Its tree is the reviewed head `307403c`.
+       - The `v6` tag points at the merge commit ("Readable version v6 (build 1e599ebd24f7)").
+       - The Pages deployment, the version tag and CI all succeeded.
+     - **Verified live by hash** (Research-Repo `live-verify-2026-12-08-v6.tsv`): 262 of 264 files are identical.
+       - The live `data.js` is version 6, build `1e599ebd24f7`, with 924 rows, 18 eras (the last is the Elseworlds) and 27 ALT rows. Essential view has 797 issues; Complete view, 922.
+       - The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
+     - **Research-Repo:** John merged #14 (stage 7's research) as `d35b203`.
+   - **Next: stage 8, the look** (PLAN.md §4). Its plan goes to John before anything starts (Research-Repo `stage8-plan.md`).
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -882,5 +895,5 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
-| 7 | Elseworlds (ALT) | the two landmarks and the Elseworlds era (27 ALT rows) committed; go-live v6 built, stopped before its PR |
+| 7 | Elseworlds (ALT) | **live as v6 (8 Dec)**: 27 ALT rows in the Elseworlds era and 2 landmarks; every file verified live by hash |
 | 8 | The look, then the signature skin's deploy | — |
