@@ -541,6 +541,61 @@
    "coreFor": [
     "hal-jordan"
    ]
+  },
+  {
+   "issueId": "green-lantern-willworld-2001",
+   "series": "Green Lantern: Willworld",
+   "vol": "2001",
+   "title": "Green Lantern: Willworld (2001)",
+   "arc": "landmark-willworld",
+   "date": {
+    "cover": "2001-07",
+    "source": "DC Database, \"Green Lantern: Willworld\" (rev 3947797, fetched 2026-12-06): cover date 2001-07",
+    "order": {
+     "date": "2001-05-23",
+     "source": "Grand Comics Database, \"Green Lantern: WillWorld (2001 series) #\" (https://www.comics.org/api/issue/354877/?format=json, fetched 2026-12-06): on sale 2001-05-23"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Seth Fisher"
+    ]
+   },
+   "presence": [
+    {
+     "who": "hal-jordan",
+     "grade": "major"
+    }
+   ]
+  },
+  {
+   "issueId": "green-lantern-brightest-day-blackest-night-2002-1",
+   "series": "Green Lantern: Brightest Day, Blackest Night",
+   "vol": "2002",
+   "num": "1",
+   "title": "Green Lantern: Brightest Day, Blackest Night (2002) #1",
+   "arc": "landmark-brightest-day-blackest-night",
+   "date": {
+    "cover": "2002-08",
+    "source": "DC Database, \"Green Lantern: Brightest Day, Blackest Night Vol 1 1\" (rev 3568875, fetched 2026-12-06): cover date 2002-08",
+    "order": {
+     "date": "2002-07-03",
+     "source": "Grand Comics Database, \"Green Lantern: Brightest Day; Blackest Night (2002 series) #\" (https://www.comics.org/api/issue/98180/?format=json, fetched 2026-12-06): on sale 2002-07-03"
+    }
+   },
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Steven T. Seagle"
+    ],
+    "artists": [
+     "John K. Snyder III"
+    ]
+   }
   }
  ]
 }

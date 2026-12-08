@@ -671,8 +671,78 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - the 55 landmarks (`verify_order6.py`): 0 mismatches;
        - the 304 event chapters (`verify_events5.py`): 0 problems, with the live v4 rows (838) in their order. Its 8 put-back bugs were all caught again.
      - **The stage report** for John's one-pass check: Research-Repo `change-report-stage6.md`.
-     - **Next:** CI and the tag dry run saying v5. Then stop before the go-live PR. On John's word, the PRs: Green-Lantern's go-live and Research-Repo's stage 6.
+     - **John's one-pass check (5 Dec):** "I've checked 3cfcd5e and stage 6 is clean." He added Hal's pick on The Final Night #4 ("Yes, add it").
+       - Go-live v5 was rebuilt against `main`'s v4: build `93b2aa0da8c8`, head `f2cd43b`.
+       - The only change from `3cfcd5e` is that pick and the generated files.
+       - Every check was rerun: harness 1893 and layout 508, 0 failed; the independent passes 712/0, 55/0, and 304 event chapters with 0 problems; CI green.
+   - **Live: v5 (6 Dec).**
+     - **The PRs:** ASIMKARD/Green-Lantern#6 (go-live v5) and ASIMKARD/Research-Repo#13 (stage 6's research).
+     - **The merge:** John merged ASIMKARD/Green-Lantern#6 as `8a2e424`.
+       - Its tree is the reviewed head `f2cd43b`.
+       - The `v5` tag points at the merge commit ("Readable version v5 (build 93b2aa0da8c8)").
+       - The Pages deployment, the version tag and CI all succeeded.
+     - **Verified live by hash** (Research-Repo `live-verify-2026-12-06-v5.tsv`, `004453c`): 261 of 263 files are identical.
+       - The live `data.js` is version 5, build `93b2aa0da8c8`, with 895 rows, 17 eras, 9 events and 55 landmarks. Essential view has 768 issues; Complete view, 893.
+       - The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
+     - **Research-Repo:** John merged #13 (stage 6's research) as `0fc71af`.
+   - **Then stage 7, Elseworlds (ALT)** (PLAN.md): its plan went to John first (below).
        - **Done in sub-era 13:** Green Lantern: War Journal #1–2's credits were read from their pages (listed under an untitled story 2).
+
+7. **Stage 7, the Elseworlds (ALT) and two landmarks (Green Lantern #2).**
+   - **The plan** (Research-Repo `stage7-plan.md`, `6b6a061`), **approved by John (7 Dec)** with his answers:
+     - **Q1, all three:** Earth One Vol. 1–2, the two Tangent one-shots, and Legacy and Alliance.
+     - **Q2 A:** Batman: In Darkest Knight and Superman: Last Son of Earth #1–2. Last Stand on Krypton is left out, with its reason.
+     - **Q3 C:** Willworld (2001) and Brightest Day, Blackest Night (2002) join Emerald Twilight to the Spectre, after Day of Judgment #5, graded and tagged by stage 6's rules. Dragon Lord is left out, with its reason.
+     - **Q4 A:** The New Frontier: ★, importance 5, Barebones, still Optional.
+     - That makes 27 rows in a new last era, "Elseworlds" (rank 9000, every row ALT), plus 2 landmarks. No live row moves.
+   - **The pipeline** (Research-Repo `1ade65a`):
+     - `stage7_gcd.py`: stage 6's copy, with three recorded fallbacks (graphic-novel series, a one-record series as #1, an annual's series by year); 29 of 29 release dates;
+     - `stage7_collections.py`: 6 collections;
+     - `appearances7.py`: `appearances6.py`'s rule, imported unchanged;
+     - `stage7.py`: each sub-era added to the tracker as committed, built and read back;
+     - `verify_order7.py`: the independent pass;
+     - `report_stage7.py`: the reports.
+     - Legacy's row cites its page of record, "Green Lantern: Legacy Vol 1 1". The plan's "Green Lantern: Legacy" redirects to it, at the same revision.
+   - **Emerald Twilight to the Spectre (4900): two landmarks added on a clean report:**
+     - **The rows:**
+       - Green Lantern: Willworld (2001): Hal Jordan major;
+       - Green Lantern: Brightest Day, Blackest Night (2002) #1: no tags (Alan Scott isn't one of the ten).
+       - Both are Optional, Everything, importance 3, and read after Day of Judgment #5.
+     - **The checks:**
+       - the whole era's order follows the rule, and the independent pass gives 16 checked, 0 mismatches;
+       - every committed row keeps its reading order and its release order;
+       - only the era's file changed, by the two rows;
+       - rows against pages 2/2; presence 1 tag, 0 failures.
+     - **Picks:** none added. Hal's on Willworld is offered in the report, which recommends none: Willworld is a standalone story, not a turning point.
+     - **The build:** v6 (`4004ca5afa19`), 897 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **Elseworlds (9000), a new last era, committed on a clean report:**
+     - **The rows:** 27, every one ALT and Optional, in 10 arcs (type MINI, strand Green Lantern), by cover month, then release date:
+       - Batman: In Darkest Knight (1994); Green Lantern (1990) Annual #3, "Ring of Evil";
+       - Tangent Comics: Green Lantern (1997) #1 and Tales of the Green Lantern (1998) #1;
+       - Superman: Last Son of Earth #1–2; Green Lantern: 1001 Emerald Nights; Green Lantern: Evil's Might #1–3;
+       - DC: The New Frontier #1–6: ★, importance 5, Barebones (John, 7 Dec, Q4 A);
+       - Green Lantern: Earth One #1 (2018), Green Lantern: Legacy (2020) #1, Earth One #2 (2020), Green Lantern: Alliance (2022);
+       - Green Lantern Dark #1–7.
+       - Importance 3 for the books with the DC Database's recommended-reading mark (Ring of Evil, Last Son of Earth, 1001 Emerald Nights); 2 for the rest; all Everything but The New Frontier.
+     - **`dataset.json`:** the era (rank 9000), its band "Elseworlds, 1994–2025", the 10 arcs, and a legend line ("stories outside the main continuity; 'Show alternate stories' hides them").
+     - **Presence:** no tags. Every Lantern link on these pages names another world, so the 26 counterparts are listed in the report and never counted (John, 23 and 26 Nov). No picks.
+     - **The checks:**
+       - the order follows the rule, and the independent pass gives 43 checked (both stage 7 eras), 0 mismatches; ALT on exactly these 27 rows;
+       - every committed row keeps its reading order and its release order, and no committed file changed;
+       - rows against pages 27/27; the 3 New Frontier collections print them in our order;
+       - Alliance's "sequel to Legacy" note holds: Legacy reads before it.
+     - **In real Chromium,** on the tracker's own data: 18 eras, the last "Elseworlds 0/27 read"; "Show alternate stories" is on by default, and turning it off hides the era; no page errors.
+     - **The build:** v7 (`1e599ebd24f7`), 924 rows; gate 0 warnings; harness 1893, layout 508, 0 failed.
+   - **The status check (6 Dec), nothing new** (Research-Repo `status_check7.py`): all 29 stage 7 pages at their cited revisions; no Green Lantern (2023) #42 or Green Lantern Corps (2025) #23, and no Lanterns or Green Lantern Vol 8 volume; Green Lantern Dark ends at #7; the sweep of 133 Green Lantern volume and one-shot pages finds 5 filed as Elseworlds, all held.
+   - **Go-live is v6:** rebuilt against `main`'s `data.js` (v5). Only the version changes from v7: build `1e599ebd24f7`, 924 rows, 18 eras.
+     - `--check` is fresh, the gate gives 0 warnings, and harness 1893 and layout 508 have 0 failed.
+     - **The independent passes** (Research-Repo `205667e`):
+       - the tracker's 712 spine rows (`verify_order5.py --tracker-only --spine-only`, a new flag that also leaves out the Elseworlds): 0 mismatches;
+       - every landmark and Elseworlds row, 84 (`verify_order7.py --with-landmarks`): 0 mismatches, ALT on exactly the 27;
+       - the 304 event chapters (`verify_events5.py`): 0 problems, with the live v5 rows (893) in their order. Its 8 put-back bugs were all caught again.
+     - **The re-grade** (`regrade7.py`): the spine's 712 rows (`regrade4.py --expect=none`) give 0 tag and 0 pick changes; the 84 landmark and Elseworlds rows give 0 tag changes, and no ALT row carries a tag.
+     - **The stage report** for John's one-pass check: Research-Repo `change-report-stage7.md`.
+     - **Stopped before the go-live PR** (John, 7 Dec: "stopping before the go-live PR").
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -811,6 +881,6 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 3 | Green Lantern Corps and New Guardians | **live as v2 (30 Nov)**: 205 rows in 11 sub-eras; every file verified live by hash |
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
-| 6 | Pre-2004 landmarks | built and checked (5 Dec): 55 landmarks in 4 sub-eras; go-live v5 waits for John's one-pass check |
-| 7 | Elseworlds (ALT) | — |
+| 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
+| 7 | Elseworlds (ALT) | the two landmarks and the Elseworlds era (27 ALT rows) committed; go-live v6 built, stopped before its PR |
 | 8 | The look, then the signature skin's deploy | — |
