@@ -787,7 +787,23 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
      - Each option keeps a small dot in its ring colour, and its accessible name gives both, e.g. "Will (green)".
      - Longer labels (Compassion, Avarice): the row must fit at 320 px in every skin, by 10-sweep's clipping check, wrapping rather than scrolling if it doesn't.
      - The T5 design note and the mock-ups page use the names. The page has them now (version 3).
-   - **Stopped for John's pick** of a direction (the plan's first stop). Next: T5's design note, for his approval.
+   - **John's pick (8 Dec): E, "Deep Corps".** D, F and A–C stop here.
+     - **Each era gets its own shade of the ring colour.** In E every era box had been the ring colour, so all 18 eras looked the same, and "Era colours" did nothing in the emerald skin: a control that saves a value nobody reads.
+       - "One per era": each era is a different shade of the ring colour, stepped by era index the way the shared skins step hue.
+       - "One colour": every era is the same shade.
+       - It is derived from tokens and holds for 64 eras.
+     - **How:**
+       - Each era box, open era body and Reading era chip is `hsl(var(--accent-h) var(--inset-s) calc(var(--l-inset) - 6% * var(--era-split) + 12% * var(--ef) * var(--era-split)))`.
+       - `--ef` is T5's per-era step: the fractional part of era index × 0.381966, the golden step the shared skins use for hue. A stepped value must wrap, and the build allows no `mod()` in a skin.
+       - "One per era" gives 18–30 % lightness by era; "One colour" gives 24 %. The text in an era box is the full ink.
+     - **Measured** (Research-Repo `286d12f`, `stage8_eshades.js`; T5 emulated):
+       - E, Paper, Newsprint, Pull and Night × 7 papers × 8 ring settings × both era settings:
+         - on the tracker's data, 29,680 measurements;
+         - on a 64-era build, 35,840 era boxes;
+         - 0 failures in either.
+       - **E's era-shade check, by 40-look's rule:** under "One per era" no neighbouring eras share a colour; under "One colour" all 64 are one colour. 8 of 8 rings pass. On the tracker's 18 eras every era differs from every other in every ring.
+       - **Screenshots:** E's landing with a band open in Will, Rage and Hope under both era settings, at the same mock-ups link (version 4).
+   - **T5's design note** (Research-Repo `t5-design.md`, also on the mock-ups page) **went to John for approval (8 Dec),** with one question: the skin's name in the skin control (Emerald, or Deep Corps). The icon frames wait for his symbol.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -928,4 +944,4 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
 | 7 | Elseworlds (ALT) | **live as v6 (8 Dec)**: 27 ALT rows in the Elseworlds era and 2 landmarks; every file verified live by hash |
-| 8 | The look, then the signature skin's deploy | plan approved (8 Dec); the mock-ups sent; waiting for John's pick and his symbol |
+| 8 | The look, then the signature skin's deploy | E picked (8 Dec), with era shades; T5's design note with John; waiting for his approval and his symbol |
