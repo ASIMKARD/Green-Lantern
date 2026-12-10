@@ -11,7 +11,7 @@
 (function start() {
   'use strict';
   var D = window.TRACKER_DATA;
-  var SKIN_OK = '5';            // the skin beacon (F-57): the token contract styles.css must declare (4: the era box's strip, session 7; 5: the x frame, session 8)
+  var SKIN_OK = '6';            // the skin beacon (F-57): the token contract styles.css must declare (4: the era box's strip, session 7; 5: the x frame, session 8; 6: the ring colours, T5)
   if (staleShell()) return;
   var N = D.issues.length;
   var FL = D.flagBits;
@@ -147,6 +147,8 @@
       gapNotes: D.issues.some(function (r) { return !!(r[6] & FL.GAPNOTE); }),
       lookup: !!D.franchise.searchUrl,
       skins: (D.franchise.skins || []).length + (D.signature ? 1 : 0) > 1,       // the skin control (the signature skin counts)
+      rings: !!D.rings,                      // the Ring colour row (T5): the data offers the rings (franchise.rings)
+      sigPaperOff: !!(D.signature && D.signature.paper === false),   // T10: the signature skin switches the Paper row off
       legacy: !!(D.franchise.storage && D.franchise.storage.legacy)
     };
   }
@@ -238,6 +240,10 @@
      arrangement as it was up to v9, exactly (a live tracker's own skin; 47-frame-v9).
      The root carries it as data-frame, and the list remembers which frame it was
      drawn for, so a skin change that crosses frames draws everything again. */
+  /* The Paper row (T10; John, 10 Dec: "Ring colour replaces paper for emerald skin only"): a signature skin's data may
+     switch it off. While that skin is active the row isn't drawn, the page takes the skin's own paper, and the saved paper
+     is kept for the other skins. The one exception to "skins never hide a control": the shared skins never do. */
+  function paperOn() { return !(HAS.sigPaperOff && settings.skin === 'signature'); }
   function frameOf(skin) { return skin === 'signature' && D.signature && D.signature.frame === 'v9' ? 'v9' : 'x'; }
   /* A first visit opens in the skin picked on the old tracker (its saved
      settings, read only, through the data's own map), else the signature
@@ -252,6 +258,16 @@
   }
   var PAPERS = [['default', 'Skin default'], ['warm', 'Warm'], ['grey', 'Grey'], ['rose', 'Rose'], ['mint', 'Mint'], ['sky', 'Sky'],
                 ['lilac', 'Lilac']];
+  /* RING COLOURS (T5, John, 8 Dec): "Skin default", then seven rings in spectrum order. The stored value is the colour id; the
+     label is the tracker's own (franchise.rings) or the plain colour name. An option's accessible name gives both when they
+     differ ("<label> (green)"). styles.css owns the colours, so a ring changes tokens only. */
+  var RING_IDS = ['red', 'orange', 'yellow', 'green', 'blue', 'indigo', 'violet'];
+  var RING_COLOUR = { red: 'Red', orange: 'Orange', yellow: 'Yellow', green: 'Green', blue: 'Blue', indigo: 'Indigo', violet: 'Violet' };
+  function ringLabel(id) { return id === 'default' ? 'Skin default' : (D.rings && D.rings.labels && D.rings.labels[id]) || RING_COLOUR[id]; }
+  function ringName(id) {
+    var l = ringLabel(id);
+    return id === 'default' || l.toLowerCase() === id ? l : l + ' (' + id + ')';
+  }
   var LOOK = [   // [setting, root attribute, label, options, default]
     ['eraHues', 'eras', 'Era colours', [['split', 'One per era'], ['mono', 'One colour']], 'split'],
     ['textSize', 'text', 'Text size', [['s', 'Small'], ['m', 'Medium'], ['l', 'Large']], 'm'],
@@ -293,6 +309,8 @@
     s.events = s.events === 'complete' && HAS.events ? 'complete' : 'essential';
     s.presets = Array.isArray(s.presets) ? s.presets : [];
     s.paper = PAPERS.some(function (p) { return p[0] === s.paper; }) ? s.paper : 'default';
+    /* a ring the data doesn't offer, or a save from before T5 with none, is "Skin default" (John, 8 Dec) */
+    s.ring = HAS.rings && RING_IDS.indexOf(s.ring) !== -1 ? s.ring : 'default';
     LOOK.forEach(function (l) { if (!lookOk(l, s[l[0]])) s[l[0]] = l[4]; });
     if (typeof s.dys !== 'boolean') s.dys = false;
     return s;
@@ -939,7 +957,9 @@
       return ';--' + p + '-l:' + c.tab[0] + ';--' + p + '-c:' + c.tab[1] + ';--' + p + '-h:' + c.tab[2] +
              ';--' + p + '-sl:' + c.strip[0] + ';--' + p + '-sc:' + c.strip[1] + ';--' + p + '-sh:' + c.strip[2];
     };
-    var era = D.eras[e], s = '--ei:' + e;
+    /* --ef (T5): the era's step, the fractional part of its index x 0.381966, the golden step the hue ramp takes
+       (137.508 = 360 x 0.381966), so a skin can step a shade the way the others step a hue; nothing in the template uses it */
+    var era = D.eras[e], s = '--ei:' + e + ';--ef:' + +((e * 0.381966) % 1).toFixed(6);
     if (ok(era.pull) && ok(D.pullMono)) s += ';--ec:1' + toks('ec', era.pull) + toks('em', D.pullMono);
     return s;
   }
@@ -1412,6 +1432,7 @@
     if (at === -1) progress.bookmarks.push(id); else progress.bookmarks.splice(at, 1);
     btn.setAttribute('aria-pressed', at === -1 ? 'true' : 'false');
     btn.textContent = at === -1 ? '★' : '☆';
+    drawBookmark(i);                          // any other place the row is drawn
     saveProgress();
     renderPinbar();
   }
@@ -1513,6 +1534,19 @@
     var tag = rvTag(reviews[D.ids[i]]);
     return '✎' + (tag ? '<span class="b-t">' + escapeHtml(tag) + '</span>' : '');
   }
+  /* A drawn row's ✎ and bookmark star, brought up to date wherever the row is drawn: after an edit, a tap, or a merge
+     (John, 9 Dec: a merged bookmark or review showed only after a reload). rendered: renderedRows(), for many at once. */
+  function drawReview(i, rendered) {
+    (rendered ? rendered[i] || [] : $$('.row[data-i="' + i + '"]')).forEach(function (row) {
+      row.querySelectorAll('.b.rv').forEach(function (b) { b.innerHTML = rvInner(i); b.setAttribute('aria-label', rvLabel(i)); });
+    });
+  }
+  function drawBookmark(i, rendered) {
+    var on = progress.bookmarks.indexOf(D.ids[i]) !== -1;
+    (rendered ? rendered[i] || [] : $$('.row[data-i="' + i + '"]')).forEach(function (row) {
+      row.querySelectorAll('.b.bm').forEach(function (b) { b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.textContent = on ? '★' : '☆'; });
+    });
+  }
   function rvButton(i) {
     return '<button type="button" class="b rv" data-act="rv" data-i="' + i + '" aria-expanded="false" aria-label="' +
       escapeAttr(rvLabel(i)) + '">' + rvInner(i) + '</button>';
@@ -1541,10 +1575,7 @@
     if (t !== undefined) cur.t = t;
     if (!cur.r && !cur.t) delete reviews[id]; else reviews[id] = cur;
     save(REVIEWS_KEY, reviews);
-    $$('.b.rv[data-i="' + i + '"]').forEach(function (b) {
-      b.innerHTML = rvInner(i);
-      b.setAttribute('aria-label', rvLabel(i));
-    });
+    drawReview(i);
     $$('.review[data-i="' + i + '"] .star').forEach(function (b) { b.setAttribute('aria-pressed', +b.dataset.n <= cur.r ? 'true' : 'false'); });
   }
   /* The Reviews tab (F-3): in reading order, tap to jump. Reviews this list
@@ -1853,7 +1884,8 @@
     root.setAttribute('data-layout', settings.layout);
     root.setAttribute('data-skin', settings.skin);
     root.setAttribute('data-frame', frameOf(settings.skin));
-    root.setAttribute('data-paper', settings.paper);
+    root.setAttribute('data-paper', paperOn() ? settings.paper : 'default');   // T10: off, the skin's own page; the saved paper kept
+    root.setAttribute('data-ring', settings.ring);
     LOOK.forEach(function (l) { root.setAttribute('data-' + l[1], settings[l[0]]); });
     root.setAttribute('data-dys', settings.dys ? '1' : '0');
     root.setAttribute('data-table', settings.table ? '1' : '0');
@@ -1866,7 +1898,8 @@
   function setLook(k, v) {
     var was = frameOf(settings.skin);
     if (k === 'skin') { if (SKINS.indexOf(v) === -1) return; settings.skin = v; }
-    else if (k === 'paper') { if (!PAPERS.some(function (p) { return p[0] === v; })) return; settings.paper = v; }
+    else if (k === 'paper') { if (!paperOn() || !PAPERS.some(function (p) { return p[0] === v; })) return; settings.paper = v; }
+    else if (k === 'ring') { if (!HAS.rings || (v !== 'default' && RING_IDS.indexOf(v) === -1)) return; settings.ring = v; }
     else { var l = lookOf(k); if (!l || !lookOk(l, v)) return; settings[k] = v; }
     saveSettings(); applyPrefs();
     if (frameOf(settings.skin) !== was) { rerenderAll(); if (activeTab === 'reading') renderReading(); }   // another arrangement: draw it all again
@@ -2129,7 +2162,7 @@
 
   /* ---- Merge: fills in, never downgrades a read mark ---- */
   function mergeIn(data) {
-    var res = { marks: 0, kept: 0, unknown: 0, bookmarks: 0, reviews: 0 };
+    var res = { marks: 0, kept: 0, unknown: 0, bookmarks: 0, reviews: 0 }, newBm = [], newRv = [];
     Object.keys(data.marks || {}).forEach(function (id) {
       var st = data.marks[id], i = ID_I[id];
       if (CYCLE.indexOf(st) < 1) return;
@@ -2140,13 +2173,18 @@
       applyMark(i, st); res.marks++;
     });
     (data.bookmarks || []).forEach(function (id) {
-      if (ID_I[id] !== undefined && progress.bookmarks.indexOf(id) === -1) { progress.bookmarks.push(id); res.bookmarks++; }
+      if (ID_I[id] !== undefined && progress.bookmarks.indexOf(id) === -1) { progress.bookmarks.push(id); res.bookmarks++; newBm.push(ID_I[id]); }
     });
     Object.keys(data.reviews || {}).forEach(function (id) {
       var r = data.reviews[id], i = ID_I[id];
       if (i === undefined || isInert(i) || reviews[id] || !r || (!r.r && !r.t)) return;
-      reviews[id] = { r: +r.r || 0, t: String(r.t || '') }; res.reviews++;
+      reviews[id] = { r: +r.r || 0, t: String(r.t || '') }; res.reviews++; newRv.push(i);
     });
+    if (newBm.length || newRv.length) {                 // the rows already drawn show them now, not after a reload
+      var rendered = renderedRows();
+      newBm.forEach(function (i) { drawBookmark(i, rendered); });
+      newRv.forEach(function (i) { drawReview(i, rendered); });
+    }
     afterMarks();
     save(REVIEWS_KEY, reviews);
     renderPinbar();
@@ -2318,7 +2356,8 @@
       if (!settings.showJump) bits.push('no Next unread');
     } else if (k === 'look') {
       bits.push(SKIN_NAMES[settings.skin] + ' skin');
-      if (settings.paper !== 'default') bits.push(PAPERS.filter(function (p) { return p[0] === settings.paper; })[0][1] + ' paper');
+      if (paperOn() && settings.paper !== 'default') bits.push(PAPERS.filter(function (p) { return p[0] === settings.paper; })[0][1] + ' paper');
+      if (HAS.rings && settings.ring !== 'default') bits.push(ringLabel(settings.ring) + ' ring');
       LOOK.forEach(function (l) {
         if (settings[l[0]] === l[4] || (l[0] === 'eraHues' && !HAS.eras)) return;
         var o = l[3].filter(function (x) { return x[0] === settings[l[0]]; })[0];
@@ -2418,10 +2457,15 @@
     };
     h += sset('look',
       (HAS.skins ? srow('Skin', lookSeg('skin', 'Skin', SKINS.map(function (k) { return [k, SKIN_NAMES[k]]; }), settings.skin)) : '') +
-      srow('Paper', '<div class="swatches" role="group" aria-label="Paper">' + PAPERS.map(function (p) {
+      (paperOn() ? srow('Paper', '<div class="swatches" role="group" aria-label="Paper">' + PAPERS.map(function (p) {
         return '<button type="button" class="swatch" data-act="look" data-k="paper" data-v="' + p[0] + '" aria-pressed="' + (settings.paper === p[0]) +
           '" aria-label="' + escapeAttr(p[1] + ' paper') + '" title="' + escapeAttr(p[1]) + '"></button>';
-      }).join('') + '</div>') +
+      }).join('') + '</div>') : '') +
+      (HAS.rings ? srow('Ring colour', '<div class="rings" role="group" aria-label="Ring colour">' + ['default'].concat(RING_IDS).map(function (id) {
+        return '<button type="button" class="chip ring-opt" data-act="look" data-k="ring" data-v="' + id + '" aria-pressed="' + (settings.ring === id) +
+          '" aria-label="' + escapeAttr(ringName(id)) + '"><span class="ring-dot" aria-hidden="true"></span><span class="ring-name">' +
+          escapeHtml(ringLabel(id)) + '</span></button>';
+      }).join('') + '</div>') : '') +
       LOOK.filter(function (l) { return l[0] !== 'eraHues' || HAS.eras; }).map(function (l) {
         return srow(l[2], lookSeg(l[0], l[2], l[3], settings[l[0]]));
       }).join('') +

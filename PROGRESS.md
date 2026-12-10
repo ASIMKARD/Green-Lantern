@@ -743,6 +743,196 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
      - **The re-grade** (`regrade7.py`): the spine's 712 rows (`regrade4.py --expect=none`) give 0 tag and 0 pick changes; the 84 landmark and Elseworlds rows give 0 tag changes, and no ALT row carries a tag.
      - **The stage report** for John's one-pass check: Research-Repo `change-report-stage7.md`.
      - **Stopped before the go-live PR** (John, 7 Dec: "stopping before the go-live PR").
+     - **John's one-pass check (7 Dec):** "I've checked 307403c and stage 7 is clean: no live row changed or moved, the two landmarks read after Day of Judgment #5, all 27 Elseworlds rows are ALT, in release order and untagged, The New Frontier has its star, and all 29 rows match their pages with release dates."
+       - **His decision:** no pick on Willworld.
+   - **Live: v6 (8 Dec).**
+     - **The PRs:** ASIMKARD/Green-Lantern#7 (go-live v6) and ASIMKARD/Research-Repo#14 (stage 7's research).
+     - **The merge:** John merged ASIMKARD/Green-Lantern#7 as `6f6c557`.
+       - Its tree is the reviewed head `307403c`.
+       - The `v6` tag points at the merge commit ("Readable version v6 (build 1e599ebd24f7)").
+       - The Pages deployment, the version tag and CI all succeeded.
+     - **Verified live by hash** (Research-Repo `live-verify-2026-12-08-v6.tsv`): 262 of 264 files are identical.
+       - The live `data.js` is version 6, build `1e599ebd24f7`, with 924 rows, 18 eras (the last is the Elseworlds) and 27 ALT rows. Essential view has 797 issues; Complete view, 922.
+       - The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
+     - **Research-Repo:** John merged #14 (stage 7's research) as `d35b203`.
+   - **Then stage 8, the look** (PLAN.md §4): its plan went to John first (below).
+8. **Stage 8, the look and the signature skin (Green Lantern #2).**
+   - **The plan** (Research-Repo `stage8-plan.md`), **approved by John (8 Dec)** with his answers:
+     - **Q1 B:** the strapline and the manifest's description become "The Green Lantern reading order, 1959 to today".
+     - **Q2 A:** the tracker's own fonts (Anton and IBM Plex), nothing new.
+     - **Q3:** John sends the Green Lantern symbol he wants as the icon. It is used exactly as supplied: cropped, resized and padded for each size and the manifest, never redrawn or traced. The three original options are left off the mock-ups, which show his symbol at each icon size instead. Until it arrives, everything else goes ahead.
+     - **Q4:** the Ring colour row shows in every skin, starting on "Skin default", so nothing changes until a reader picks a colour.
+       - In most skins a ring colour changes only the accent.
+       - In the emerald signature skin the whole look takes on the ring's colour (its era boxes, header and highlights), all of it measured for contrast on every paper.
+       - This goes in T5's design note for approval.
+     - "Start with the mock-ups, and stop at each stop the plan names."
+   - **The mock-ups (8 Dec):** a private Artifact page, https://claude.ai/artifact/VAdFDKQR5zLRHpTngrNNQS (Research-Repo `9506155`).
+     - **Three directions,** each a candidate `franchise.signature` built on a scratch copy of this repo with its own `tools/build.py`, so the build's signature checks hold:
+       - A, "Lantern Light": light, with a ring-washed header and era boxes;
+       - B, "Oa at Night": dark, with a glowing ring colour;
+       - C, "Corps Uniform": a near-black header, tab bar and band heads, with era boxes solid in the ring colour.
+     - **Drawn in real Chromium** at 390 px on the tracker's own data: the landing, an era open, Reading and Settings → Look, then each direction in each of the seven ring colours. Paper and Night are shown with the accent alone.
+     - **Measured:** 7 skins × 7 papers × 8 ring settings, with 49 pairs each (40-look's text pairs and outlines, plus every era box's text). 19,208 measurements, 0 failures and 0 page errors. Where a ring needed it, the accent's lightness was stepped and recorded.
+     - **The icon** waits for John's image.
+   - **More green (John, 8 Dec):** "Make three more directions, D, E and F, each with far more green than A–C, ideally green from top to bottom". Each takes on a ring's colour just as strongly, and A–C stay on the page.
+     - **The three new directions** (Research-Repo `50861c1`). Each draws its page, cards, header, tab bar and era boxes from the ring's hue, so a red ring turns the whole app red:
+       - D, "Emerald City": a light green page, pale green cards, a deep green header, tab bar and band heads with a bright green glow, and solid green era boxes;
+       - E, "Deep Corps": a deep green page with raised green cards, glowing in the ring colour;
+       - F, "Power Battery": a vivid green page, deep green cards and bar, and bright solid era boxes with dark text.
+     - **Re-measured, all ten skins,** with four arc-card pairs added (53 pairs): 29,680 measurements, 0 failures and 0 page errors.
+     - **The same page, updated** (version 2), now shows all six directions with 82 screenshots.
+   - **The ring names (John, 8 Dec):** the Ring colour options take the Lantern spectrum's names, in this order: Skin default, Rage, Avarice, Fear, Will, Hope, Compassion, Love (red, orange, yellow, green, blue, indigo, violet).
+     - Only the labels change: the stored values stay the colour ids (red, orange, …), so the tokens, saved settings and tests stay as they are.
+     - The names belong to Green Lantern, not the template: they go in this tracker's own data. The template's T5 row keeps plain colour names as its default, so the franchise guard and other trackers are unaffected.
+     - Each option keeps a small dot in its ring colour, and its accessible name gives both, e.g. "Will (green)".
+     - Longer labels (Compassion, Avarice): the row must fit at 320 px in every skin, by 10-sweep's clipping check, wrapping rather than scrolling if it doesn't.
+     - The T5 design note and the mock-ups page use the names. The page has them now (version 3).
+   - **John's pick (8 Dec): E, "Deep Corps".** D, F and A–C stop here.
+     - **Each era gets its own shade of the ring colour.** In E every era box had been the ring colour, so all 18 eras looked the same, and "Era colours" did nothing in the emerald skin: a control that saves a value nobody reads.
+       - "One per era": each era is a different shade of the ring colour, stepped by era index the way the shared skins step hue.
+       - "One colour": every era is the same shade.
+       - It is derived from tokens and holds for 64 eras.
+     - **How:**
+       - Each era box, open era body and Reading era chip is `hsl(var(--accent-h) var(--inset-s) calc(var(--l-inset) - 6% * var(--era-split) + 12% * var(--ef) * var(--era-split)))`.
+       - `--ef` is T5's per-era step: the fractional part of era index × 0.381966, the golden step the shared skins use for hue. A stepped value must wrap, and the build allows no `mod()` in a skin.
+       - "One per era" gives 18–30 % lightness by era; "One colour" gives 24 %. The text in an era box is the full ink.
+     - **Measured** (Research-Repo `286d12f`, `stage8_eshades.js`; T5 emulated):
+       - E, Paper, Newsprint, Pull and Night × 7 papers × 8 ring settings × both era settings:
+         - on the tracker's data, 29,680 measurements;
+         - on a 64-era build, 35,840 era boxes;
+         - 0 failures in either.
+       - **E's era-shade check, by 40-look's rule:** under "One per era" no neighbouring eras share a colour; under "One colour" all 64 are one colour. 8 of 8 rings pass. On the tracker's 18 eras every era differs from every other in every ring.
+       - **Screenshots:** E's landing with a band open in Will, Rage and Hope under both era settings, at the same mock-ups link (version 4).
+   - **T5's design note** (Research-Repo `t5-design.md`, also on the mock-ups page) **went to John for approval (8 Dec),** with one question: the skin's name in the skin control (Emerald, or Deep Corps). The icon frames wait for his symbol.
+   - **John's answer (8 Dec).**
+     - **The skin's name** in Settings → Look → Skin: "Lantern".
+     - **T5's design note is approved,** with three additions:
+       - **a. Older saves:** settings, backups and sync codes with no ring in them (v6 and earlier, v2 codes included) load as "Skin default" with no error. It is tested, and v7's in-place upgrade proof includes it.
+       - **b. The v9 frame:** 47-frame-v9 stays unchanged, and the "Skin default changes nothing" comparison covers the sig-v9 fixture too.
+       - **c. "Pale washes" by scheme:** a self-test that a light skin with dark era washes is still caught. "Narrow the rule; don't weaken it."
+       - "Start T5 now: template branch, then the PR for me to merge."
+     - **The Lantern look: "styling now, layout later."**
+       - For v7, the Lantern skin (E) becomes more lantern-like inside the current x frame. No control moves; the frame rule and 47-frame-v9 hold.
+       - His ideas: era boxes shaped like lanterns, power-battery ribs and a glow on the header, progress bars that charge like a battery, glowing ring-construct buttons, and a place for his symbol as the emblem.
+       - The same rules: colours from tokens only and following the ring, motion scaled by `--motion`, contrast measured on every paper and ring, controls at least 24 px.
+       - No Green Lantern emblem or logo is drawn or traced: generic shapes and effects only. The one emblem is John's symbol, used exactly as he sends it (crop, resize, pad only).
+       - **Mock-ups first:** 2–3 lantern styling options for E on the mock-ups page, the same four screens in Will and two other rings. John picks before any of it goes into Green Lantern.
+     - **Carried forward: a lantern layout (things move).** The rearranging part goes into **Template #6** as a template change, and Green Lantern gets it in its own step after that. Nothing moves in v7.
+     - **The order:** build T5 and open its PR, then the lantern mock-ups while John merges it. Stop before Green Lantern's go-live PR, as planned.
+   - **T5's template PR: Pull-List-template #19** (`c8161c4`, then `b21e034`), for John to merge. CI is green.
+     - The Ring colour row comes from `franchise.rings`. The ring owns `--hue`, `--sat`, `--ring-dl` and `--ring-dlm`, and every era carries `--ef`.
+     - Older saves open as "Skin default" (addition a). "Skin default changes nothing" covers basic and sig-v9 against a capture from template `42883f2`, and 47-frame-v9 is unchanged (b). Pale washes go by scheme, with the self-test (c).
+     - **45-root, a ring axis:** when the data offers the rings, the tracker's own-data contrast and era banners run under all 8 ring settings. Go-live v7 measures the Lantern skin in every ring this way.
+     - Template harness 1936 and layout 521, both 0 failed. Each of 9 new checks was proved by putting its bug back.
+   - **The lantern styling mock-ups** (Research-Repo `bd0bcfd`; the same page, version 5: https://claude.ai/artifact/VAdFDKQR5zLRHpTngrNNQS).
+     - **How they were built:** scratch copies of this repo with T5's files from the PR, so the ring is the real setting, not an emulation. The skin is E as the "Lantern" skin, with its tokens on `var(--hue)`.
+     - **Three options:**
+       - L1, "Lantern Glow": each era box is a lantern, with a dome, a cap and handle above it, and a base band; two ribs along the header's foot; battery-cell progress; pressed buttons glow.
+       - L2, "Power Battery": rib bands on the header over a rising glow; era boxes as battery bodies, with ribs top and foot and a terminal on top; charged battery cells; a faint construct glow on every button.
+       - L3, "Construct": glowing outlines with an inner glow; lantern-outline era boxes with cage ribs at either end; every button a glowing outline; progress as beams with a bright core; read marks glow.
+     - **Each option** has the four screens in Will, Rage and Hope (40 screenshots), and a slot at the header's top right for John's symbol (36 px, a placeholder ring for now). No emblem is drawn.
+     - **Measured with the tracker's own T5 suites on each build:**
+       - 45-root: every skin × 7 papers × 8 rings, 1,440 era banners, and reachability;
+       - 55-decor: L1's 324 decorations and L2's 162;
+       - 10-sweep.
+       - Result: 0 failed.
+     - **Geometry** (`stage8_lantern.js geom`): 48 views at 320, 390 and 1024 px, default and largest. The symbol's slot covers no header text, and no rib runs under an era box's text or bar. None of the 3,744 control boxes moves compared with E.
+     - **No motion:** a signature's stylesheet allows no keyframes or transitions, so the "charging" bars show cells and nothing moves. A charging animation scaled by `--motion` would be a template change, and could join the lantern layout in Template #6.
+     - **Next:** John picks L1, L2 or L3 (or a mix) and merges T5. Then this repo copies T5 and builds the Lantern skin with his pick.
+   - **John's decisions (9 Dec).**
+     - **Lantern styling: L1, "Lantern Glow", exactly as in the mock-ups** (no bolder pass).
+     - **No symbol placeholder ships.** Until his symbol arrives, the slot isn't drawn at all. When it arrives: crop, resize and pad only.
+       - The stylesheet: Research-Repo `stage8-lantern/lantern-gl.css`, which is E plus L1 without the slot.
+     - **T5:** the Master Chat reviewed #19 and John merges it. Before copying, check with GitHub's public API that it has merged.
+     - **Next, once it has merged:**
+       - copy T5's files, and record the template commit here and in CLAUDE.md;
+       - build the Lantern skin: E with era shades, L1, the name "Lantern", `franchise.rings` with the Lantern names, and the strapline on the page and in the manifest;
+       - run all gates on this repo's data: the harness, the full layout suite (45-root's ring axis, 55-decor and 10-sweep included) and the verify gate;
+       - rebuild v7 against `main` and run the upgrade proof;
+       - stop before the go-live PR, so John can check it on his phone.
+     - **The bookmark bug, fixed in T5's PR (John: "not a separate PR").**
+       - After a sync-code merge, a drawn row's bookmark star stayed unpressed until a reload. Live v6 does the same.
+       - A merged review was stale the same way: the drawn row's ✎ showed no stars.
+       - Pull-List-template `d53afe6` brings both up to date. `9e-sync` gained 5 checks; putting the bug back fails them.
+       - The upgrade proof (`upgrade-proof/proof7.js`) now expects the star pressed after a merge. It fails 3 checks against a v7 built before the fix, and passes 35 of 35 with it.
+       - The Master Chat checks `d53afe6` before John merges.
+   - **T5 merged and copied in (10 Dec).**
+     - John merged Pull-List-template #19 as `608372e`. GitHub's public API showed it merged at 02:02 UTC, 10 Dec.
+     - **Copied:** 18 files, each first checked to be the template's pre-T5 copy (`42883f2`) here, so nothing of this repo's own was overwritten.
+       - The app, styles, build and schema: `app.js`, `styles.css`, `tools/build.py` and `schema/dataset.schema.json`.
+       - The shared docs: `BUILD-NOTES.md` and the Skill.
+       - The test suites, fixture and reference files that T5 changed.
+     - CLAUDE.md records "T5 at `608372e`" and the ring-colour rule.
+     - With no `franchise.rings` or signature yet, nothing on the page changes. Built v7 (`bddcc6e73250`). Harness 1940 and layout 521, 0 failed.
+   - **The Lantern skin, and go-live v7 (10 Dec).**
+     - **The data** (Research-Repo `stage8_apply.py`):
+       - `franchise.strapline` is "The Green Lantern reading order, 1959 to today". The build puts it in the manifest's description too.
+       - `franchise.rings` holds the Lantern names: Rage, Avarice, Fear, Will, Hope, Compassion, Love.
+       - `franchise.signature` is "Lantern": E's 56 tokens on `var(--hue)`, the x frame, and `signature.css`. The stylesheet is E with its era shades plus L1 "Lantern Glow" exactly as in the mock-ups, with no slot for the symbol until John's arrives.
+       - No row changes: the same 924 ids in the same order, and the same `dataVersion`, so compact sync codes still work.
+     - **Rebuilt against `main`'s v6:** v7, build `43dab02c4f7b`. `--check` fresh.
+     - **Gates on this repo's data:**
+       - the verify gate: 924 rows, 0 failures, 0 warnings;
+       - the harness: 1940, 0 failed;
+       - the full layout suite: 546, 0 failed. It includes:
+         - 45-root: all five skins × 7 papers × 8 ring settings, 28 pairs (worst text 4.51:1), 1,440 era banners, 74,070 reachability checks;
+         - 55-decor: the Lantern skin's 324 decorations;
+         - 10-sweep, 40-look, 42-rings and 47-frame-v9.
+     - **The in-place upgrade proof** (Research-Repo `upgrade-proof/proof7.js`): `main`'s v6, then this v7 at the same address, in real Chromium on a profile kept on disk. Run twice, with Night and with Pull picked in v6: 35 of 35 each time.
+       - **v6:** an issue read, one reading, one skipped, a bookmark, a review, and a skin picked.
+       - **One reload opens v7.**
+         - Every mark, the bookmark, the review and the skin carry over. Every stored key but the settings is unchanged.
+         - The save had no ring, so it opens on "Skin default" (both data-ring and the row), with the skin's colours exactly as in v6.
+         - The Ring colour row shows the Lantern names, and the strapline is the new one.
+       - **The service worker:** v7's worker takes over, v6's cache is gone, other trackers' caches are kept, and every cached file is v7's, byte for byte. It opens offline.
+       - **v6's sync code into v7 on a second device** brings every mark, the bookmark and the review. The drawn star is pressed and the ✎ updated with no reload, on "Skin default".
+       - **v6's backup file on a third device** replaces everything: the skin it names, and "Skin default".
+       - A first visit opens in the Lantern skin, on "Skin default".
+     - **Screenshots of the real v7** in Will, Rage and Hope, plus Settings → Look: Research-Repo `stage8-lantern/v7-shots/`.
+     - **Stopped before the go-live PR,** as planned, so John can check it on his phone. The icon still waits for his symbol.
+   - **John's decision (10 Dec): "Ring colour replaces paper for emerald skin only."**
+     - In the Lantern skin the Paper row isn't shown; Ring colour stays as it is. Every other skin keeps Paper.
+     - A narrow exception to the 4 Oct rule "skins never hide a control", approved by John: a signature skin may switch off the
+       Paper row in its own data. Shared skins never hide a control.
+     - **Template change T10, its own PR, merged before v7:** Pull-List-template #20 (`6e4eaac`).
+       - `franchise.signature.paper: false` switches the Paper row off. The build refuses the setting anywhere but a signature skin.
+       - Through the capability map (`sigPaperOff`, `paperOn()`): while that skin is active the row isn't rendered, the page takes
+         the skin's own paper, and the Look summary names no paper.
+       - The saved paper is kept, and returns in Paper, Newsprint, Pull and Night.
+       - Template harness 1968 and layout 574, 0 failed. Each new check was proved by putting its bug back.
+     - **After it merges:**
+       - copy T10 in and switch Paper off for Lantern;
+       - rebuild v7 against `main`;
+       - re-run every gate and the v6 → v7 upgrade proof. The proof gains John's case: v6 with Rose picked keeps it in that skin,
+         Lantern shows no Paper row, and switching back brings Rose back. It is in `proof7.js` now: a dry run on a scratch v7 with
+         T10 passed 38 of 38.
+       - Stop before the go-live PR again.
+   - **T10 merged and copied in; Paper off in Lantern; v7 rebuilt (10 Dec).**
+     - John merged Pull-List-template #20 as `c43b855`. GitHub's public API showed it merged at 06:29 UTC.
+     - **Copied in:** 9 files, each first checked to be the template's `608372e` copy here:
+       - `app.js`, `tools/build.py`, the schema, `BUILD-NOTES.md` and the Skill;
+       - `9f-visibility`, `10-sweep`, and the new `9p-paper-off` and `43-paper-off`.
+     - **CLAUDE.md** records "T10 at `c43b855`" and the UI-rule exception in John's words.
+     - **The data:** `franchise.signature.paper: false` for the Lantern skin (`stage8_apply.py`). Nothing else changes.
+     - **Rebuilt against `main`'s v6:** v7, build `0617925f602e`. `--check` fresh.
+     - **Gates on this repo's data:**
+       - the verify gate: 924 rows, 0 failures, 0 warnings;
+       - the harness: 1967, 0 failed;
+       - the full layout suite: 599, 0 failed. It includes:
+         - 45-root: every skin × 7 papers × 8 rings, 1,440 era banners, and 74,049 reachability checks (21 fewer: the Paper
+           swatches Lantern no longer draws, in three views);
+         - 55-decor's 324 decorations;
+         - 43-paper-off and 10-sweep;
+         - 47-frame-v9, unchanged.
+     - **The upgrade proof, v6 → v7, now with John's Rose case:** 38 of 38, run with Night + Rose and with Pull + Rose picked in v6.
+       - Rose stays in that skin.
+       - Lantern shows no Paper row, its page is its own, and Rose is kept.
+       - Switching back brings Rose back, pressed and on the page.
+       - Everything else as before: every mark, the bookmark, the review and the skin carry over; "Skin default"; the worker and
+         cache hand over; offline; v6's code and backup load.
+     - **Screenshots:** Settings → Look in Lantern (Will and Rage) runs from the skin straight to Ring colour
+       (`stage8-lantern/v7-shots/v7b-sheet.jpg`).
+     - **Stopped before the go-live PR** again, so John can check it on his phone. The icon waits for his symbol.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -866,7 +1056,8 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
     - backups and codes carry only the tracker's own marks.
   - Tested in Chromium with two trackers sharing an event; then the iPhone steps (Safari tabs and two home-screen apps).
   - Absolute's own skin and every existing tracker stay unchanged until each is updated, and 47-frame-v9 stays green.
-- **T5:** the spectrum swatches for the signature skin, at stage 8, after John sees the mock-ups.
+- **T5:** the ring colours (Settings → Look → Ring colour): merged as template `608372e` (10 Dec) and copied in; live with go-live v7.
+- **The lantern layout** (John, 8 Dec): the part of the Lantern look that moves things goes into **Template #6** as a template change, then into Green Lantern in its own step after that. v7 keeps the x frame as it is.
 - **Stage 5, collections as chapter order** (John, 20 Nov): judge interleaving around the pair, meaning both series alternate near the two issues, not anywhere in the book.
   - A book that interleaves one story but prints others as blocks shouldn't count as chapter order for the blocks. Example: Green Lantern by Geoff Johns Omnibus Vol. 1 interleaves the Sinestro Corps War but prints Recharge #1–5 before Green Lantern (2005) #1–20.
   - Write it into `collections.py`'s rule at stage 5 (in that stage's own research folder); nothing in stage 1 changes.
@@ -882,5 +1073,5 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 4 | Spectrum spin-offs | **live as v3 (30 Nov)**: 91 rows in 8 sub-eras; the presence fixes in live rows; every file verified live by hash |
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
-| 7 | Elseworlds (ALT) | the two landmarks and the Elseworlds era (27 ALT rows) committed; go-live v6 built, stopped before its PR |
-| 8 | The look, then the signature skin's deploy | — |
+| 7 | Elseworlds (ALT) | **live as v6 (8 Dec)**: 27 ALT rows in the Elseworlds era and 2 landmarks; every file verified live by hash |
+| 8 | The look, then the signature skin's deploy | T5 merged (`608372e`) and copied in; the Lantern skin (E + L1) built; go-live v7 rebuilt against `main` (`43dab02c4f7b`), T10 merged (`c43b855`) and copied in, Paper off in Lantern; go-live v7 rebuilt against `main` (`0617925f602e`), all gates and the upgrade proof (with Rose) clean; stopped before the go-live PR; the icon waits for John's symbol |

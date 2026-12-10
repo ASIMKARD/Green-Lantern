@@ -78,6 +78,11 @@ SIG_SCOPE = ':root[data-skin="signature"]'
 # is read from styles.css: the signature's CSS comes later, so setting one would
 # override the person's choice. These the page itself owns:
 RUNTIME_TOKENS = {'--fs', '--stack-h', '--motion', '--skin-ok', '--qr-paper'}
+# The ring colours (T5, John, 8 Dec): seven rings in spectrum order, offered when the data asks (franchise.rings). The ring
+# setting owns its four tokens: a skin or a signature reads them (a signature drawn from --hue follows the ring), never sets them.
+RING_IDS = ['red', 'orange', 'yellow', 'green', 'blue', 'indigo', 'violet']
+RING_TOKENS = {'--hue', '--sat', '--ring-dl', '--ring-dlm'}
+RING_MSG = 'belongs to the ring colour setting (T5): a skin reads it, never sets it'
 # Pull's layout exception (John, 9 Oct): tokens only the Pull skin sets (its tab
 # bar edge to edge, its solid era boxes). Every other skin keeps the template's
 # layout and pale eras, so a signature skin may not set them; 80-guards checks
@@ -264,7 +269,7 @@ def root_inputs(shell_root):
     m = re.search(r'(?:^|\})\s*:root\s*\{([^}]*)\}', css)
     if not m:
         return set()
-    owned = set(RUNTIME_TOKENS) | PULL_ONLY
+    owned = set(RUNTIME_TOKENS) | PULL_ONLY | RING_TOKENS
     for sel, body in re.findall(r'([^{}]+)\{([^{}]*)\}', css):
         if any(re.match(r'^:root\[data-(?!skin=)[\w-]+="[\w-]+"\]$', x.strip()) for x in sel.split(',')):
             owned |= set(re.findall(r'(--[\w-]+)\s*:', body))
@@ -298,6 +303,9 @@ def signature_skin(sig, base, shell_root, errs):
         v = tokens[k]
         if k in PULL_ONLY:
             errs.append('%s.tokens: %s %s' % (w, k, PULL_ONLY_MSG))
+            continue
+        if k in RING_TOKENS:
+            errs.append('%s.tokens: %s %s' % (w, k, RING_MSG))
             continue
         if k not in inputs:
             errs.append('%s.tokens: %s is not a known input token (styles.css :root, less the ones Look settings own)' % (w, k))
@@ -351,7 +359,15 @@ def signature_skin(sig, base, shell_root, errs):
     if frame not in FRAMES:
         errs.append('%s.frame must be one of %s: %r' % (w, ', '.join(FRAMES), frame))
         frame = 'x'
-    return {'name': name, 'css': css, 'frame': frame}
+    out = {'name': name, 'css': css, 'frame': frame}
+    # the Paper row (T10; John, 10 Dec: "Ring colour replaces paper for emerald skin only"): a signature skin may switch it
+    # off while it is active. Written only when off, so every other tracker's data is as it was.
+    paper = sig.get('paper', True)
+    if not isinstance(paper, bool):
+        errs.append('%s.paper must be true or false (false: no Paper row while this skin is active; T10)' % w)
+    elif paper is False:
+        out['paper'] = False
+    return out
 
 
 def signature_rules(css, rel, inputs, shell_root, errs):
@@ -422,6 +438,9 @@ def signature_rules(css, rel, inputs, shell_root, errs):
             if prop.startswith('--'):
                 if prop in PULL_ONLY:
                     errs.append('%s: %s' % (where, PULL_ONLY_MSG))
+                    continue
+                if prop in RING_TOKENS:
+                    errs.append('%s: %s' % (where, RING_MSG))
                     continue
                 if prop not in inputs:
                     errs.append('%s: not a known input token' % where)
@@ -790,6 +809,22 @@ def build(dataset_path, previous_datajs=None, keep=None):
         errs.append('franchise.skin "%s" must be one of franchise.skins (%s)' % (skin, ', '.join(skins)))
     # the signature skin (John, 6 Oct): offered first, and a first visit opens in it
     signature = signature_skin(fr['signature'], base, ROOT, errs) if 'signature' in fr else None
+    # only a signature skin may switch the Paper row off (T10): never the tracker as a whole, and never a shared skin
+    if 'paper' in fr:
+        errs.append('franchise.paper: only a signature skin may switch the Paper row off: franchise.signature.paper: false '
+                    '(T10; John, 10 Dec)')
+    # the ring colours (T5): true gives the plain colour names; an object gives the tracker's own label for each ring
+    rings = None
+    if fr.get('rings') is not None:
+        rc = fr['rings']
+        if rc is True:
+            rings = {'labels': {}}
+        elif (isinstance(rc, dict) and sorted(rc) == sorted(RING_IDS) and
+              all(isinstance(v, str) and v == v.strip() and 1 <= len(v) <= 16 for v in rc.values())):
+            rings = {'labels': {k: rc[k] for k in RING_IDS}}
+        else:
+            errs.append('franchise.rings must be true (the plain colour names) or an object giving each of %s a label of 1-16 '
+                        'characters' % ', '.join(RING_IDS))
     offered = ([SIGNATURE] if signature else []) + skins
     # an old tracker's skin pick, read once on a first visit: a field of its saved settings + value -> skin
     legacy = (fr.get('storage') or {}).get('legacy') or {}
@@ -1493,6 +1528,7 @@ def build(dataset_path, previous_datajs=None, keep=None):
                                                      'background', 'searchUrl', 'dualOrder', 'storage')
                            if k in fr}, skins=skins, skin=skin, icons={k: './' + v for k, v in sorted(icons.items())}),
         'signature': signature,
+        'rings': rings,
         'eras': [dict({'id': e['id'], 'name': e['name'], 'rank': e['rank'], 'years': e.get('years', ''),
                        'intro': e.get('intro', '')}, **era_colours[i]) for i, e in enumerate(eras)],
         # what Pull draws for "One colour": every era in the palette's navy; each era carries its own as 'pull'

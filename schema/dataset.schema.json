@@ -195,6 +195,71 @@
      ],
      "description": "The skin a first visit opens in (default: the first of skins). Must be one of skins."
     },
+    "rings": {
+     "description": "The ring colours (T5): the Ring colour row in Settings → Look, offered when this is set. true gives the plain colour names; an object gives this tracker's own label for each ring. The stored values stay the colour ids.",
+     "oneOf": [
+      {
+       "const": true
+      },
+      {
+       "type": "object",
+       "required": [
+        "red",
+        "orange",
+        "yellow",
+        "green",
+        "blue",
+        "indigo",
+        "violet"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "red": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 16,
+         "pattern": "^\\S(.*\\S)?$"
+        },
+        "orange": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 16,
+         "pattern": "^\\S(.*\\S)?$"
+        },
+        "yellow": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 16,
+         "pattern": "^\\S(.*\\S)?$"
+        },
+        "green": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 16,
+         "pattern": "^\\S(.*\\S)?$"
+        },
+        "blue": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 16,
+         "pattern": "^\\S(.*\\S)?$"
+        },
+        "indigo": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 16,
+         "pattern": "^\\S(.*\\S)?$"
+        },
+        "violet": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 16,
+         "pattern": "^\\S(.*\\S)?$"
+        }
+       }
+      }
+     ]
+    },
     "signature": {
      "type": "object",
      "required": [
@@ -274,6 +339,10 @@
       "stylesheet": {
        "type": "string",
        "description": "A look-only stylesheet, relative to dataset.json. Every selector starts with :root[data-skin=\"signature\"]; only colours from tokens, background images, borders, radii, shadows and font settings."
+      },
+      "paper": {
+       "type": "boolean",
+       "description": "false switches the Paper row off while this skin is active: its look owns the page colour (T10; John, 10 Dec: \"Ring colour replaces paper for emerald skin only\"). The saved paper is kept, and returns in the other skins. Only a signature skin may do this; the shared skins never hide a control."
       }
      }
     },
