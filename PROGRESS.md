@@ -864,6 +864,32 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - The test suites, fixture and reference files that T5 changed.
      - CLAUDE.md records "T5 at `608372e`" and the ring-colour rule.
      - With no `franchise.rings` or signature yet, nothing on the page changes. Built v7 (`bddcc6e73250`). Harness 1940 and layout 521, 0 failed.
+   - **The Lantern skin, and go-live v7 (10 Dec).**
+     - **The data** (Research-Repo `stage8_apply.py`):
+       - `franchise.strapline` is "The Green Lantern reading order, 1959 to today". The build puts it in the manifest's description too.
+       - `franchise.rings` holds the Lantern names: Rage, Avarice, Fear, Will, Hope, Compassion, Love.
+       - `franchise.signature` is "Lantern": E's 56 tokens on `var(--hue)`, the x frame, and `signature.css`. The stylesheet is E with its era shades plus L1 "Lantern Glow" exactly as in the mock-ups, with no slot for the symbol until John's arrives.
+       - No row changes: the same 924 ids in the same order, and the same `dataVersion`, so compact sync codes still work.
+     - **Rebuilt against `main`'s v6:** v7, build `43dab02c4f7b`. `--check` fresh.
+     - **Gates on this repo's data:**
+       - the verify gate: 924 rows, 0 failures, 0 warnings;
+       - the harness: 1940, 0 failed;
+       - the full layout suite: 546, 0 failed. It includes:
+         - 45-root: all five skins × 7 papers × 8 ring settings, 28 pairs (worst text 4.51:1), 1,440 era banners, 74,070 reachability checks;
+         - 55-decor: the Lantern skin's 324 decorations;
+         - 10-sweep, 40-look, 42-rings and 47-frame-v9.
+     - **The in-place upgrade proof** (Research-Repo `upgrade-proof/proof7.js`): `main`'s v6, then this v7 at the same address, in real Chromium on a profile kept on disk. Run twice, with Night and with Pull picked in v6: 35 of 35 each time.
+       - **v6:** an issue read, one reading, one skipped, a bookmark, a review, and a skin picked.
+       - **One reload opens v7.**
+         - Every mark, the bookmark, the review and the skin carry over. Every stored key but the settings is unchanged.
+         - The save had no ring, so it opens on "Skin default" (both data-ring and the row), with the skin's colours exactly as in v6.
+         - The Ring colour row shows the Lantern names, and the strapline is the new one.
+       - **The service worker:** v7's worker takes over, v6's cache is gone, other trackers' caches are kept, and every cached file is v7's, byte for byte. It opens offline.
+       - **v6's sync code into v7 on a second device** brings every mark, the bookmark and the review. The drawn star is pressed and the ✎ updated with no reload, on "Skin default".
+       - **v6's backup file on a third device** replaces everything: the skin it names, and "Skin default".
+       - A first visit opens in the Lantern skin, on "Skin default".
+     - **Screenshots of the real v7** in Will, Rage and Hope, plus Settings → Look: Research-Repo `stage8-lantern/v7-shots/`.
+     - **Stopped before the go-live PR,** as planned, so John can check it on his phone. The icon still waits for his symbol.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -987,7 +1013,7 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
     - backups and codes carry only the tracker's own marks.
   - Tested in Chromium with two trackers sharing an event; then the iPhone steps (Safari tabs and two home-screen apps).
   - Absolute's own skin and every existing tracker stay unchanged until each is updated, and 47-frame-v9 stays green.
-- **T5:** the ring colours (Settings → Look → Ring colour), approved 8 Dec with additions a–c (stage 8, above); its template PR is Pull-List-template #19, for John to merge.
+- **T5:** the ring colours (Settings → Look → Ring colour): merged as template `608372e` (10 Dec) and copied in; live with go-live v7.
 - **The lantern layout** (John, 8 Dec): the part of the Lantern look that moves things goes into **Template #6** as a template change, then into Green Lantern in its own step after that. v7 keeps the x frame as it is.
 - **Stage 5, collections as chapter order** (John, 20 Nov): judge interleaving around the pair, meaning both series alternate near the two issues, not anywhere in the book.
   - A book that interleaves one story but prints others as blocks shouldn't count as chapter order for the blocks. Example: Green Lantern by Geoff Johns Omnibus Vol. 1 interleaves the Sinestro Corps War but prints Recharge #1–5 before Green Lantern (2005) #1–20.
@@ -1005,4 +1031,4 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
 | 7 | Elseworlds (ALT) | **live as v6 (8 Dec)**: 27 ALT rows in the Elseworlds era and 2 landmarks; every file verified live by hash |
-| 8 | The look, then the signature skin's deploy | E picked (8 Dec), named "Lantern"; T5's PR (template #19) with John; three lantern styling options on the mock-ups page for his pick; waiting for his symbol |
+| 8 | The look, then the signature skin's deploy | T5 merged (`608372e`) and copied in; the Lantern skin (E + L1) built; go-live v7 rebuilt against `main` (`43dab02c4f7b`), all gates and the upgrade proof clean; stopped before the go-live PR; the icon waits for John's symbol |
