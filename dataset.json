@@ -79,7 +79,8 @@
     "--era-done-ink": "var(--ink)"
    },
    "stylesheet": "signature.css",
-   "frame": "x"
+   "frame": "x",
+   "paper": false
   }
  },
  "eras": [

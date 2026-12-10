@@ -1,7 +1,7 @@
 # CLAUDE.md — read this before touching anything
 
 This is the **Green Lantern** tracker, built on Pull-List-template v3 (copied at template
-`f7ae723`; template T0 at `9aac63d`; T1 + T2 at `b9a0128`; T7 at `d5c1585`; T6 at `e21c338`; T8 at `3241eb8`; T9 at `9a33acb`; T5 at `608372e`). Where the work stands and where the next step begins: `PROGRESS.md`. The approved
+`f7ae723`; template T0 at `9aac63d`; T1 + T2 at `b9a0128`; T7 at `d5c1585`; T6 at `e21c338`; T8 at `3241eb8`; T9 at `9a33acb`; T5 at `608372e`; T10 at `c43b855`). Where the work stands and where the next step begins: `PROGRESS.md`. The approved
 plan: `PLAN.md`.
 
 ## Repo rules (read first, every session)
@@ -246,6 +246,12 @@ a running log of what it did, and a word-for-word archive of the session.
 - **Data-driven visibility: a rule, not a one-off (decided 4 Oct).** A control or
   section renders only when the dataset gives it something to do. The data
   decides this, never a setting or a skin; skins never hide a control.
+  - **The one exception (T10; John, 10 Dec): "Ring colour replaces paper for emerald skin only."**
+    - A signature skin may switch off the Paper row in its own data (`franchise.signature.paper: false`). The Lantern skin does.
+    - While that skin is active, the row isn't rendered: the capability map's `sigPaperOff` decides it, never CSS. The page
+      takes the skin's own paper.
+    - The saved paper is kept, never overwritten. It returns with the row in the other skins.
+    - The shared skins never hide a control, and the build refuses the setting anywhere but a signature skin.
   - **One medium:** no per-format header lines, no format filter, no progress-mode
     setting, no duration copy and no "+N untimed". Verbs are that medium's own; for
     comics that is plain "Read".

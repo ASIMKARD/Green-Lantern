@@ -907,6 +907,32 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
          Lantern shows no Paper row, and switching back brings Rose back. It is in `proof7.js` now: a dry run on a scratch v7 with
          T10 passed 38 of 38.
        - Stop before the go-live PR again.
+   - **T10 merged and copied in; Paper off in Lantern; v7 rebuilt (10 Dec).**
+     - John merged Pull-List-template #20 as `c43b855`. GitHub's public API showed it merged at 06:29 UTC.
+     - **Copied in:** 9 files, each first checked to be the template's `608372e` copy here:
+       - `app.js`, `tools/build.py`, the schema, `BUILD-NOTES.md` and the Skill;
+       - `9f-visibility`, `10-sweep`, and the new `9p-paper-off` and `43-paper-off`.
+     - **CLAUDE.md** records "T10 at `c43b855`" and the UI-rule exception in John's words.
+     - **The data:** `franchise.signature.paper: false` for the Lantern skin (`stage8_apply.py`). Nothing else changes.
+     - **Rebuilt against `main`'s v6:** v7, build `0617925f602e`. `--check` fresh.
+     - **Gates on this repo's data:**
+       - the verify gate: 924 rows, 0 failures, 0 warnings;
+       - the harness: 1967, 0 failed;
+       - the full layout suite: 599, 0 failed. It includes:
+         - 45-root: every skin × 7 papers × 8 rings, 1,440 era banners, and 74,049 reachability checks (21 fewer: the Paper
+           swatches Lantern no longer draws, in three views);
+         - 55-decor's 324 decorations;
+         - 43-paper-off and 10-sweep;
+         - 47-frame-v9, unchanged.
+     - **The upgrade proof, v6 → v7, now with John's Rose case:** 38 of 38, run with Night + Rose and with Pull + Rose picked in v6.
+       - Rose stays in that skin.
+       - Lantern shows no Paper row, its page is its own, and Rose is kept.
+       - Switching back brings Rose back, pressed and on the page.
+       - Everything else as before: every mark, the bookmark, the review and the skin carry over; "Skin default"; the worker and
+         cache hand over; offline; v6's code and backup load.
+     - **Screenshots:** Settings → Look in Lantern (Will and Rage) runs from the skin straight to Ring colour
+       (`stage8-lantern/v7-shots/v7b-sheet.jpg`).
+     - **Stopped before the go-live PR** again, so John can check it on his phone. The icon waits for his symbol.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -1048,4 +1074,4 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
 | 7 | Elseworlds (ALT) | **live as v6 (8 Dec)**: 27 ALT rows in the Elseworlds era and 2 landmarks; every file verified live by hash |
-| 8 | The look, then the signature skin's deploy | T5 merged (`608372e`) and copied in; the Lantern skin (E + L1) built; go-live v7 rebuilt against `main` (`43dab02c4f7b`), all gates and the upgrade proof clean; then T10 (Paper off in Lantern, John, 10 Dec): template PR #20, then v7 again; stopped before the go-live PR; the icon waits for John's symbol |
+| 8 | The look, then the signature skin's deploy | T5 merged (`608372e`) and copied in; the Lantern skin (E + L1) built; go-live v7 rebuilt against `main` (`43dab02c4f7b`), T10 merged (`c43b855`) and copied in, Paper off in Lantern; go-live v7 rebuilt against `main` (`0617925f602e`), all gates and the upgrade proof (with Rose) clean; stopped before the go-live PR; the icon waits for John's symbol |
