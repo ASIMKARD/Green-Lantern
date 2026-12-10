@@ -933,6 +933,23 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
      - **Screenshots:** Settings → Look in Lantern (Will and Rage) runs from the skin straight to Ring colour
        (`stage8-lantern/v7-shots/v7b-sheet.jpg`).
      - **Stopped before the go-live PR** again, so John can check it on his phone. The icon waits for his symbol.
+   - **Go-live v7 (10 Dec).**
+     - **The Master Chat checked `77cb6b8`:**
+       - the 924 rows are the same as `main`, and `dataVersion` `cd9e89ff6f99` is unchanged;
+       - T10's 9 files match template `c43b855`;
+       - the harness gives 1,967 with 0 failed, and the generated files are fresh;
+       - Lantern has no Paper row and 8 ring buttons, and Night has all 7 swatches.
+     - **John: "open the go-live PR for v7."**
+       - It was Green-Lantern #8, 12 commits on top of `main`. CI passed on both runs; the PR run took 12 min 46 s, against the
+         workflow's 15-minute limit.
+       - **Merged** as `6753df2` at 09:45 UTC, checked on GitHub's public API.
+     - **Live, verified by hash** (Research-Repo `live_verify.py`, `live-verify-2026-12-10-v7.tsv`): 269 of the 271 files in `main`
+       are byte for byte what GitHub Pages serves. The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
+     - **Tags:** `version-tag.yml` tagged `v7` on the merge commit `6753df2`, and `v6` stays on `6f6c557`.
+     - **Stage 8 is done except the icon,** which waits for John's symbol (cropped, resized and padded only). The header's slot for
+       it is drawn once it arrives.
+     - **Open question for John:** raise the CI time limit from 15 to 25 minutes, as a small template change copied here? (Asked
+       10 Dec, not yet answered.)
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -1074,4 +1091,4 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
 | 7 | Elseworlds (ALT) | **live as v6 (8 Dec)**: 27 ALT rows in the Elseworlds era and 2 landmarks; every file verified live by hash |
-| 8 | The look, then the signature skin's deploy | T5 merged (`608372e`) and copied in; the Lantern skin (E + L1) built; go-live v7 rebuilt against `main` (`43dab02c4f7b`), T10 merged (`c43b855`) and copied in, Paper off in Lantern; go-live v7 rebuilt against `main` (`0617925f602e`), all gates and the upgrade proof (with Rose) clean; stopped before the go-live PR; the icon waits for John's symbol |
+| 8 | The look, then the signature skin's deploy | T5 merged (`608372e`) and copied in; the Lantern skin (E + L1) built; go-live v7 rebuilt against `main` (`43dab02c4f7b`), **live as v7 (10 Dec)**: the Lantern skin (E + L1), the ring colours (T5) and no Paper row in Lantern (T10); every file verified live by hash, `v7` tagged; the icon waits for John's symbol |
