@@ -890,6 +890,23 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - A first visit opens in the Lantern skin, on "Skin default".
      - **Screenshots of the real v7** in Will, Rage and Hope, plus Settings → Look: Research-Repo `stage8-lantern/v7-shots/`.
      - **Stopped before the go-live PR,** as planned, so John can check it on his phone. The icon still waits for his symbol.
+   - **John's decision (10 Dec): "Ring colour replaces paper for emerald skin only."**
+     - In the Lantern skin the Paper row isn't shown; Ring colour stays as it is. Every other skin keeps Paper.
+     - A narrow exception to the 4 Oct rule "skins never hide a control", approved by John: a signature skin may switch off the
+       Paper row in its own data. Shared skins never hide a control.
+     - **Template change T10, its own PR, merged before v7:** Pull-List-template #20 (`6e4eaac`).
+       - `franchise.signature.paper: false` switches the Paper row off. The build refuses the setting anywhere but a signature skin.
+       - Through the capability map (`sigPaperOff`, `paperOn()`): while that skin is active the row isn't rendered, the page takes
+         the skin's own paper, and the Look summary names no paper.
+       - The saved paper is kept, and returns in Paper, Newsprint, Pull and Night.
+       - Template harness 1968 and layout 574, 0 failed. Each new check was proved by putting its bug back.
+     - **After it merges:**
+       - copy T10 in and switch Paper off for Lantern;
+       - rebuild v7 against `main`;
+       - re-run every gate and the v6 → v7 upgrade proof. The proof gains John's case: v6 with Rose picked keeps it in that skin,
+         Lantern shows no Paper row, and switching back brings Rose back. It is in `proof7.js` now: a dry run on a scratch v7 with
+         T10 passed 38 of 38.
+       - Stop before the go-live PR again.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -1031,4 +1048,4 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
 | 7 | Elseworlds (ALT) | **live as v6 (8 Dec)**: 27 ALT rows in the Elseworlds era and 2 landmarks; every file verified live by hash |
-| 8 | The look, then the signature skin's deploy | T5 merged (`608372e`) and copied in; the Lantern skin (E + L1) built; go-live v7 rebuilt against `main` (`43dab02c4f7b`), all gates and the upgrade proof clean; stopped before the go-live PR; the icon waits for John's symbol |
+| 8 | The look, then the signature skin's deploy | T5 merged (`608372e`) and copied in; the Lantern skin (E + L1) built; go-live v7 rebuilt against `main` (`43dab02c4f7b`), all gates and the upgrade proof clean; then T10 (Paper off in Lantern, John, 10 Dec): template PR #20, then v7 again; stopped before the go-live PR; the icon waits for John's symbol |
