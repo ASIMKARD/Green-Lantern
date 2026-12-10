@@ -856,6 +856,14 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
        - Pull-List-template `d53afe6` brings both up to date. `9e-sync` gained 5 checks; putting the bug back fails them.
        - The upgrade proof (`upgrade-proof/proof7.js`) now expects the star pressed after a merge. It fails 3 checks against a v7 built before the fix, and passes 35 of 35 with it.
        - The Master Chat checks `d53afe6` before John merges.
+   - **T5 merged and copied in (10 Dec).**
+     - John merged Pull-List-template #19 as `608372e`. GitHub's public API showed it merged at 02:02 UTC, 10 Dec.
+     - **Copied:** 18 files, each first checked to be the template's pre-T5 copy (`42883f2`) here, so nothing of this repo's own was overwritten.
+       - The app, styles, build and schema: `app.js`, `styles.css`, `tools/build.py` and `schema/dataset.schema.json`.
+       - The shared docs: `BUILD-NOTES.md` and the Skill.
+       - The test suites, fixture and reference files that T5 changed.
+     - CLAUDE.md records "T5 at `608372e`" and the ring-colour rule.
+     - With no `franchise.rings` or signature yet, nothing on the page changes. Built v7 (`bddcc6e73250`). Harness 1940 and layout 521, 0 failed.
 
 ## Decisions (John)
 - **14 Nov, question forms:**

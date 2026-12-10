@@ -1,7 +1,7 @@
 # CLAUDE.md — read this before touching anything
 
 This is the **Green Lantern** tracker, built on Pull-List-template v3 (copied at template
-`f7ae723`; template T0 at `9aac63d`; T1 + T2 at `b9a0128`; T7 at `d5c1585`; T6 at `e21c338`; T8 at `3241eb8`; T9 at `9a33acb`). Where the work stands and where the next step begins: `PROGRESS.md`. The approved
+`f7ae723`; template T0 at `9aac63d`; T1 + T2 at `b9a0128`; T7 at `d5c1585`; T6 at `e21c338`; T8 at `3241eb8`; T9 at `9a33acb`; T5 at `608372e`). Where the work stands and where the next step begins: `PROGRESS.md`. The approved
 plan: `PLAN.md`.
 
 ## Repo rules (read first, every session)
@@ -210,6 +210,11 @@ a running log of what it did, and a word-for-word archive of the session.
   era by its date. Release order is untouched. `BUILD-NOTES.md`, "Event chapters in the event's order".
   An event's "Complete view adds N" note also heads the arc of its first chapter the tracker has, naming the
   event (T9; John, 3 Dec; `data.js` `events[].first`). `BUILD-NOTES.md`, "The event note on its first chapter's arc".
+- **Ring colours (T5; John, 8 and 9 Dec).** `franchise.rings` offers Settings → Look → Ring colour: "Skin default", then the
+  seven rings, labelled here with the Lantern names (Rage, Avarice, Fear, Will, Hope, Compassion, Love); the stored value is
+  always the colour id. The ring owns `--hue`, `--sat`, `--ring-dl` and `--ring-dlm`: the signature skin reads them so its whole
+  look follows the ring, and never sets them. A save with no ring opens as "Skin default". 45-root measures this tracker's data
+  under every ring setting. `BUILD-NOTES.md`, "Ring colours (T5)".
 - **An era's own colour** (`eras[].colour`, `#RRGGBB`, optional) is drawn exactly
   as given in Pull (John, 12 Oct), and ignored by every other skin. The build warns,
   never fails, when white text on it is under 4.5:1.
