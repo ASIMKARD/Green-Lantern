@@ -4,6 +4,23 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 `PLAN.md`; the rules are `CLAUDE.md`. Sessions: Green Lantern #1 (14–26 Nov) and Green Lantern #2 (26 Nov on), their logs in Master-Repo
 `log/green-lantern-1.md` and `log/green-lantern-2.md`.
 
+## Where it stands (11 Dec, session "Template #6"): v8, the lantern layout, under way
+John, 11 Dec: carry on in the Template #6 chat with Green Lantern's lantern layout; log to Master-Repo `log/template-6.md`.
+- **Template #6 copied in (template `8e4cf49`, PR #22; with step 1, PR #21).**
+  - Before the copy, every template file it changes was checked as still the previous copy (`c43b855`). The five that differ are
+    this repo's own: CLAUDE.md, PROGRESS.md and the generated files. `.nojekyll` was already here, empty, as the template's is.
+  - Copied as they are: `app.js`, `styles.css`, `tools/build.py`, `schema/dataset.schema.json`, `BUILD-NOTES.md`, `MIGRATING.md`,
+    the Skill, `test/layout/{lib,10-sweep,40-look,60-stack}.js`, and the new `48-arrange`, `test/lib/arrange.js` and `9q-arrange`.
+    `CLAUDE.md` takes the template's lines (the regions map in the UI rules, the repo map).
+  - Rebuilt from `main`'s `data.js`: v8 (`085ca2ea8aeb`). No regions map yet, so the page draws as v7 does.
+  - Harness 2016 assertions, 0 failed (42 suites). Layout 624, 0 failed (15 suites).
+- **The template's CI fix (PR #23, open):** a step before the Chromium install removes the runner's Microsoft package source
+  (403, "no longer signed"). Its CI is green. It comes here once John merges it.
+- **Next:** the mock-ups, 2–3 lantern arrangements as regions maps on this data, in Will and two other rings, measured, on the
+  mock-ups page. John picks; then v8 is built with the picked map, every gate run, and the v7 → v8 upgrade proof made. Stop
+  before the go-live PR.
+- **The icon** goes in v8 only if John's symbol has arrived by then; otherwise it is v9.
+
 ## Where it stands (10 Dec, end of Green Lantern #2)
 - **Live: v7** (`main` `6753df2`, tag `v7`; `v6` on `6f6c557`). That is 924 rows in 18 eras, stages 0–8, with the Lantern skin
   (E + L1), the ring colours (T5) and no Paper row in Lantern (T10). Every live file was verified by hash on 10 Dec: 269 of 271,

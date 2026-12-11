@@ -1,7 +1,7 @@
 # CLAUDE.md — read this before touching anything
 
 This is the **Green Lantern** tracker, built on Pull-List-template v3 (copied at template
-`f7ae723`; template T0 at `9aac63d`; T1 + T2 at `b9a0128`; T7 at `d5c1585`; T6 at `e21c338`; T8 at `3241eb8`; T9 at `9a33acb`; T5 at `608372e`; T10 at `c43b855`). Where the work stands and where the next step begins: `PROGRESS.md`. The approved
+`f7ae723`; template T0 at `9aac63d`; T1 + T2 at `b9a0128`; T7 at `d5c1585`; T6 at `e21c338`; T8 at `3241eb8`; T9 at `9a33acb`; T5 at `608372e`; T10 at `c43b855`; Template #6 at `8e4cf49`). Where the work stands and where the next step begins: `PROGRESS.md`. The approved
 plan: `PLAN.md`.
 
 ## Repo rules (read first, every session)
@@ -180,8 +180,8 @@ a running log of what it did, and a word-for-word archive of the session.
 | `tools/verify_gate.py`, `tools/verify.py`, `tools/verify.lock` | the verify gate; `verify.py` is Research-Repo's, pinned byte for byte — never edit it here |
 | `tools/version_tag.py`, `.github/workflows/version-tag.yml` | version tags: a merge into `main` that changes the readable version is tagged `vN` (John, 12 Oct); never moves or touches an existing tag |
 | `README.md`, `BUILD-NOTES.md`, `MIGRATING.md`, `.claude/skills/comic-tracker-build/` | start a tracker; conventions; migrating; the Skill. `25-docs` checks every path and command they name |
-| `test/layout/` | real-Chromium suites (`npm run test:layout`): overflow sweep, motion, fonts, the rule finder, contrast, Pull vs X-Men (`ref/`), the v9 frame's guard (47-frame-v9). Same runner; CI runs it |
-| `test/run.js` | the harness; `test/suites/*.test.js`; `test/fixtures/` (`basic`, `no-periods`, `mixed` formats, `minimal` (comics only, one era, no extras), `pull-ref` (the X-Men comparison's data), `sig-v9` (the v9 frame's guard), `broken/*`, `gate/*`); `test/lib/colour.js`, the tests' own copy of the colour maths (OKLCH, the sRGB gamut, contrast) |
+| `test/layout/` | real-Chromium suites (`npm run test:layout`): overflow sweep, motion, fonts, the rule finder, contrast, Pull vs X-Men (`ref/`), the v9 frame's guard (47-frame-v9), a signature skin's regions map (48-arrange). Same runner; CI runs it |
+| `test/run.js` | the harness; `test/suites/*.test.js`; `test/fixtures/` (`basic`, `no-periods`, `mixed` formats, `minimal` (comics only, one era, no extras), `pull-ref` (the X-Men comparison's data), `sig-v9` (the v9 frame's guard), `broken/*`, `gate/*`); `test/lib/colour.js`, the tests' own copy of the colour maths (OKLCH, the sRGB gamut, contrast); `test/lib/arrange.js`, the regions map's moves for the tests |
 | `FEATURE-INVENTORY.md` | the template's parity checklist; this tracker dropped its copy at stage 2 (21 Nov), as planned (`25-docs` allows that once the key isn't `starter`) |
 
 ## Data rules (v3)
@@ -242,7 +242,18 @@ a running log of what it did, and a word-for-word archive of the session.
   the template's arrangement as it was up to v9, exactly; Absolute's own skin
   does. Scope every x-only rule to `:root[data-frame="x"]` and split a render path
   only where the structure differs; `test/layout/47-frame-v9` fails on any change
-  to the v9 frame. Within a frame, a skin never moves a control.
+  to the v9 frame. Within a frame, a skin never moves a control, with one exception.
+- **A signature skin may rearrange the x frame (Template #6; John, 10 Dec).** Its data's regions map
+  (`franchise.signature.arrange`) names the parts it moves and the slot each goes to; every other part stays
+  where the x frame draws it.
+  - **What may move:** the page chrome (the header and the tab bar reorder; the tools row and the pinned bar
+    reorder), the inside of the header, and era boxes and arc cards. Rows, the Reading card and Settings don't.
+  - **How:** the app moves whole parts into slots the template owns. No control is created, removed or hidden,
+    and the capability map still decides which exist. The skin's stylesheet stays look-only.
+  - **Limits:** only on the x frame (a v9-frame skin can't have a map), and only while that skin is active. The
+    shared skins never move a control.
+  - **The build refuses** an unknown area, slot or part, a part placed twice, and a chrome part out of its own
+    slot. `BUILD-NOTES.md`, "A signature skin's regions map".
 - **Data-driven visibility: a rule, not a one-off (decided 4 Oct).** A control or
   section renders only when the dataset gives it something to do. The data
   decides this, never a setting or a skin; skins never hide a control.
