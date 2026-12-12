@@ -14,9 +14,13 @@ John, 12 Dec: "my Green Lantern symbol is attached. Make the icon from it as v9.
   - That is 33,696 pixels. The other 87,408 are byte for byte as sent (`pixel-diff.json`).
   - No redrawing, tracing, recolouring, sharpening or upscaling filters.
 - **The icons**, resize and pad only, from the cleaned square:
+  - **The 192 and 512 have a white margin** (John, 12 Dec: the ring touched the edges and looked cramped on an iPhone home
+    screen). The emblem is about 84 % of the icon, padded with #FFFFFF: 162 px with 15 px each side in the 192, and 430 px
+    with 41 px each side in the 512.
   - `icons/icon-192.png`: BOX. It is also the apple-touch icon (John, 12 Dec: "Use the 192, no template change"). The 180
     is kept in Research-Repo only.
-  - `icons/icon-512.png`: an upscale from 348, BILINEAR. It is a little soft: edges blend over about 3–5 px instead of 1.
+  - `icons/icon-512.png`: its 430 px emblem is an upscale from 348, BILINEAR. It is a little soft: edges blend over about
+    4 px instead of 1.
   - `icons/icon-maskable.png`: 408 px centred on 512 white, so the ring sits inside the safe zone.
 - **The header symbol:** `images/emblem.png` is the cleaned square cropped to the circle just outside the outer ring,
   transparent outside.
@@ -25,7 +29,7 @@ John, 12 Dec: "my Green Lantern symbol is attached. Make the icon from it as v9.
   - It shows in the Lantern skin only, in its own green in every ring. The service worker precaches `images/`.
   - The slot check, against v8 at 320, 390 and 1024 px, default and largest, landing and pinned (12 views): it covers no
     header text, no control moves (28,866 boxes), and the image loads.
-- **Rebuilt from `main`'s `data.js`:** v9, build `351a3f2741cd`. 924 rows, `dataVersion` unchanged.
+- **Rebuilt from `main`'s `data.js`:** v9, build `ec6713cce1a8` (with the padded icons). 924 rows, `dataVersion` unchanged.
 - **Every gate:**
   - `--check` fresh;
   - verify gate: 924 rows, 0 failures;
