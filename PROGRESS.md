@@ -4,6 +4,24 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 `PLAN.md`; the rules are `CLAUDE.md`. Sessions: Green Lantern #1 (14–26 Nov) and Green Lantern #2 (26 Nov on), their logs in Master-Repo
 `log/green-lantern-1.md` and `log/green-lantern-2.md`.
 
+## Where it stands (12 Dec, end of the v8 step): v8 is live
+- **Live: v8** (`main` `026f343`, the merge of PR #9 on 12 Dec 11:15 UTC; tag `v8` on it, `v7` still on `6753df2`).
+  That is 924 rows in 18 eras, unchanged from v7:
+  - the legend's Absolute line shortened;
+  - the maintenance note for readers;
+  - open arc cards showing their whole name;
+  - the template at `6663787` (Template #6, the CI fix, the legend fix).
+- **John's last word on the maintenance line (12 Dec): "Keep it as built"** ("Checked issue by issue against the collected
+  editions and published reading orders.").
+- **Every live file verified by hash on 12 Dec:** 272 of 274 match, plus the 2 workflows Pages never publishes (Research-Repo
+  `sessions/2026-12-10-template-6/gl-v8/live-verify-2026-12-12-v8.tsv`).
+- **Branch:** `claude/serene-fermi-1io9gs`, restarted from `main` after the v8 merge.
+- **Where the next step begins: the icon, which will be v9.** Nothing is half-made, and no decision is open. It begins only
+  when John sends his Green Lantern symbol. The steps are as written for v8 on 10 Dec (below, "Where it stands (10 Dec, end of
+  Green Lantern #2)"): keep the source untouched in a new Research-Repo session folder with its sha256, then make the three
+  icons and the header slot, cropped, resized and padded only. Then rebuild against `main`, run every gate and the upgrade
+  proof (v8 -> v9, `proof8.js` adapted), and stop before the go-live PR.
+
 ## Where it stands (12 Dec, later): v8 ready, stopped before the go-live PR
 - **The template's fixes copied in** from template `main` `6663787` (#23, the CI fix; #24, the legend fix and open arc cards'
   whole names).
