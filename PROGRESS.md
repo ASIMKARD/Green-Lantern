@@ -4,6 +4,108 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 `PLAN.md`; the rules are `CLAUDE.md`. Sessions: Green Lantern #1 (14–26 Nov) and Green Lantern #2 (26 Nov on), their logs in Master-Repo
 `log/green-lantern-1.md` and `log/green-lantern-2.md`.
 
+## Where it stands (12 Dec, later): v8 ready, stopped before the go-live PR
+- **The template's fixes copied in** from template `main` `6663787` (#23, the CI fix; #24, the legend fix and open arc cards'
+  whole names).
+  - Each file was first checked as the previous copy: `app.js`, `styles.css`, `test/layout/lib.js`, `test/layout/10-sweep.test.js`
+    and `BUILD-NOTES.md` were Template #6's (`8e4cf49`).
+  - **A slip, now fixed:** `.github/workflows/harness.yml` was still T10's (`c43b855`), missed when Template #6 was copied on
+    11 Dec. It now carries Template #6's 25-minute limit and the CI fix.
+  - `CLAUDE.md` takes the template's line on text cut off by a box (the 320 px trap), and names the template commit.
+- **v8 rebuilt from `main`'s `data.js`:** v8, build `7e1390838c91`. 924 rows, `dataVersion` unchanged.
+- **Every gate on this data:**
+  - `build.py --check`: fresh.
+  - The verify gate: 924 rows, 0 failures, 0 warnings.
+  - Harness 2016, 0 failed (42 suites).
+  - Layout 736, 0 failed (15 suites), with 10-sweep's new text check on this data in every skin, the long arc names and the
+    open-card test.
+- **The v7 -> v8 upgrade proof** (Research-Repo `sessions/2026-12-10-template-6/gl-v8/proof8.js`, from Green Lantern #2's
+  proof7.js). v7 is `main` as live; v8 is this build. Run twice, 42 of 42 each:
+  - **Pull, rose paper, Hope ring.** v8 opens on one reload with every mark, the bookmark, the review, the skin, the paper and the
+    ring carried over. The ring's colours are exactly v7's. Settings -> Data shows "in the Absolute tracker, not here" and the new
+    maintenance line, and there is no regions map. v8's worker takes over in 3.1 s; v7's cache is gone and every file in v8's
+    is v8's. It works offline. A second device merges v7's sync code; a third replaces everything from v7's backup file.
+  - **Night, rose paper, Rage ring:** the same.
+- **For John before go-live: the maintenance wording.** Settings -> Data reads "Checked issue by issue against the collected
+  editions and published reading orders." (his proposed wording, as built).
+- **The icon:** John's symbol hasn't arrived, so v8 ships without it; it becomes a later version.
+- **Where the next step begins:** John approves the maintenance wording (or gives another), then the go-live PR, `v8`, from this
+  branch to `main`. After the merge: the public API check, every live file verified by hash, and the `v8` tag.
+
+## Where it stands (12 Dec, session "Template #6"): v8 without a regions map
+John, 12 Dec:
+1. **Layout:** "keep v7's arrangement. The Lantern skin gets no regions map, and the lantern layout step closes here. The
+   regions map stays in the template for later." The mock-ups (page version 6, Research-Repo `sessions/2026-12-10-template-6/gl-v8/`)
+   stay as the record.
+2. **The cut-off legend: both.** A tiny template PR (the legend's second column may narrow, long words wrap, and 10-sweep checks
+   text too), and here the shorter line "in the Absolute tracker, not here" (done, below).
+3. **The maintenance note** in Settings → Data is rewritten for readers: "Checked issue by issue against the collected editions
+   and published reading orders." (John's proposed wording, done below). **John sees the final wording before go-live.** No
+   names, sessions, stages or repo paths in reader-facing text: a scan of every string in the data found only this line.
+4. **CI fix #23:** checked by the Master Chat; John merges it. The legend fix gets its own template PR after #23 shows merged.
+- **Done here (12 Dec):** the legend line shortened and the maintenance line replaced in `dataset.json`. Rebuilt from `main`'s
+  `data.js` as v8 (`214b7adef3cc`). Harness 2016, 0 failed; layout 624, 0 failed.
+- **Next:**
+  1. When #23 and the legend PR are merged: copy the CI fix and the legend fix here, each file first checked as the previous copy.
+  2. Rebuild against `main` for v8, then every gate on this data and the v7 → v8 upgrade proof.
+  3. Stop before the go-live PR. The icon goes in only if John's symbol has arrived.
+
+## Where it stands (11 Dec, session "Template #6"): v8, the lantern layout, under way
+John, 11 Dec: carry on in the Template #6 chat with Green Lantern's lantern layout; log to Master-Repo `log/template-6.md`.
+- **Template #6 copied in (template `8e4cf49`, PR #22; with step 1, PR #21).**
+  - Before the copy, every template file it changes was checked as still the previous copy (`c43b855`). The five that differ are
+    this repo's own: CLAUDE.md, PROGRESS.md and the generated files. `.nojekyll` was already here, empty, as the template's is.
+  - Copied as they are: `app.js`, `styles.css`, `tools/build.py`, `schema/dataset.schema.json`, `BUILD-NOTES.md`, `MIGRATING.md`,
+    the Skill, `test/layout/{lib,10-sweep,40-look,60-stack}.js`, and the new `48-arrange`, `test/lib/arrange.js` and `9q-arrange`.
+    `CLAUDE.md` takes the template's lines (the regions map in the UI rules, the repo map).
+  - Rebuilt from `main`'s `data.js`: v8 (`085ca2ea8aeb`). No regions map yet, so the page draws as v7 does.
+  - Harness 2016 assertions, 0 failed (42 suites). Layout 624, 0 failed (15 suites).
+- **The template's CI fix (PR #23, open):** a step before the Chromium install removes the runner's Microsoft package source
+  (403, "no longer signed"). Its CI is green. It comes here once John merges it.
+- **Next:** the mock-ups, 2–3 lantern arrangements as regions maps on this data, in Will and two other rings, measured, on the
+  mock-ups page. John picks; then v8 is built with the picked map, every gate run, and the v7 → v8 upgrade proof made. Stop
+  before the go-live PR.
+- **The icon** goes in v8 only if John's symbol has arrived by then; otherwise it is v9.
+
+## Where it stands (10 Dec, end of Green Lantern #2)
+- **Live: v7** (`main` `6753df2`, tag `v7`; `v6` on `6f6c557`). That is 924 rows in 18 eras, stages 0–8, with the Lantern skin
+  (E + L1), the ring colours (T5) and no Paper row in Lantern (T10). Every live file was verified by hash on 10 Dec: 269 of 271,
+  plus the 2 workflows Pages never publishes.
+- **The template is at `c43b855`** (T10). Every template file here is that commit's, except this repo's own data, docs and icons.
+- **Branch:** `claude/serene-fermi-1io9gs`, restarted from `main` after the v7 merge. It holds only PROGRESS commits since.
+- **Where the next step begins: the icon, which will be v8** (John, 10 Dec: "The icon waits for my symbol").
+  - **Starting point:** nothing is half-made, and no decision is open. It begins only when John sends his Green Lantern symbol.
+  - **Rules:** crop, resize and pad only; never redraw or trace (Q3, 8 Dec). The header's slot for it isn't drawn until then (9 Dec).
+  - **Steps, in order:**
+    1. **Keep the source:** save John's image exactly as sent, untouched, in a new Research-Repo folder,
+       `sessions/<date>-green-lantern-3/`, and record its sha256.
+    2. **The icons:** `icons/icon-192.png` (192 × 192), `icons/icon-512.png` (512 × 512) and `icons/icon-maskable.png` (512 × 512,
+       the symbol inside the central 80 % safe zone).
+       - Each is cropped, resized and padded only, by a script kept in that folder.
+       - The manifest's names stay as they are, so `franchise.icons` needs no change.
+       - The build checks each is a real PNG of its size.
+    3. **The header slot** (the L1 mock-up's, 9 Dec): copy the symbol, cropped, resized and padded only, to `images/emblem.png`.
+       - Then in `signature.css` (from Research-Repo `stage8-lantern/lantern-gl.css`), `.phead` gains the image layer before its
+         ribs: `url(images/emblem.png)`, `background-size: 36px 36px, auto`, `background-position: right 16px top 15px, 0 0` and
+         `background-repeat: no-repeat, no-repeat`.
+       - The build precaches `images/`.
+       - Check it with `stage8_lantern.js geom` (Research-Repo): the slot must cover no header text at 320, 390 and 1024 px, default
+         and largest, and no control may move.
+    4. **Rebuild against `main`** for v8: restore `main`'s `data.js`, then `python3 tools/build.py`.
+    5. **Run every gate:** `--check`, the verify gate, the harness, the full layout suite (45-root, 55-decor, 10-sweep) and CI.
+    6. **The upgrade proof, v7 → v8:** `proof7.js` with v7 (`main`) as the old version. The icons and the slot are the only change.
+    7. **PROGRESS and the Master-Repo log.** Then stop before the go-live PR, as with v7.
+- **Template #6 (carried; John, 8 and 10 Dec).** One template PR, in a later session, then copied here. It carries:
+  - **rearranging signature skins** (things may move, unlike T10 and every skin so far), then Green Lantern's lantern layout in its
+    own step after the copy;
+  - **the MIGRATING.md §5 fix:** a v9-frame reference is captured from the old shell built on the tracker's current data, not from
+    the old version's tag (the template's PROGRESS, "For John (not done)");
+  - **`.nojekyll`:** the template has never carried it. Green Lantern added its own on 27 Nov, and Absolute has one.
+  - **The harness CI limit, 15 → 25 minutes** (`timeout-minutes` in `.github/workflows/harness.yml`; John, 10 Dec). v7's go-live
+    run took 12 min 46 s; a slow runner had hit 15 on the template.
+  - **The moving "charging" effect is only an idea, not a decision.** A signature skin can't animate, so the bars show cells.
+- **Still parked:** T3, cross-tracker progress (John, 3 Dec, "Park it"; below).
+
 ## Where it stands (21 Nov)
 - **Stage 0 (setup): done and pushed (15 Nov).**
   - It holds template v3 copied in (first at `f7ae723`), then template T0 (`9aac63d`, John merged ASIMKARD/Pull-List-template#12): the v9-frame guard's clock is pinned to each reference's captured day.
@@ -933,6 +1035,24 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
      - **Screenshots:** Settings → Look in Lantern (Will and Rage) runs from the skin straight to Ring colour
        (`stage8-lantern/v7-shots/v7b-sheet.jpg`).
      - **Stopped before the go-live PR** again, so John can check it on his phone. The icon waits for his symbol.
+   - **Go-live v7 (10 Dec).**
+     - **The Master Chat checked `77cb6b8`:**
+       - the 924 rows are the same as `main`, and `dataVersion` `cd9e89ff6f99` is unchanged;
+       - T10's 9 files match template `c43b855`;
+       - the harness gives 1,967 with 0 failed, and the generated files are fresh;
+       - Lantern has no Paper row and 8 ring buttons, and Night has all 7 swatches.
+     - **John: "open the go-live PR for v7."**
+       - It was Green-Lantern #8, 12 commits on top of `main`. CI passed on both runs; the PR run took 12 min 46 s, against the
+         workflow's 15-minute limit.
+       - **Merged** as `6753df2` at 09:45 UTC, checked on GitHub's public API.
+     - **Live, verified by hash** (Research-Repo `live_verify.py`, `live-verify-2026-12-10-v7.tsv`): 269 of the 271 files in `main`
+       are byte for byte what GitHub Pages serves. The other 2 are `.github/workflows/*.yml`, which Pages never publishes.
+     - **Tags:** `version-tag.yml` tagged `v7` on the merge commit `6753df2`, and `v6` stays on `6f6c557`.
+     - **Stage 8 is done except the icon,** which waits for John's symbol (cropped, resized and padded only). The header's slot for
+       it is drawn once it arrives.
+     - **John's answer (10 Dec):** raise the harness CI limit from 15 to 25 minutes as part of Template #6, not in its own PR.
+     - **The Master Chat confirmed v7 live:** 269/269 published files by hash, `v7` on `6753df2`, `v6` on `6f6c557`.
+     - **Green Lantern #2 ends here** (10 Dec). Where the next step begins: "Where it stands (10 Dec)", at the top.
 
 ## Decisions (John)
 - **14 Nov, question forms:**
@@ -1057,7 +1177,11 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
   - Tested in Chromium with two trackers sharing an event; then the iPhone steps (Safari tabs and two home-screen apps).
   - Absolute's own skin and every existing tracker stay unchanged until each is updated, and 47-frame-v9 stays green.
 - **T5:** the ring colours (Settings → Look → Ring colour): merged as template `608372e` (10 Dec) and copied in; live with go-live v7.
-- **The lantern layout** (John, 8 Dec): the part of the Lantern look that moves things goes into **Template #6** as a template change, then into Green Lantern in its own step after that. v7 keeps the x frame as it is.
+- **Template #6** (John, 8 and 10 Dec): rearranging signature skins, then Green Lantern's lantern layout in its own step; the
+  MIGRATING.md §5 fix; `.nojekyll`; the harness CI limit 15 → 25 minutes. The moving "charging" effect is only an idea, not a
+  decision. Details: "Where it stands (10 Dec)", above.
+- **The icon, v8** (John, 10 Dec): waits for John's symbol, used by crop, resize and pad only; then the header's slot. Steps: "Where
+  it stands (10 Dec)", above.
 - **Stage 5, collections as chapter order** (John, 20 Nov): judge interleaving around the pair, meaning both series alternate near the two issues, not anywhere in the book.
   - A book that interleaves one story but prints others as blocks shouldn't count as chapter order for the blocks. Example: Green Lantern by Geoff Johns Omnibus Vol. 1 interleaves the Sinestro Corps War but prints Recharge #1–5 before Green Lantern (2005) #1–20.
   - Write it into `collections.py`'s rule at stage 5 (in that stage's own research folder); nothing in stage 1 changes.
@@ -1074,4 +1198,4 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 | 5 | Canonical events (T3 parked, 3 Dec) | **live as v4 (4 Dec)**: 34 rows in 3 sub-eras and the nine events (304 chapters, 126 the tracker lacks); T8 and T9; every file verified live by hash |
 | 6 | Pre-2004 landmarks | **live as v5 (6 Dec)**: 55 landmarks in 4 sub-eras; two tagging fixes; every file verified live by hash |
 | 7 | Elseworlds (ALT) | **live as v6 (8 Dec)**: 27 ALT rows in the Elseworlds era and 2 landmarks; every file verified live by hash |
-| 8 | The look, then the signature skin's deploy | T5 merged (`608372e`) and copied in; the Lantern skin (E + L1) built; go-live v7 rebuilt against `main` (`43dab02c4f7b`), T10 merged (`c43b855`) and copied in, Paper off in Lantern; go-live v7 rebuilt against `main` (`0617925f602e`), all gates and the upgrade proof (with Rose) clean; stopped before the go-live PR; the icon waits for John's symbol |
+| 8 | The look, then the signature skin's deploy | T5 merged (`608372e`) and copied in; the Lantern skin (E + L1) built; go-live v7 rebuilt against `main` (`43dab02c4f7b`), **live as v7 (10 Dec)**: the Lantern skin (E + L1), the ring colours (T5) and no Paper row in Lantern (T10); every file verified live by hash, `v7` tagged; done but the icon, which waits for John's symbol (v8) |
