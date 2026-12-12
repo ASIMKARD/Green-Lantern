@@ -4,6 +4,43 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 `PLAN.md`; the rules are `CLAUDE.md`. Sessions: Green Lantern #1 (14–26 Nov) and Green Lantern #2 (26 Nov on), their logs in Master-Repo
 `log/green-lantern-1.md` and `log/green-lantern-2.md`.
 
+## Where it stands (12 Dec, the v9 step): v9 ready, stopped before the go-live PR
+John, 12 Dec: "my Green Lantern symbol is attached. Make the icon from it as v9."
+- **The source:** John's file, from Research-Repo `claude/gl-symbol-2026-12-12` (`1f250e8`,
+  `sessions/2026-12-12-gl-symbol/gl-symbol-original.png`; left there as it is).
+  - It checks out: a 348 × 348 RGB PNG, sha256 `43bb39d9…f3a6` as John gave.
+  - Copied byte for byte into `sessions/2026-12-10-template-6/gl-v9-icon/`, with its hash.
+- **John's one step beyond crop, resize and pad:** exactly the #EFEFEF pixels, the baked-in checkerboard, became #FFFFFF.
+  - That is 33,696 pixels. The other 87,408 are byte for byte as sent (`pixel-diff.json`).
+  - No redrawing, tracing, recolouring, sharpening or upscaling filters.
+- **The icons**, resize and pad only, from the cleaned square:
+  - `icons/icon-192.png`: BOX. It is also the apple-touch icon (John, 12 Dec: "Use the 192, no template change"). The 180
+    is kept in Research-Repo only.
+  - `icons/icon-512.png`: an upscale from 348, BILINEAR. It is a little soft: edges blend over about 3–5 px instead of 1.
+  - `icons/icon-maskable.png`: 408 px centred on 512 white, so the ring sits inside the safe zone.
+- **The header symbol:** `images/emblem.png` is the cleaned square cropped to the circle just outside the outer ring,
+  transparent outside.
+  - The ring reaches every edge, so only the corners go transparent.
+  - In `signature.css`, the L1 rule adds it as a layer before the header's ribs: 36 px, right 16 px, top 15 px.
+  - It shows in the Lantern skin only, in its own green in every ring. The service worker precaches `images/`.
+  - The slot check, against v8 at 320, 390 and 1024 px, default and largest, landing and pinned (12 views): it covers no
+    header text, no control moves (28,866 boxes), and the image loads.
+- **Rebuilt from `main`'s `data.js`:** v9, build `351a3f2741cd`. 924 rows, `dataVersion` unchanged.
+- **Every gate:**
+  - `--check` fresh;
+  - verify gate: 924 rows, 0 failures;
+  - harness 2016, 0 failed;
+  - layout 736, 0 failed.
+- **The v8 -> v9 upgrade proof** (`gl-v9-icon/proof9.js`): 45 of 45 in Pull (Hope ring), and 45 of 45 in Night (Rage ring).
+  - Everything v8 carried over.
+  - The manifest's three icons and the apple-touch icon are v9's files byte for byte.
+  - The Lantern header shows the symbol, loaded; the shared skins show none.
+  - The worker hands over (3.2 s and 3.7 s), and it works offline.
+- **Screenshots for John:** `gl-v9-icon/shots/` (the header at 390 px in Will, Rage and Hope, and at 320 px; the home-screen
+  icons).
+- **Where the next step begins:** John's say-so, then the go-live PR, `v9`. After the merge: the public API check, every live
+  file verified by hash, and the `v9` tag.
+
 ## Where it stands (12 Dec, end of the v8 step): v8 is live
 - **Live: v8** (`main` `026f343`, the merge of PR #9 on 12 Dec 11:15 UTC; tag `v8` on it, `v7` still on `6753df2`).
   That is 924 rows in 18 eras, unchanged from v7:
