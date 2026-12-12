@@ -1,7 +1,7 @@
 # CLAUDE.md — read this before touching anything
 
 This is the **Green Lantern** tracker, built on Pull-List-template v3 (copied at template
-`f7ae723`; template T0 at `9aac63d`; T1 + T2 at `b9a0128`; T7 at `d5c1585`; T6 at `e21c338`; T8 at `3241eb8`; T9 at `9a33acb`; T5 at `608372e`; T10 at `c43b855`; Template #6 at `8e4cf49`). Where the work stands and where the next step begins: `PROGRESS.md`. The approved
+`f7ae723`; template T0 at `9aac63d`; T1 + T2 at `b9a0128`; T7 at `d5c1585`; T6 at `e21c338`; T8 at `3241eb8`; T9 at `9a33acb`; T5 at `608372e`; T10 at `c43b855`; Template #6 at `8e4cf49`; the CI fix, the legend fix and open arc cards' whole names at `6663787`). Where the work stands and where the next step begins: `PROGRESS.md`. The approved
 plan: `PLAN.md`.
 
 ## Repo rules (read first, every session)
@@ -329,6 +329,10 @@ After session 4 (John's phone): a depth chip was cut off inside its own scrollin
 and Settings rows split their buttons. The page never got wider, so the sweep passed. "No
 page overflow" is not "it fits": `10-sweep` now checks every control against every box
 that clips it.
+Green Lantern's legend (11 Dec): a legend line holding an address that couldn't break pushed
+the legend past its Settings section, which cut its text off on small phones. Controls weren't
+the only thing a box could cut: `10-sweep` now checks every line of text too. Text a box ends
+with "…" on purpose (`text-overflow: ellipsis`, the x frame's arc names) is counted apart.
 
 ### CI draws text with full hinting — [applies]
 GitHub's Ubuntu runner hints text fully by default, which rounds every glyph to whole

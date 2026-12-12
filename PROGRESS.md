@@ -4,6 +4,34 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 `PLAN.md`; the rules are `CLAUDE.md`. Sessions: Green Lantern #1 (14–26 Nov) and Green Lantern #2 (26 Nov on), their logs in Master-Repo
 `log/green-lantern-1.md` and `log/green-lantern-2.md`.
 
+## Where it stands (12 Dec, later): v8 ready, stopped before the go-live PR
+- **The template's fixes copied in** from template `main` `6663787` (#23, the CI fix; #24, the legend fix and open arc cards'
+  whole names).
+  - Each file was first checked as the previous copy: `app.js`, `styles.css`, `test/layout/lib.js`, `test/layout/10-sweep.test.js`
+    and `BUILD-NOTES.md` were Template #6's (`8e4cf49`).
+  - **A slip, now fixed:** `.github/workflows/harness.yml` was still T10's (`c43b855`), missed when Template #6 was copied on
+    11 Dec. It now carries Template #6's 25-minute limit and the CI fix.
+  - `CLAUDE.md` takes the template's line on text cut off by a box (the 320 px trap), and names the template commit.
+- **v8 rebuilt from `main`'s `data.js`:** v8, build `7e1390838c91`. 924 rows, `dataVersion` unchanged.
+- **Every gate on this data:**
+  - `build.py --check`: fresh.
+  - The verify gate: 924 rows, 0 failures, 0 warnings.
+  - Harness 2016, 0 failed (42 suites).
+  - Layout 736, 0 failed (15 suites), with 10-sweep's new text check on this data in every skin, the long arc names and the
+    open-card test.
+- **The v7 -> v8 upgrade proof** (Research-Repo `sessions/2026-12-10-template-6/gl-v8/proof8.js`, from Green Lantern #2's
+  proof7.js). v7 is `main` as live; v8 is this build. Run twice, 42 of 42 each:
+  - **Pull, rose paper, Hope ring.** v8 opens on one reload with every mark, the bookmark, the review, the skin, the paper and the
+    ring carried over. The ring's colours are exactly v7's. Settings -> Data shows "in the Absolute tracker, not here" and the new
+    maintenance line, and there is no regions map. v8's worker takes over in 3.1 s; v7's cache is gone and every file in v8's
+    is v8's. It works offline. A second device merges v7's sync code; a third replaces everything from v7's backup file.
+  - **Night, rose paper, Rage ring:** the same.
+- **For John before go-live: the maintenance wording.** Settings -> Data reads "Checked issue by issue against the collected
+  editions and published reading orders." (his proposed wording, as built).
+- **The icon:** John's symbol hasn't arrived, so v8 ships without it; it becomes a later version.
+- **Where the next step begins:** John approves the maintenance wording (or gives another), then the go-live PR, `v8`, from this
+  branch to `main`. After the merge: the public API check, every live file verified by hash, and the `v8` tag.
+
 ## Where it stands (12 Dec, session "Template #6"): v8 without a regions map
 John, 12 Dec:
 1. **Layout:** "keep v7's arrangement. The Lantern skin gets no regions map, and the lantern layout step closes here. The
