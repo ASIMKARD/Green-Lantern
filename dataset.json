@@ -6616,7 +6616,7 @@
  "legend": [
   {
    "term": "Absolute Green Lantern",
-   "meaning": "in the Absolute tracker (asimkard.github.io/Absolute/), not here"
+   "meaning": "in the Absolute tracker, not here"
   },
   {
    "term": "Elseworlds",
@@ -6624,7 +6624,7 @@
   }
  ],
  "maintenance": [
-  "Stage 2 (Green Lantern #1): the core spine, sub-era by sub-era. Each sub-era's rows are committed after John approves its report. Rows come from Research-Repo sessions/2026-11-14-green-lantern/ (stage2.py)."
+  "Checked issue by issue against the collected editions and published reading orders."
  ],
  "events": [
   {

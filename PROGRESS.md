@@ -4,6 +4,24 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 `PLAN.md`; the rules are `CLAUDE.md`. Sessions: Green Lantern #1 (14–26 Nov) and Green Lantern #2 (26 Nov on), their logs in Master-Repo
 `log/green-lantern-1.md` and `log/green-lantern-2.md`.
 
+## Where it stands (12 Dec, session "Template #6"): v8 without a regions map
+John, 12 Dec:
+1. **Layout:** "keep v7's arrangement. The Lantern skin gets no regions map, and the lantern layout step closes here. The
+   regions map stays in the template for later." The mock-ups (page version 6, Research-Repo `sessions/2026-12-10-template-6/gl-v8/`)
+   stay as the record.
+2. **The cut-off legend: both.** A tiny template PR (the legend's second column may narrow, long words wrap, and 10-sweep checks
+   text too), and here the shorter line "in the Absolute tracker, not here" (done, below).
+3. **The maintenance note** in Settings → Data is rewritten for readers: "Checked issue by issue against the collected editions
+   and published reading orders." (John's proposed wording, done below). **John sees the final wording before go-live.** No
+   names, sessions, stages or repo paths in reader-facing text: a scan of every string in the data found only this line.
+4. **CI fix #23:** checked by the Master Chat; John merges it. The legend fix gets its own template PR after #23 shows merged.
+- **Done here (12 Dec):** the legend line shortened and the maintenance line replaced in `dataset.json`. Rebuilt from `main`'s
+  `data.js` as v8 (`214b7adef3cc`). Harness 2016, 0 failed; layout 624, 0 failed.
+- **Next:**
+  1. When #23 and the legend PR are merged: copy the CI fix and the legend fix here, each file first checked as the previous copy.
+  2. Rebuild against `main` for v8, then every gate on this data and the v7 → v8 upgrade proof.
+  3. Stop before the go-live PR. The icon goes in only if John's symbol has arrived.
+
 ## Where it stands (11 Dec, session "Template #6"): v8, the lantern layout, under way
 John, 11 Dec: carry on in the Template #6 chat with Green Lantern's lantern layout; log to Master-Repo `log/template-6.md`.
 - **Template #6 copied in (template `8e4cf49`, PR #22; with step 1, PR #21).**
