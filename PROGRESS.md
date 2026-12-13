@@ -4,6 +4,16 @@ Built on Pull-List-template v3: copied at template `f7ae723`, then template T0 a
 `PLAN.md`; the rules are `CLAUDE.md`. Sessions: Green Lantern #1 (14–26 Nov) and Green Lantern #2 (26 Nov on), their logs in Master-Repo
 `log/green-lantern-1.md` and `log/green-lantern-2.md`.
 
+## Where it stands (13 Dec, end of the v9 step): v9 is live
+- **Live: v9** (`main` `2b72499`, the merge of PR #10 on 13 Dec 06:56 UTC; tag `v9` on it, `v8` still on `026f343`).
+  - John's symbol is the icons (192 and 512 with white margins, and the maskable one) and the Lantern header's 36 px symbol.
+  - The same 924 rows, and the same `dataVersion` (`cd9e89ff6f99`).
+- **Every live file verified by hash on 13 Dec:** 273 of 275 match, the three icons and `images/emblem.png` included, plus the
+  2 workflows Pages never publishes (Research-Repo `sessions/2026-12-10-template-6/gl-v9-icon/live-verify-2026-12-13-v9.tsv`).
+- **Branch:** `claude/serene-fermi-1io9gs`, restarted from `main` after the v9 merge.
+- **Where the next step begins:** nothing is half-made, and no decision is open. The tracker's stages and its look are done;
+  the next step is whatever John names.
+
 ## Where it stands (12 Dec, the v9 step): v9 ready, stopped before the go-live PR
 John, 12 Dec: "my Green Lantern symbol is attached. Make the icon from it as v9."
 - **The source:** John's file, from Research-Repo `claude/gl-symbol-2026-12-12` (`1f250e8`,
